@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw
 from engine import tts, word_times, text, font, make_music, ease_back, ease_out, clamp, YEL, WHITE, INK, SR, W, H, FPS
-import commons
+import commons, sources
 
 COLORS = {"yellow": YEL, "white": WHITE, "red": (255, 70, 60), "green": (60, 220, 100), "cyan": (80, 220, 255)}
 
@@ -20,7 +20,7 @@ def render(spec_path, out_dir):
     HL = {w.upper() for w in spec.get("highlight", [])}
     segs = spec["segments"]; beats = []; t = 0.0; credits = {}
     for i, s in enumerate(segs):
-        path, m = commons.fetch(s["clip"]); credits[m["title"]] = m
+        path, m = sources.fetch(s["clip"]); credits[m["title"]] = m
         a = tts(s["narration"], os.path.join(work, f"vo_{i}.wav"), voice=spec.get("voice", "am_puck"), speed=spec.get("speed", 1.22))
         dur = len(a) / SR + (0.3 if i < len(segs) - 1 else 0.8) + (0.15 if i == 0 else 0)
         beats.append(dict(s, clip_start=float(s.get("start", 0)), path=path, meta=m, start=t, dur=dur, audio=a, idx=i)); t += dur
@@ -134,9 +134,9 @@ def render(spec_path, out_dir):
     lines = []
     for m in credits.values():
         nm = re.sub(r"^File:", "", m["title"]); nm = re.sub(r"\.(webm|ogv|mp4)$", "", nm)
-        lines.append(f"- {nm[:90]} - {m['artist'] or 'see Commons page'}, {m['license']}")
+        lines.append(f"- {nm[:90]} - {m['artist'] or 'see source page'}, {m['license']} ({m.get('source', 'Wikimedia Commons')})")
     nasa = any("NASA" in (m["artist"] or "") for m in credits.values())
-    desc = spec["description"].rstrip() + "\n\nFootage via Wikimedia Commons:\n" + "\n".join(lines)
+    desc = spec["description"].rstrip() + "\n\nFootage:\n" + "\n".join(lines)
     if spec.get("sources"): desc += "\nFacts: " + spec["sources"]
     if nasa: desc += "\nNASA does not endorse this video."
     desc += "\n\n" + " ".join(spec.get("hashtags", ["#shorts"]))

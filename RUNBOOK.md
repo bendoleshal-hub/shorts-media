@@ -1,7 +1,7 @@
 # Weekly Status Shorts — daily runbook
 
-Goal: every day, publish **5 high-quality, fact-checked YouTube Shorts** to the "Weekly Status" channel through Buffer,
-built from **real public-domain / Creative Commons footage** (NASA, NOAA, USGS, etc. via Wikimedia Commons),
+Goal: every day, publish **10 high-quality, fact-checked YouTube Shorts** (two runs of 5) to the "Weekly Status" channel through Buffer,
+built from **real public-domain / Creative Commons footage** (NASA library, Wikimedia Commons, Internet Archive),
 with an AI voiceover, word-by-word captions, stat callouts, music and sound effects. The owner does not review
 videos, so quality and accuracy checks below are mandatory, not optional.
 
@@ -13,32 +13,63 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 3. `bash /home/claude/repo_main/pipeline/setup.sh` (installs the Kokoro voice model, ~350 MB; prints `setup ok`).
 4. Read `history.json` so no topic or clip is repeated within 30 days.
 
-## 1. Pick 5 topics (trending first)
+## 1. Learn from performance (morning run only; afternoon run reads the result)
+1. Buffer `list_posts` (channel "Weekly Status", status `sent`, `includeMetrics: true`, sent in the last 21 days, page through all).
+2. For each post compute: views, likes (reactions), comments, hours since sent, **views per hour of age**
+   (age capped at 72 h), and like rate = likes / views. Match each post to `history.json` by Buffer post id to get
+   its `format`, `topics`, `hook`, `voice`, `duration`.
+3. Rank formats and topics by median views (only buckets with ≥ 3 posts count as evidence). Write the table and
+   conclusions to `analytics.json` (`updated`, `posts`, `by_format`, `by_topic`, `winners`, `losers`, `plan`).
+4. Plan for today: **~70 % of videos exploit** the best-performing formats/topics/hook styles (new angles, never
+   re-uploads or near-copies), **~30 % explore** new formats/topics. Retire a format/topic after 6+ posts that sit
+   in the bottom third. Until 20 posts have ≥ 48 h of data, stay mostly in explore mode.
+
+## 2. Pick 5 topics (trending first)
 - Use WebSearch for what people are watching/searching **today**: big science/space/weather/nature news, launches,
   eruptions, storms, eclipses, record events, anniversaries, viral animal/nature stories.
-- Each topic must be **filmable with free footage on Commons** (check with `python3 pipeline/commons.py search <terms>`)
-  before committing to it.
+- Follow the plan from step 1. Each topic must be **filmable with free footage** (step 4) before committing to it.
+- Never repeat a topic used in the last 30 days (`history.json`) unless it is a clear winner, and then only with new
+  footage and a new angle.
 - Mix formats across the 5: e.g. 2 news-hook explainers ("NASA just…", "This volcano erupted…"), 2 compilations
   ("Most powerful X ever filmed"), 1 curiosity ("What X looks like from space").
 - Vary hooks, voices (`am_puck`, `am_michael`, `af_heart`, `bm_george`), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
-## 2. Facts (strict)
+## YouTube monetization guidelines (always)
+- The Partner Program rejects "inauthentic" (mass-produced, repetitive) content and reused content without added
+  value. Every video needs its own script, angle, footage edit, stat callouts and research. Rotate formats, hooks,
+  voices, music seeds and on-screen text styles; no two videos the same day may share a title pattern.
+- Original commentary and verified facts are the added value — never post a bare clip.
+- Advertiser-friendly only: no graphic injury or death, disasters framed with respect, no shock thumbnails/titles,
+  no misleading claims ("you won't believe" is fine, false facts are not).
+- Titles must match the video. No clickbait that the video doesn't deliver.
+- Always keep footage credits in the description. Not made for kids. No fake "leaks" or AI-faked real events.
+
+## 3. Facts (strict)
 - Every number or claim in narration must come from a source fetched **in this run** (prefer NASA, NOAA, NWS, USGS,
   ESA, Smithsonian, major newsrooms). Put sources in the spec's `sources` field.
 - Never invent or exaggerate. Hedge estimates ("about", "up to"). If a fact can't be verified, cut it.
 - No graphic injury/death footage, no tragedies used as entertainment, nothing political, nothing about real
   private individuals.
 
-## 3. Footage
-- `python3 pipeline/commons.py search <terms>` → only lines starting `OK` (public domain, CC0, CC BY, CC BY-SA).
-- `python3 pipeline/commons.py sheet "<File:...>" /tmp/x.jpg` then **Read the image** to pick `start` times where
-  the action is. The footage must actually show what the narration says.
+## 4. Footage
+Sources, in order of preference (`clip` prefix in the spec):
+1. **NASA Image and Video Library** `nasa:<nasa_id>` — `python3 pipeline/sources.py search nasa <terms>` (space,
+   Earth from orbit, launches, weather from space, aircraft). Public domain; never imply NASA endorsement.
+2. **Wikimedia Commons** `File:<name>` — `python3 pipeline/sources.py search commons <terms>` (nature, weather,
+   volcanoes, animals, NOAA/USGS/NPS footage).
+3. **Internet Archive** `ia:<identifier>` — `python3 pipeline/sources.py search ia <terms>`. Only items that are
+   clearly the uploader's own work or government footage; skip `youtube-…` re-uploads unless the channel owner is
+   the creator, and skip anything that looks like TV, film, music videos or sports broadcasts.
+- Only results marked `OK`. If one source is rate-limited or down, use another — never stop the run for it.
+- `python3 pipeline/sources.py sheet "<clip>" /tmp/x.jpg` then **Read the image** to pick `start` times where the
+  action is. The footage must actually show what the narration says.
+- Files over 400 MB are refused automatically (hour-long broadcasts); pick shorter clips.
 - Avoid clips with heavy burned-in text/logos, black frames, talking heads, or tiny low-res (<480p) sources.
 - Wikimedia rate-limits bursts (HTTP 429). fetch() backs off automatically; if a clip still fails, wait a few
   minutes or pick another clip. Keep total downloads modest (~25/day).
 
-## 4. Spec format (one JSON per video, 20–45 s total)
+## 5. Spec format (one JSON per video, 20–45 s total)
 ```json
 {"slug": "Most_Powerful_Things_Ever_Filmed",
  "title": "The Most Powerful Things Ever Filmed 🤯 #shorts",
@@ -64,25 +95,28 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 - First segment is the hook: 1 punchy sentence, under 3 s, the most dramatic shot. Narration ~2.5 words/sec.
 - YouTube categories: 28 Science & Tech, 27 Education, 15 Pets & Animals, 19 Travel & Events, 2 Autos, 24 Entertainment.
 
-## 5. Render and check
+## 6. Render and check
 `TTS_MODEL_DIR=/home/claude/tts python3 pipeline/render.py spec.json /tmp/out`
 → `/tmp/out/<slug>.mp4` + `/tmp/out/<slug>.json` (title, description with full credits).
 Then **check every video**: duration 15–58 s (ffprobe), and extract ~6 frames across it and Read them.
 Fix anything wrong (black/blank footage, text overlapping, footage not matching narration) and re-render.
 Never post a video that failed a check.
 
-## 6. Publish
+## 7. Publish
 1. `python3 pipeline/publish.py /home/claude/shorts-media /tmp/out/*.mp4` → prints one raw URL per video.
 2. Buffer (organization "My organization" `6b18300de9d82d1540797a71`, YouTube channel "Weekly Status"
    `6b1830445ead0a865d5bbbc5`):
    - `list_posts` with status `scheduled`: the plan allows **10 scheduled posts**; never exceed it.
-   - `get_account` for currentTime; schedule today's 5 at **9:00, 12:00, 15:00, 18:00, 21:00 America/New_York**
-     (skip any slot already past; if the run is late, space the rest ≥ 90 min apart, last one by 23:00).
+   - `get_account` for currentTime. The **morning run** schedules at **8:00, 9:30, 11:00, 12:30, 14:00**; the
+     **afternoon run** at **15:30, 17:00, 18:30, 20:00, 21:30** (America/New_York, today). Skip slots already past;
+     if late, space the rest ≥ 60 min apart, last by 23:30. Count `scheduled` posts first and never exceed 10.
    - For each: `upload_asset` (url, name) → `create_post` with `schedulingType: automatic`,
      `mode: customScheduled`, `dueAt`, `text` = manifest description, `assets: [{video: {id}}]`,
-     `metadata.youtube = {type: "short", title, categoryId, privacy: "public", madeForKids: false}`.
-3. Append today's entries (date, slug, title, topic, clips used, Buffer post id) to `history.json`, commit to `main`
+     `metadata.youtube = {type: "short", title, categoryId, privacy: "public", madeForKids: false}`,
+     and `tagIds` for its format and topic (`list_tags`; create missing tags named `fmt:<format>` / `topic:<topic>`,
+     formats: compilation, news, record, curiosity, top5, explainer).
+3. Append today's entries (date, run, slug, title, format, topics, hook, voice, duration, clips, buffer_post) to `history.json`, commit to `main`
    and push (`git -c push.negotiate=true push origin main`).
 
-## 7. Report
-End with a short summary: the 5 titles, scheduled times, and anything skipped and why.
+## 8. Report
+End with a short summary: the titles and scheduled times, what the analytics said (morning run), and anything skipped and why.
