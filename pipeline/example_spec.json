@@ -1,0 +1,89 @@
+{
+ "slug": "Wild_Weather_Caught_On_Camera",
+ "title": "Earth's Wildest Weather Caught On Camera \ud83c\udf2a\ufe0f #shorts",
+ "description": "A wall of dust, a hurricane seen from space, and the tallest volcanic plume ever recorded. Which would you want to see in person?",
+ "hashtags": [
+  "#shorts",
+  "#weather",
+  "#science",
+  "#nature"
+ ],
+ "sources": "NASA Earth Observatory (Tonga plume), NOAA/NWS",
+ "hook_text": [
+  "EARTH'S WILDEST",
+  "WEATHER"
+ ],
+ "highlight": [
+  "HABOOB",
+  "DUST",
+  "WATERSPOUTS",
+  "TONGA",
+  "58",
+  "KILOMETERS",
+  "TALLEST",
+  "WILD",
+  "HURRICANE",
+  "SPACE",
+  "ERIN"
+ ],
+ "segments": [
+  {
+   "role": "hook",
+   "narration": "Earth's weather can get absolutely wild.",
+   "clip": "File:Close-Up View of Hunga Tonga-Hunga Ha\u2018apai Eruption (CIRA 2022-01-15 - nolabels).webm",
+   "start": 0.8,
+   "speed": 0.5,
+   "sfx": "rumble"
+  },
+  {
+   "narration": "This is a haboob, a giant wall of dust pushed out by thunderstorms, rolling across northern Mexico in 2025.",
+   "clip": "File:Haboob Forms in Northern Mexico (CIRA 2025-05-09 - portrait).webm",
+   "start": 0,
+   "speed": 1.0,
+   "label": "HABOOB",
+   "sfx": "wind",
+   "stamps": [
+    {
+     "text": "SEEN FROM SPACE",
+     "at": 1.0,
+     "size": 90,
+     "color": "white",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "narration": "And from space, a hurricane like Erin looks like a giant spinning galaxy of clouds.",
+   "clip": "File:Hurricane Erin Seen From International Space Station - 8-19-2025 (jsc2025m000148).webm",
+   "start": 25.0,
+   "speed": 3.0,
+   "label": "HURRICANE",
+   "sfx": "wind"
+  },
+  {
+   "narration": "And in 2022, the Hunga Tonga volcano blasted a plume 58 kilometers high, the tallest ever recorded.",
+   "clip": "File:Close-Up View of Hunga Tonga-Hunga Ha\u2018apai Eruption (CIRA 2022-01-15 - nolabels).webm",
+   "start": 0.0,
+   "speed": 0.45,
+   "label": "TONGA ERUPTION",
+   "sfx": "impact",
+   "stamps": [
+    {
+     "text": "",
+     "count_to": 58,
+     "fmt": "{:.0f} KM HIGH",
+     "at": 2.5,
+     "size": 150,
+     "y": 620
+    }
+   ]
+  },
+  {
+   "role": "outro",
+   "narration": "Which one would you want to see in person? Follow for more!",
+   "clip": "File:Haboob Forms in Northern Mexico (CIRA 2025-05-09 - portrait).webm",
+   "start": 5.0,
+   "speed": 0.8
+  }
+ ]
+}
