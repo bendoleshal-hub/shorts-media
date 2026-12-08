@@ -40,6 +40,111 @@
     "aviation"
    ],
    "run": "manual"
+  },
+  {
+   "date": "2026-12-08",
+   "run": "afternoon",
+   "slug": "Geminids_2026_Peak_This_Weekend",
+   "title": "The Geminid Meteor Shower Peaks This Sunday Night ☄️ #shorts",
+   "topic": "Geminids 2026 peak Dec 13-14",
+   "format": "news",
+   "topics": [
+    "space",
+    "astronomy"
+   ],
+   "hook": "One of the best meteor showers of the year peaks this Sunday night.",
+   "voice": "af_heart",
+   "duration": 30.8,
+   "clips": [
+    "File:What's Up- December 2026 Skywatching Tips from NASA (JPL-20261130-WHATSUf-0001-Whats Up December 2026).webm",
+    "ia:nps-video-care-nightfall",
+    "ia:nps-video-deva-reels---geminids-meteor-shower"
+   ],
+   "buffer_post": "6b184f2292559be29290e316",
+   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+  },
+  {
+   "date": "2026-12-08",
+   "run": "afternoon",
+   "slug": "LA_Built_A_Bridge_For_Mountain_Lions",
+   "title": "LA Just Opened a $114 Million Bridge… for Mountain Lions 🦁 #shorts",
+   "topic": "Wallis Annenberg Wildlife Crossing opens",
+   "format": "news",
+   "topics": [
+    "animals",
+    "wildlife"
+   ],
+   "hook": "Los Angeles just opened a bridge built for mountain lions.",
+   "voice": "am_michael",
+   "duration": 37.7,
+   "clips": [
+    "File:Drone video of Kolu wildlife overpass in Estonia.webm",
+    "File:Mountain Lion (Puma concolor).webm",
+    "File:Mountain lion kittens at den (29993254843).webm"
+   ],
+   "buffer_post": "6b184f347c0d254cb1220cf7",
+   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+  },
+  {
+   "date": "2026-12-08",
+   "run": "afternoon",
+   "slug": "Fish_From_The_1800s_Still_Swimming",
+   "title": "These Fish Hatched in the 1800s… and They're Still Alive 🐟 #shorts",
+   "topic": "130-year-old blue suckers, Missouri River",
+   "format": "record",
+   "topics": [
+    "animals",
+    "nature"
+   ],
+   "hook": "Some fish in a Montana river hatched in the 1800s, and they're still swimming.",
+   "voice": "af_heart",
+   "duration": 37.1,
+   "clips": [
+    "File:Missouri River fishes (36002200981).webm"
+   ],
+   "buffer_post": "6b184f34a80e1f4a25cd74f4",
+   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+  },
+  {
+   "date": "2026-12-08",
+   "run": "afternoon",
+   "slug": "Closest_Full_Moon_Since_2018",
+   "title": "The Closest Full Moon in Almost 9 Years Rises Before Christmas 🌕 #shorts",
+   "topic": "Dec 23 Cold Supermoon, closest since 2018",
+   "format": "curiosity",
+   "topics": [
+    "space",
+    "astronomy"
+   ],
+   "hook": "The closest full moon in almost nine years rises just before Christmas.",
+   "voice": "bm_george",
+   "duration": 35.4,
+   "clips": [
+    "nasa:GSFC_20150831_Supermoon_m11981_Eclipse",
+    "nasa:MAF_20230801_SupermoonTL",
+    "nasa:a2_flyby_1min_2160p30"
+   ],
+   "buffer_post": "6b184f345c20a29e3c590c5b",
+   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+  },
+  {
+   "date": "2026-12-08",
+   "run": "afternoon",
+   "slug": "Record_El_Nino_Winter_2026",
+   "title": "This Winter's El Niño Could Be the Strongest Ever Recorded 🌊 #shorts",
+   "topic": "Possible record El Nino winter 2026-27",
+   "format": "explainer",
+   "topics": [
+    "weather"
+   ],
+   "hook": "Forecasters say this winter's El Niño could be the strongest on record.",
+   "voice": "am_puck",
+   "duration": 36.9,
+   "clips": [
+    "nasa:GSFC_20170526_ElNino_m12601_3D"
+   ],
+   "buffer_post": "6b184f355c20a29e3c590c86",
+   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
   }
  ]
 }
