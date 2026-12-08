@@ -110,6 +110,7 @@ Never post a video that failed a check.
    - `get_account` for currentTime. The **morning run** schedules at **8:00, 9:30, 11:00, 12:30, 14:00**; the
      **afternoon run** at **15:30, 17:00, 18:30, 20:00, 21:30** (America/New_York, today). Skip slots already past;
      if late, space the rest ≥ 60 min apart, last by 23:30. Count `scheduled` posts first and never exceed 10.
+     Never schedule within 45 min of a post already scheduled for the channel; shift to the nearest free gap.
    - For each: `upload_asset` (url, name) → `create_post` with `schedulingType: automatic`,
      `mode: customScheduled`, `dueAt`, `text` = manifest description, `assets: [{video: {id}}]`,
      `metadata.youtube = {type: "short", title, categoryId, privacy: "public", madeForKids: false}`,
