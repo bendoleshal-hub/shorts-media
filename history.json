@@ -61,7 +61,8 @@
     "ia:nps-video-deva-reels---geminids-meteor-shower"
    ],
    "buffer_post": "6b184f2292559be29290e316",
-   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+   "status": "scheduled 2026-12-09T08:00-05:00 (morning run 2026-12-09)",
+   "scheduled_for": "2026-12-09T08:00-05:00"
   },
   {
    "date": "2026-12-08",
@@ -83,7 +84,8 @@
     "File:Mountain lion kittens at den (29993254843).webm"
    ],
    "buffer_post": "6b184f347c0d254cb1220cf7",
-   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+   "status": "scheduled 2026-12-09T09:30-05:00 (morning run 2026-12-09)",
+   "scheduled_for": "2026-12-09T09:30-05:00"
   },
   {
    "date": "2026-12-08",
@@ -103,7 +105,8 @@
     "File:Missouri River fishes (36002200981).webm"
    ],
    "buffer_post": "6b184f34a80e1f4a25cd74f4",
-   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+   "status": "scheduled 2026-12-09T11:00-05:00 (morning run 2026-12-09)",
+   "scheduled_for": "2026-12-09T11:00-05:00"
   },
   {
    "date": "2026-12-08",
@@ -125,7 +128,7 @@
     "nasa:a2_flyby_1min_2160p30"
    ],
    "buffer_post": "6b184f345c20a29e3c590c5b",
-   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day; Dec 9 slots used by other drafts)"
   },
   {
    "date": "2026-12-08",
@@ -144,7 +147,7 @@
     "nasa:GSFC_20170526_ElNino_m12601_3D"
    ],
    "buffer_post": "6b184f355c20a29e3c590c86",
-   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day and Dec 8 was full)"
+   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day; Dec 9 slots used by other drafts)"
   }
  ]
 }

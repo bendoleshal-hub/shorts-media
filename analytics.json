@@ -1,1 +1,71 @@
-{"updated": null, "posts": [], "by_format": {}, "by_topic": {}, "winners": [], "losers": [], "plan": "explore: not enough data yet"}
+{
+ "updated": "2026-12-09T04:40:00-05:00",
+ "posts": [
+  {
+   "buffer_post": "6b1831dea0446585642b7af7",
+   "slug": "Most_Powerful_Things_Ever_Filmed",
+   "format": "compilation",
+   "sent": "2026-12-08T19:01Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "metrics_updated": "2026-12-08T19:03Z",
+   "note": "metrics snapshot taken 2 min after send; not refreshed"
+  },
+  {
+   "buffer_post": "6b183b4bdb024893293aab10",
+   "slug": "Wild_Weather_Caught_On_Camera",
+   "format": "compilation",
+   "sent": "2026-12-08T22:00Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "metrics_updated": "2026-12-08T22:03Z",
+   "note": "stale snapshot"
+  },
+  {
+   "buffer_post": "6b183b4bed829864971fa6c9",
+   "slug": "Top5_Most_Expensive_Private_Jets",
+   "format": "top5",
+   "sent": "2026-12-09T01:01Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "metrics_updated": "2026-12-09T01:03Z",
+   "note": "stale snapshot"
+  },
+  {
+   "source": "pre-Buffer uploads (via network, not in history.json; format unknown)",
+   "snapshot": "2026-12-08T16:28Z",
+   "views": {
+    "vjZ9UtOEJRw": 410,
+    "up_m1fPqVIE": 358,
+    "R0Rr3Za0VP0": 294,
+    "-MVfKxwGr9U": 5,
+    "2ONa0aJEMB4": 5,
+    "SpOCeP9twfo": 3,
+    "G4B6SOSwQwY": 0,
+    "N0sh5duY_1I": 0,
+    "w829BwBAHiI": 0
+   },
+   "likes": {
+    "vjZ9UtOEJRw": 8,
+    "up_m1fPqVIE": 7,
+    "R0Rr3Za0VP0": 5,
+    "-MVfKxwGr9U": 2,
+    "2ONa0aJEMB4": 2,
+    "SpOCeP9twfo": 2
+   }
+  }
+ ],
+ "by_format": {},
+ "by_topic": {},
+ "winners": [],
+ "losers": [],
+ "notes": [
+  "Buffer has not refreshed metrics for any Buffer-sent post since send time, so there is no usable per-format data yet.",
+  "0 posts with >=48h of data and a known format; runbook threshold is 20.",
+  "Buffer enforces max 3 YouTube posts per day per channel (confirmed 2026-12-09: 4th schedule refused). 10/day is not achievable through Buffer."
+ ],
+ "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today."
+}
