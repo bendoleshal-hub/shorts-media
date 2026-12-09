@@ -1,6 +1,6 @@
 # Weekly Status Shorts — daily runbook
 
-Goal: every day, publish **10 high-quality, fact-checked YouTube Shorts** (two runs of 5) to the "Weekly Status" channel through Buffer,
+Goal: every day, publish **3 high-quality, fact-checked YouTube Shorts** (one morning run) to the "Weekly Status" channel through Buffer,
 built from **real public-domain / Creative Commons footage** (NASA library, Wikimedia Commons, Internet Archive),
 with an AI voiceover, word-by-word captions, stat callouts, music and sound effects. The owner does not review
 videos, so quality and accuracy checks below are mandatory, not optional.
@@ -13,7 +13,7 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 3. `bash /home/claude/repo_main/pipeline/setup.sh` (installs the Kokoro voice model, ~350 MB; prints `setup ok`).
 4. Read `history.json` so no topic or clip is repeated within 30 days.
 
-## 1. Learn from performance (morning run only; afternoon run reads the result)
+## 1. Learn from performance
 1. Buffer `list_posts` (channel "Weekly Status", status `sent`, `includeMetrics: true`, sent in the last 21 days, page through all).
 2. For each post compute: views, likes (reactions), comments, hours since sent, **views per hour of age**
    (age capped at 72 h), and like rate = likes / views. Match each post to `history.json` by Buffer post id to get
@@ -24,14 +24,16 @@ videos, so quality and accuracy checks below are mandatory, not optional.
    re-uploads or near-copies), **~30 % explore** new formats/topics. Retire a format/topic after 6+ posts that sit
    in the bottom third. Until 20 posts have ≥ 48 h of data, stay mostly in explore mode.
 
-## 2. Pick 5 topics (trending first)
+## 2. Pick up to 3 topics (trending first)
 - Use WebSearch for what people are watching/searching **today**: big science/space/weather/nature news, launches,
   eruptions, storms, eclipses, record events, anniversaries, viral animal/nature stories.
 - Follow the plan from step 1. Each topic must be **filmable with free footage** (step 4) before committing to it.
 - Never repeat a topic used in the last 30 days (`history.json`) unless it is a clear winner, and then only with new
   footage and a new angle.
-- Mix formats across the 5: e.g. 2 news-hook explainers ("NASA just…", "This volcano erupted…"), 2 compilations
-  ("Most powerful X ever filmed"), 1 curiosity ("What X looks like from space").
+- Mix formats across the day's videos: e.g. a news-hook explainer ("NASA just…"), a compilation ("Most powerful X ever
+  filmed"), a curiosity ("What X looks like from space").
+- **Use waiting drafts first.** Buffer drafts that are verified and still timely fill slots before new renders; only
+  render as many new videos as there are slots left. Delete nothing; drop a draft from consideration if its facts went stale.
 - Vary hooks, voices (`am_puck`, `am_michael`, `af_heart`, `bm_george`), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
@@ -107,10 +109,16 @@ Never post a video that failed a check.
 2. Buffer (organization "My organization" `6b18300de9d82d1540797a71`, YouTube channel "Weekly Status"
    `6b1830445ead0a865d5bbbc5`):
    - `list_posts` with status `scheduled`: the plan allows **10 scheduled posts**; never exceed it.
-   - `get_account` for currentTime. The **morning run** schedules at **8:00, 9:30, 11:00, 12:30, 14:00**; the
-     **afternoon run** at **15:30, 17:00, 18:30, 20:00, 21:30** (America/New_York, today). Skip slots already past;
-     if late, space the rest ≥ 60 min apart, last by 23:30. Count `scheduled` posts first and never exceed 10.
-     Never schedule within 45 min of a post already scheduled for the channel; shift to the nearest free gap.
+   - **Posting limit (confirmed 2026-12-09): Buffer refuses a YouTube post if 3 posts already went out on this channel in
+     the previous 24 hours** ("daily posting limit for this channel has been reached"). Posts sent directly on YouTube
+     probably count too. So: max **3 posts per rolling 24 h**.
+   - `get_account` for currentTime. `list_posts` (statuses sent + scheduled) and take the 3 most recent sent/scheduled
+     times T1 ≤ T2 ≤ T3. The 3 new slots are **T1 + 24 h 15 min, T2 + 24 h 15 min, T3 + 24 h 15 min** (use `sentAt` when
+     sent, else `dueAt`). If a slot is earlier than now + 30 min, use now + 30 min (then re-space the rest ≥ 60 min apart
+     and still ≥ 24 h 15 min after their predecessor). If a slot falls between 00:00 and 07:00 ET, move it to 07:00 ET (or
+     later, keeping ≥ 60 min spacing). The 15-minute margin matters: Buffer sends ~1 min late, so exactly 24 h is too soon.
+   - Before finishing, `list_posts` with status `error`: if any post failed with the daily-limit message, reschedule it
+     to the next valid slot instead of leaving it failed, and notify the owner.
    - For each: `upload_asset` (url, name) → `create_post` with `schedulingType: automatic`,
      `mode: customScheduled`, `dueAt`, `text` = manifest description, `assets: [{video: {id}}]`,
      `metadata.youtube = {type: "short", title, categoryId, privacy: "public", madeForKids: false}`,
