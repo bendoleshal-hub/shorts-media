@@ -61,8 +61,8 @@
     "ia:nps-video-deva-reels---geminids-meteor-shower"
    ],
    "buffer_post": "6b184f2292559be29290e316",
-   "status": "scheduled 2026-12-09T08:00-05:00 (morning run 2026-12-09)",
-   "scheduled_for": "2026-12-09T08:00-05:00"
+   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T15:30-05:00 (afternoon run 2026-12-09)",
+   "scheduled_for": "2026-12-09T15:30-05:00"
   },
   {
    "date": "2026-12-08",
@@ -84,8 +84,8 @@
     "File:Mountain lion kittens at den (29993254843).webm"
    ],
    "buffer_post": "6b184f347c0d254cb1220cf7",
-   "status": "scheduled 2026-12-09T09:30-05:00 (morning run 2026-12-09)",
-   "scheduled_for": "2026-12-09T09:30-05:00"
+   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T18:30-05:00 (afternoon run 2026-12-09)",
+   "scheduled_for": "2026-12-09T18:30-05:00"
   },
   {
    "date": "2026-12-08",
@@ -105,8 +105,8 @@
     "File:Missouri River fishes (36002200981).webm"
    ],
    "buffer_post": "6b184f34a80e1f4a25cd74f4",
-   "status": "scheduled 2026-12-09T11:00-05:00 (morning run 2026-12-09)",
-   "scheduled_for": "2026-12-09T11:00-05:00"
+   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T21:30-05:00 (afternoon run 2026-12-09)",
+   "scheduled_for": "2026-12-09T21:30-05:00"
   },
   {
    "date": "2026-12-08",

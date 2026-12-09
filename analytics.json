@@ -65,7 +65,8 @@
  "notes": [
   "Buffer has not refreshed metrics for any Buffer-sent post since send time, so there is no usable per-format data yet.",
   "0 posts with >=48h of data and a known format; runbook threshold is 20.",
-  "Buffer enforces max 3 YouTube posts per day per channel (confirmed 2026-12-09: 4th schedule refused). 10/day is not achievable through Buffer."
+  "Buffer enforces max 3 YouTube posts per day per channel (confirmed 2026-12-09: 4th schedule refused). 10/day is not achievable through Buffer.",
+  "2026-12-09 afternoon: all 3 morning posts (8:00, 9:30, 11:00 ET) FAILED in Buffer: 'daily posting limit for this channel has been reached'. Fits a 3-posts-per-rolling-24h cap (Dec 8 sends at 19:01Z, 22:00Z, 01:01Z were still in the window). Rescheduled to 15:30, 18:30, 21:30 ET, after each old send ages out. Plan for next runs: max 3 per rolling 24h and keep >=24h after the 3rd-most-recent send."
  ],
- "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today."
+ "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots."
 }
