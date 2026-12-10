@@ -37,10 +37,33 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 - Vary hooks, voices (`am_puck`, `am_michael`, `af_heart`, `bm_george`), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
+## Main format: "Ranking … Moments" (adopted 2026-12-10, modelled on RankZilla's strategy)
+Owner asked to follow the RankZilla channel's strategy (1.8M subs; top Shorts 31M–86M views). What they do: a black header
+"Ranking **Best/Funniest/Craziest** (red) **X** (yellow) Moments", numbers 1–6 down the left, 5–6 fast clips (3–5 s each),
+each slot filled with a 1–3 word label + emoji (or a score like "2/10") as its clip plays, slots filled out of order with
+#1 saved for last, no outro. **We copy the strategy, never their videos.** Their clips are other creators' viral videos;
+reposting those is copyright infringement and "reused content" that YouTube refuses to monetize.
+- **2 of the 3 daily videos use this format** (`"template": "ranking"`, see `pipeline/example_ranking_spec.json`);
+  the 3rd stays a trending news/explainer/curiosity Short.
+- Footage only from the sources in section 4 (public domain / CC). Good fits: rocket tests and launches, ISS zero-g
+  moments, aircraft (NASA Armstrong), lightning/tornadoes/hurricanes (NOAA/NASA), eruptions (USGS), wildlife (NPS/USFWS
+  on Commons), slow-motion science. People-fail comedy isn't available under free licences, so don't fake it.
+- Spec fields: `rank_header` (two lines of [text, color] runs), per segment `rank`, `rank_label` (1–3 words),
+  `rank_emoji`, optional `rank_color`; `narration` may be "" with an explicit `dur` (seconds).
+- Keep one short spoken line per clip with a verified fact (the added value that keeps the channel monetizable);
+  20–35 s total. Order segments so the reveal goes out of order and #1 is last; end #1 with a comment prompt
+  ("What's your number one?").
+- Every clip must be strong on its own: bright, clear action in the 9:16 crop. Skip dark or empty footage (check frames).
+- Titles: "Ranking <Adjective> <Topic> Moments <emoji> #shorts". Vary the adjective and topic; no two ranking videos
+  in the same week on the same topic. Don't copy RankZilla's "DON'T CHECK THE SOUND" caption unless the audio
+  really delivers something; titles and captions must match the video.
+- Format tag: `fmt:ranking`.
+
 ## YouTube monetization guidelines (always)
 - The Partner Program rejects "inauthentic" (mass-produced, repetitive) content and reused content without added
-  value. Every video needs its own script, angle, footage edit, stat callouts and research. Rotate formats, hooks,
-  voices, music seeds and on-screen text styles; no two videos the same day may share a title pattern.
+  value. Every video needs its own script, angle, footage edit, stat callouts and research. Rotate hooks,
+  voices, music seeds and topics; the two daily ranking videos share the series header but must differ in topic,
+  adjective and footage, and the third video uses a different format.
 - Original commentary and verified facts are the added value — never post a bare clip.
 - Advertiser-friendly only: no graphic injury or death, disasters framed with respect, no shock thumbnails/titles,
   no misleading claims ("you won't believe" is fine, false facts are not).
@@ -123,7 +146,7 @@ Never post a video that failed a check.
      `mode: customScheduled`, `dueAt`, `text` = manifest description, `assets: [{video: {id}}]`,
      `metadata.youtube = {type: "short", title, categoryId, privacy: "public", madeForKids: false}`,
      and `tagIds` for its format and topic (`list_tags`; create missing tags named `fmt:<format>` / `topic:<topic>`,
-     formats: compilation, news, record, curiosity, top5, explainer).
+     formats: ranking, compilation, news, record, curiosity, top5, explainer).
 3. Append today's entries (date, run, slug, title, format, topics, hook, voice, duration, clips, buffer_post) to `history.json`, commit to `main`
    and push (`git -c push.negotiate=true push origin main`).
 

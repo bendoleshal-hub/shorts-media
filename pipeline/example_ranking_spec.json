@@ -1,0 +1,98 @@
+{
+ "slug": "Ranking_Craziest_Rocket_Test_Moments",
+ "template": "ranking",
+ "title": "Ranking Craziest Rocket Test Moments 🚀 #shorts",
+ "description": "Five real NASA rocket tests, ranked. Which one is your number one?",
+ "hashtags": [
+  "#shorts",
+  "#nasa",
+  "#rocket",
+  "#space",
+  "#engineering"
+ ],
+ "category": "28",
+ "sources": "NASA Image and Video Library descriptions for each clip (Stennis RS-25 test June 8, 2023; Marshall RDRE test Sept. 2023; Ascent Abort-2, July 2, 2019; SLS LOX tank test-to-failure, June 2020; Green Run hot fire, March 18, 2021)",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music_seed": 23,
+ "rank_header": [
+  [
+   [
+    "Ranking ",
+    "white"
+   ],
+   [
+    "Craziest",
+    "red"
+   ]
+  ],
+  [
+   [
+    "Rocket Test",
+    "yellow"
+   ],
+   [
+    " Moments",
+    "white"
+   ]
+  ]
+ ],
+ "highlight": [
+  "113",
+  "251",
+  "1.6"
+ ],
+ "segments": [
+  {
+   "narration": "This engine fired for over eight minutes, at up to 113 percent power.",
+   "clip": "nasa:SSC_2023-06-08_RS-25_Engine_Test",
+   "start": 1180,
+   "rank": 3,
+   "rank_label": "113% power",
+   "rank_emoji": "🔥",
+   "sfx": "rumble",
+   "zoom": 0.08
+  },
+  {
+   "narration": "A detonation engine. It fired for a record 251 seconds.",
+   "clip": "nasa:PN068 HF-12-hd 09-27-2023",
+   "start": 30,
+   "rank": 5,
+   "rank_label": "Detonation",
+   "rank_emoji": "⚡",
+   "sfx": "rush",
+   "focus_x": 0.25
+  },
+  {
+   "narration": "Orion's escape system, yanking the capsule off its booster in mid-air.",
+   "clip": "nasa:SI009M-clip_h264",
+   "start": 21,
+   "rank": 4,
+   "rank_label": "Eject!",
+   "rank_emoji": "😳",
+   "sfx": "wind",
+   "focus_x": 0.35
+  },
+  {
+   "narration": "NASA crushed this rocket tank until it burst. On purpose.",
+   "clip": "nasa:MSFC_2020_XP_SLS_V_0130_PD002-Test-Case-TTF-4697 LOX Tank Test-to-Failure color-1_06242020_timelapse",
+   "start": 22,
+   "rank": 2,
+   "rank_label": "On purpose",
+   "rank_emoji": "💥",
+   "sfx": "impact",
+   "focus_x": 0.3
+  },
+  {
+   "narration": "Four engines, 1.6 million pounds of thrust, eight full minutes. What's your number one?",
+   "clip": "nasa:0158 35sec Green Run Clip 03182021",
+   "start": 9.5,
+   "rank": 1,
+   "rank_label": "All 4 engines",
+   "rank_emoji": "🤯",
+   "rank_color": "yellow",
+   "sfx": "rumble",
+   "shake": true
+  }
+ ]
+}

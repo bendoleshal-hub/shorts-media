@@ -8,10 +8,40 @@ import sys, os, re, math, json, random, subprocess, wave
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image, ImageDraw
-from engine import tts, word_times, text, font, make_music, ease_back, ease_out, clamp, YEL, WHITE, INK, SR, W, H, FPS
+from engine import tts, word_times, text, font, make_music, ease_back, ease_out, clamp, paste_emoji, YEL, WHITE, INK, SR, W, H, FPS
 import commons, sources
 
 COLORS = {"yellow": YEL, "white": WHITE, "red": (255, 70, 60), "green": (60, 220, 100), "cyan": (80, 220, 255)}
+RANK_HDR = 300  # px height of the black title header in ranking mode
+
+def draw_rank_header(d, header):
+    """header: list of lines; each line is a list of [text, color] runs, centred."""
+    d.rectangle([0, 0, W, RANK_HDR], fill=(0, 0, 0))
+    ys = [105, 215] if len(header) == 2 else [150]
+    for line, y in zip(header, ys):
+        sz = 88
+        while sum(d.textlength(t, font=font(sz)) for t, _ in line) > W - 80 and sz > 40: sz -= 4
+        f = font(sz); x = W / 2 - sum(d.textlength(t, font=f) for t, _ in line) / 2
+        for t, c in line:
+            d.text((x, y), t, font=f, fill=COLORS.get(c, WHITE), anchor="lm", stroke_width=5, stroke_fill=(0, 0, 0))
+            x += d.textlength(t, font=f)
+
+def draw_rank_list(img, d, beats, cur, t, n):
+    """Numbers 1..n down the left; a slot shows its label/emoji from the moment its clip starts."""
+    for k in range(1, n + 1):
+        y = 470 + (k - 1) * 118
+        text(d, f"{k}.", 70, y, 84, YEL, 1.0, 7, shadow=False)
+        for b in beats:
+            if b.get("rank") != k or b["idx"] > cur["idx"]: continue
+            u = 1.0 if b["idx"] < cur["idx"] else clamp(t / .3)
+            if u <= 0: continue
+            lab = b.get("rank_label", ""); col = COLORS.get(b.get("rank_color", "white"), WHITE)
+            f = font(46); x = 125
+            if lab:
+                d.text((x, y + 4), lab, font=f, fill=col, anchor="lm", stroke_width=5, stroke_fill=(0, 0, 0))
+                x += d.textlength(lab, font=f) + 34
+            if b.get("rank_emoji"): paste_emoji(img, b["rank_emoji"], x, y + 2, 54 * ease_back(u))
+
 
 def render(spec_path, out_dir):
     spec = json.load(open(spec_path)); slug = spec["slug"]
@@ -21,8 +51,11 @@ def render(spec_path, out_dir):
     segs = spec["segments"]; beats = []; t = 0.0; credits = {}
     for i, s in enumerate(segs):
         path, m = sources.fetch(s["clip"]); credits[m["title"]] = m
-        a = tts(s["narration"], os.path.join(work, f"vo_{i}.wav"), voice=spec.get("voice", "am_puck"), speed=spec.get("speed", 1.22))
-        dur = len(a) / SR + (0.3 if i < len(segs) - 1 else 0.8) + (0.15 if i == 0 else 0)
+        if s.get("narration", "").strip():
+            a = tts(s["narration"], os.path.join(work, f"vo_{i}.wav"), voice=spec.get("voice", "am_puck"), speed=spec.get("speed", 1.22))
+            dur = max(len(a) / SR + (0.3 if i < len(segs) - 1 else 0.8) + (0.15 if i == 0 else 0), float(s.get("dur", 0)))
+        else:  # silent segment (music + sfx only): explicit duration
+            a = np.zeros(1); dur = float(s["dur"])
         beats.append(dict(s, clip_start=float(s.get("start", 0)), path=path, meta=m, start=t, dur=dur, audio=a, idx=i)); t += dur
     T = t
     if T > 58: print(f"WARNING: {slug} runs {T:.1f}s; Shorts should stay under 60s")
@@ -40,8 +73,11 @@ def render(spec_path, out_dir):
     # overlay pass
     words = []
     for b in beats:
+        if not b.get("narration", "").strip(): continue
         off = b["start"] + (0.15 if b["idx"] == 0 else 0.05)
         for w, ws, we in word_times(b["narration"], len(b["audio"]) / SR): words.append((w, off + ws, off + we))
+    ranking = spec.get("template") == "ranking"
+    n_ranks = max([b.get("rank", 0) for b in beats] + [0])
     over = os.path.join(work, "over.mp4"); nf = int(round(T * FPS))
     dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", base, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -66,11 +102,13 @@ def render(spec_path, out_dir):
             img = img.transform(img.size, Image.AFFINE, (1, 0, rnd.randint(-14, 14), 0, 1, rnd.randint(-14, 14)))
         d = ImageDraw.Draw(img)
         role = b.get("role")
-        if role in ("hook", "outro"):
+        if ranking:
+            draw_rank_header(d, spec["rank_header"]); draw_rank_list(img, d, beats, b, t, n_ranks)
+        elif role in ("hook", "outro"):
             lines = spec.get("hook_text" if role == "hook" else "outro_text", ["COMMENT", "& FOLLOW"] if role == "outro" else [])
             for j, ln in enumerate(lines):
                 text(d, ln, W / 2, 330 + j * 140, 120 if j == 0 else 92, YEL if j == 0 else WHITE, (t - .25 * j) / .3, 14 if j == 0 else 12)
-        if b.get("label"):
+        if b.get("label") and not ranking:
             u = ease_back(t / .35)
             if u > 0:
                 f = font(64 * u); tw = d.textlength(b["label"], font=f); cw = tw + 80 * u; x0 = W / 2 - cw / 2
@@ -95,7 +133,7 @@ def render(spec_path, out_dir):
             text(d, clean, W / 2, 1380, sz, col, (gt - ws) / .12 * .9 + .1, 14)
         cred = b.get("credit") or credit_short(b["meta"])
         d.text((40, H - 330), cred, font=font(26), fill=(235, 235, 235), stroke_width=3, stroke_fill=(0, 0, 0))
-        d.rectangle([0, 0, W, 12], fill=INK); d.rectangle([0, 0, int(W * gt / T), 12], fill=YEL)
+        if not ranking: d.rectangle([0, 0, W, 12], fill=INK); d.rectangle([0, 0, int(W * gt / T), 12], fill=YEL)
         enc.stdin.write(img.tobytes())
     enc.stdin.close(); assert enc.wait() == 0; dec.stdout.close(); dec.wait()
     # audio
