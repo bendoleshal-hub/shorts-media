@@ -61,7 +61,7 @@
     "ia:nps-video-deva-reels---geminids-meteor-shower"
    ],
    "buffer_post": "6b184f2292559be29290e316",
-   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T15:30-05:00 (afternoon run 2026-12-09)",
+   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T15:30-05:00 (afternoon run 2026-12-09); sent OK",
    "scheduled_for": "2026-12-09T15:30-05:00"
   },
   {
@@ -84,7 +84,7 @@
     "File:Mountain lion kittens at den (29993254843).webm"
    ],
    "buffer_post": "6b184f347c0d254cb1220cf7",
-   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T18:30-05:00 (afternoon run 2026-12-09)",
+   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T18:30-05:00 (afternoon run 2026-12-09); sent OK",
    "scheduled_for": "2026-12-09T18:30-05:00"
   },
   {
@@ -105,7 +105,7 @@
     "File:Missouri River fishes (36002200981).webm"
    ],
    "buffer_post": "6b184f34a80e1f4a25cd74f4",
-   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T21:30-05:00 (afternoon run 2026-12-09)",
+   "status": "morning 2026-12-09 slot failed in Buffer (channel daily posting limit); rescheduled 2026-12-09T21:30-05:00 (afternoon run 2026-12-09); sent OK",
    "scheduled_for": "2026-12-09T21:30-05:00"
   },
   {
@@ -128,7 +128,8 @@
     "nasa:a2_flyby_1min_2160p30"
    ],
    "buffer_post": "6b184f345c20a29e3c590c5b",
-   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day; Dec 9 slots used by other drafts)"
+   "status": "scheduled 2026-12-10T18:46-05:00 (morning run 2026-12-10); facts re-checked vs Star Walk + Space.com today",
+   "scheduled_for": "2026-12-10T18:46-05:00"
   },
   {
    "date": "2026-12-08",
@@ -147,7 +148,30 @@
     "nasa:GSFC_20170526_ElNino_m12601_3D"
    ],
    "buffer_post": "6b184f355c20a29e3c590c86",
-   "status": "draft (not scheduled: Buffer allows 3 YouTube posts/day; Dec 9 slots used by other drafts)"
+   "status": "scheduled 2026-12-10T21:47-05:00 (morning run 2026-12-10); hedged claim still consistent with WMO Dec 3 report (strongest since 1950) and NOAA (not yet a record)",
+   "scheduled_for": "2026-12-10T21:47-05:00"
+  },
+  {
+   "date": "2026-12-10",
+   "run": "morning",
+   "slug": "Gorilla_Sisters_Living_Ladder",
+   "title": "Two Gorilla Sisters Teamed Up to Beat an Electric Barrier 🦍 #shorts",
+   "topic": "Ramat Gan Safari gorillas Amelia & Lisha living ladder (Primates 2026)",
+   "format": "news",
+   "topics": [
+    "animals",
+    "wildlife"
+   ],
+   "hook": "Two gorilla sisters beat an electric barrier by teaming up.",
+   "voice": "af_heart",
+   "duration": 37.4,
+   "clips": [
+    "File:Gorillas in Ueno Zoo - 2009 Aug.webm",
+    "File:Western lowland gorillas (mom and baby).webm"
+   ],
+   "buffer_post": "6b1a7a25d9fea6d0382e5882",
+   "status": "scheduled",
+   "scheduled_for": "2026-12-10T15:46-05:00"
   }
  ]
 }
