@@ -172,6 +172,74 @@
    "buffer_post": "6b1a7a25d9fea6d0382e5882",
    "status": "scheduled",
    "scheduled_for": "2026-12-10T15:46-05:00"
+  },
+  {
+   "date": "2026-12-11",
+   "run": "morning",
+   "slug": "Snake_From_1965_Is_A_New_Species",
+   "title": "A Snake Collected in 1965 Just Became a Brand-New Species 🐍 #shorts",
+   "format": "news",
+   "topics": [
+    "animals",
+    "reptiles"
+   ],
+   "hook": "Collected in 1965, just turned out to be a new species",
+   "voice": "am_puck",
+   "duration": 39.8,
+   "clips": [
+    "File:Angry Eastern Garter Snake.webm",
+    "File:Blackneck garter snake (Thamnophis cyrtopsis).webm",
+    "File:Tower In Mashpi Cloud Forest.webm"
+   ],
+   "buffer_post": "6b1bca939ec8fcea655d8029",
+   "scheduled": "2026-12-11T16:02:00-05:00"
+  },
+  {
+   "date": "2026-12-11",
+   "run": "morning",
+   "slug": "Ranking_Wildest_Yellowstone_Animal_Moments",
+   "title": "Ranking Wildest Yellowstone Animal Moments 🦬 #shorts",
+   "format": "ranking",
+   "topics": [
+    "animals",
+    "wildlife",
+    "yellowstone"
+   ],
+   "hook": "Ranking header, #4 elk bugle first",
+   "voice": "bm_george",
+   "duration": 25.0,
+   "clips": [
+    "ia:nps-video-yell-elk-bugle-one",
+    "ia:nps-video-yell-bison-in-snow-close-up",
+    "ia:nps-video-yell-minute-out-in-it-collaring-a-wolf",
+    "ia:nps-video-yell-bull-elk-ramming-cars-in-mammoth-hot-springs",
+    "ia:nps-video-yell-old-faithful-webcam-bison-herd-chasing-grizzly-bear"
+   ],
+   "buffer_post": "6b1bca9353133fb5cc3dac40",
+   "scheduled": "2026-12-11T19:02:00-05:00"
+  },
+  {
+   "date": "2026-12-11",
+   "run": "morning",
+   "slug": "Ranking_Craziest_Rocket_Test_Moments",
+   "title": "Ranking Craziest Rocket Test Moments 🚀 #shorts",
+   "format": "ranking",
+   "topics": [
+    "space",
+    "engineering"
+   ],
+   "hook": "Ranking header, #3 RS-25 113% power first",
+   "voice": "am_michael",
+   "duration": 24.2,
+   "clips": [
+    "nasa:SSC_2023-06-08_RS-25_Engine_Test",
+    "nasa:PN068 HF-12-hd 09-27-2023",
+    "nasa:SI009M-clip_h264",
+    "nasa:MSFC_2020_XP_SLS_V_0130_PD002-Test-Case-TTF-4697 LOX Tank Test-to-Failure color-1_06242020_timelapse",
+    "nasa:0158 35sec Green Run Clip 03182021"
+   ],
+   "buffer_post": "6b1bcaa03075f3a7d0263cba",
+   "scheduled": "2026-12-12T07:00:00-05:00"
   }
  ]
 }

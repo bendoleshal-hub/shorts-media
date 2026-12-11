@@ -1,125 +1,232 @@
 {
- "updated": "2026-12-10T05:10:00-05:00",
+ "updated": "2026-12-11T05:05:00-05:00",
  "posts": [
   {
-   "buffer_post": "6b1831dea0446585642b7af7",
-   "slug": "Most_Powerful_Things_Ever_Filmed",
-   "format": "compilation",
-   "sent": "2026-12-08T19:01Z",
-   "views": 4,
-   "likes": 0,
-   "comments": 0,
-   "metrics_updated": "2026-12-09T18:25Z",
-   "views_per_hour": 0.17
-  },
-  {
-   "buffer_post": "6b183b4bdb024893293aab10",
-   "slug": "Wild_Weather_Caught_On_Camera",
-   "format": "compilation",
-   "sent": "2026-12-08T22:00Z",
-   "views": 11,
-   "likes": 0,
-   "comments": 0,
-   "metrics_updated": "2026-12-09T18:25Z",
-   "views_per_hour": 0.54
-  },
-  {
-   "buffer_post": "6b183b4bed829864971fa6c9",
-   "slug": "Top5_Most_Expensive_Private_Jets",
-   "format": "top5",
-   "sent": "2026-12-09T01:01Z",
-   "views": 13,
-   "likes": 0,
-   "comments": 0,
-   "metrics_updated": "2026-12-09T18:25Z",
-   "views_per_hour": 0.75
-  },
-  {
-   "buffer_post": "6b184f2292559be29290e316",
-   "slug": "Geminids_2026_Peak_This_Weekend",
-   "format": "news",
-   "sent": "2026-12-09T20:30Z",
-   "views": 0,
-   "metrics_updated": "2026-12-09T20:32Z",
-   "note": "no refresh yet"
-  },
-  {
    "buffer_post": "6b184f347c0d254cb1220cf7",
-   "slug": "LA_Built_A_Bridge_For_Mountain_Lions",
+   "title": "LA mountain lion crossing",
    "format": "news",
-   "sent": "2026-12-09T23:30Z",
-   "views": 0,
-   "metrics_updated": "2026-12-09T23:32Z",
-   "note": "no refresh yet"
+   "topics": [
+    "animals",
+    "wildlife"
+   ],
+   "sent": "2026-12-09T23:30:39Z",
+   "views": 1472,
+   "likes": 31,
+   "comments": 0,
+   "age_h_at_metrics": 21.6,
+   "views_per_hour": 68.1,
+   "like_rate": 0.021
   },
   {
    "buffer_post": "6b184f34a80e1f4a25cd74f4",
-   "slug": "Fish_From_The_1800s_Still_Swimming",
+   "title": "130-year-old fish",
    "format": "record",
-   "sent": "2026-12-10T02:31Z",
-   "views": 0,
-   "metrics_updated": "2026-12-10T02:32Z",
-   "note": "no refresh yet"
+   "topics": [
+    "animals",
+    "nature"
+   ],
+   "sent": "2026-12-10T02:31:09Z",
+   "views": 528,
+   "likes": 7,
+   "comments": 0,
+   "age_h_at_metrics": 18.6,
+   "views_per_hour": 28.4,
+   "like_rate": 0.013
   },
   {
-   "source": "pre-Buffer uploads (via network; format/title unknown, YouTube pages not fetchable this run)",
-   "snapshot": "2026-12-09T18:25Z",
-   "views": {
-    "up_m1fPqVIE": 1301,
-    "vjZ9UtOEJRw": 1049,
-    "R0Rr3Za0VP0": 417,
-    "w829BwBAHiI": 7,
-    "G4B6SOSwQwY": 6,
-    "-MVfKxwGr9U": 5,
-    "2ONa0aJEMB4": 3,
-    "N0sh5duY_1I": 2,
-    "cWuYeC7XG_M": 1,
-    "SpOCeP9twfo": 1
-   },
-   "likes": {
-    "up_m1fPqVIE": 7,
-    "vjZ9UtOEJRw": 5,
-    "R0Rr3Za0VP0": 4,
-    "w829BwBAHiI": 1,
-    "G4B6SOSwQwY": 2,
-    "-MVfKxwGr9U": 2,
-    "2ONa0aJEMB4": 2,
-    "SpOCeP9twfo": 2
-   },
-   "comments": {
-    "up_m1fPqVIE": 2,
-    "vjZ9UtOEJRw": 1
-   }
+   "buffer_post": "6b184f2292559be29290e316",
+   "title": "Geminids peak",
+   "format": "news",
+   "topics": [
+    "space",
+    "astronomy"
+   ],
+   "sent": "2026-12-09T20:30:54Z",
+   "views": 440,
+   "likes": 9,
+   "comments": 1,
+   "age_h_at_metrics": 24.6,
+   "views_per_hour": 17.9,
+   "like_rate": 0.02
+  },
+  {
+   "buffer_post": "6b183b4bed829864971fa6c9",
+   "title": "Top 5 private jets",
+   "format": "top5",
+   "topics": [
+    "luxury",
+    "aviation"
+   ],
+   "sent": "2026-12-09T01:01:07Z",
+   "views": 18,
+   "likes": 1,
+   "comments": 1,
+   "age_h_at_metrics": 44.1,
+   "views_per_hour": 0.4,
+   "like_rate": 0.056
+  },
+  {
+   "buffer_post": "6b183b4bdb024893293aab10",
+   "title": "Wild weather",
+   "format": "compilation",
+   "topics": [
+    "weather",
+    "volcano",
+    "space"
+   ],
+   "sent": "2026-12-08T22:00:51Z",
+   "views": 19,
+   "likes": 1,
+   "comments": 1,
+   "age_h_at_metrics": 47.1,
+   "views_per_hour": 0.4,
+   "like_rate": 0.053
+  },
+  {
+   "buffer_post": "6b1831dea0446585642b7af7",
+   "title": "Most powerful things",
+   "format": "compilation",
+   "topics": [
+    "space",
+    "weather",
+    "volcano"
+   ],
+   "sent": "2026-12-08T19:01:09Z",
+   "views": 6,
+   "likes": 0,
+   "comments": 1,
+   "age_h_at_metrics": 50.1,
+   "views_per_hour": 0.1,
+   "like_rate": 0.0
+  },
+  {
+   "buffer_post": "6b1a7a25d9fea6d0382e5882",
+   "title": "Gorilla sisters",
+   "format": "news",
+   "topics": [
+    "animals",
+    "wildlife"
+   ],
+   "sent": "2026-12-10T20:46:02Z",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "note": "no metrics yet (Buffer has not refreshed since send)"
+  },
+  {
+   "buffer_post": "6b184f345c20a29e3c590c5b",
+   "title": "Closest full moon",
+   "format": "curiosity",
+   "topics": [
+    "space",
+    "astronomy"
+   ],
+   "sent": "2026-12-10T23:46:02Z",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "note": "no metrics yet (Buffer has not refreshed since send)"
+  },
+  {
+   "buffer_post": "6b184f355c20a29e3c590c86",
+   "title": "El Nino winter",
+   "format": "explainer",
+   "topics": [
+    "weather"
+   ],
+   "sent": "2026-12-11T02:47:03Z",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "note": "no metrics yet (Buffer has not refreshed since send)"
   }
  ],
  "by_format": {
-  "compilation": {
-   "n": 2,
-   "median_views": 7.5
-  },
-  "top5": {
-   "n": 1,
-   "median_views": 13
-  },
   "news": {
    "n": 2,
-   "median_views": null,
-   "note": "<24h, not refreshed"
+   "median_views": 956.0,
+   "evidence": false
   },
   "record": {
    "n": 1,
-   "median_views": null
+   "median_views": 528,
+   "evidence": false
+  },
+  "top5": {
+   "n": 1,
+   "median_views": 18,
+   "evidence": false
+  },
+  "compilation": {
+   "n": 2,
+   "median_views": 12.5,
+   "evidence": false
   }
  },
- "by_topic": {},
- "winners": [],
- "losers": [],
+ "by_topic": {
+  "animals": {
+   "n": 2,
+   "median_views": 1000.0,
+   "evidence": false
+  },
+  "wildlife": {
+   "n": 1,
+   "median_views": 1472,
+   "evidence": false
+  },
+  "nature": {
+   "n": 1,
+   "median_views": 528,
+   "evidence": false
+  },
+  "space": {
+   "n": 3,
+   "median_views": 19,
+   "evidence": true
+  },
+  "astronomy": {
+   "n": 1,
+   "median_views": 440,
+   "evidence": false
+  },
+  "luxury": {
+   "n": 1,
+   "median_views": 18,
+   "evidence": false
+  },
+  "aviation": {
+   "n": 1,
+   "median_views": 18,
+   "evidence": false
+  },
+  "weather": {
+   "n": 2,
+   "median_views": 12.5,
+   "evidence": false
+  },
+  "volcano": {
+   "n": 2,
+   "median_views": 12.5,
+   "evidence": false
+  }
+ },
+ "winners": [
+  "timely animal/wildlife news (LA wildlife crossing 1,472 views, ~68 views/h; 130-year-old fish 528 views, ~28 views/h)",
+  "timely news hooks in general (Geminids 440 views)",
+  "topic:animals (3 measured posts incl. gorilla pending; 2 measured with median ~1,000 views)"
+ ],
+ "losers": [
+  "generic compilations (6 and 19 views)",
+  "top5 luxury (18 views)"
+ ],
  "notes": [
   "Buffer has not refreshed metrics for any Buffer-sent post since send time, so there is no usable per-format data yet.",
   "0 posts with >=48h of data and a known format; runbook threshold is 20.",
   "Buffer enforces max 3 YouTube posts per day per channel (confirmed 2026-12-09: 4th schedule refused). 10/day is not achievable through Buffer.",
   "2026-12-09 afternoon: all 3 morning posts (8:00, 9:30, 11:00 ET) FAILED in Buffer: 'daily posting limit for this channel has been reached'. Fits a 3-posts-per-rolling-24h cap (Dec 8 sends at 19:01Z, 22:00Z, 01:01Z were still in the window). Rescheduled to 15:30, 18:30, 21:30 ET, after each old send ages out. Plan for next runs: max 3 per rolling 24h and keep >=24h after the 3rd-most-recent send.",
-  "2026-12-10 morning: Buffer metrics refreshed only once (2026-12-09 18:25Z). Buffer-sent Shorts have 4-13 views after ~17-24h; no bucket has >=3 posts, so no evidence yet. The three pre-Buffer uploads with 400-1,300 views remain the channel's best, but their topics are unknown (YouTube pages blocked from this environment) - worth Ben noting what they were."
+  "2026-12-10 morning: Buffer metrics refreshed only once (2026-12-09 18:25Z). Buffer-sent Shorts have 4-13 views after ~17-24h; no bucket has >=3 posts, so no evidence yet. The three pre-Buffer uploads with 400-1,300 views remain the channel's best, but their topics are unknown (YouTube pages blocked from this environment) - worth Ben noting what they were.",
+  "2026-12-11 morning: Buffer metrics last refreshed 2026-12-10 21:08Z; the 3 most recent posts (gorilla, supermoon, El Nino) show 0 because they have not been refreshed since send. Clear signal so far: timely news with a concrete hook, especially animals, beats generic compilations/top5 by 20-80x. Still only 6 measured Buffer posts (<20 with 48h), so evidence is thin.",
+  "2026-12-11: Buffer refused a 3rd YouTube post on the same calendar day (account time, ET): 'maximum number of posts YouTube allows in a day (2)'. Posts at 16:02 and 19:02 ET Dec 11 were accepted; the 3rd (22:03 ET) was refused and moved to 07:00 ET Dec 12. So the effective cap is also max 2 per ET calendar day for scheduled posts, on top of 3 per rolling 24h."
  ],
- "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots. | 2026-12-10 morning: explore mode (0 posts with >=48h data and known format). Filled the 3 rolling-24h slots with Supermoon draft (curiosity/space), El Nino draft (explainer/weather) and 1 new render: Gorilla sisters living ladder (news/animals, new topic)."
+ "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots. | 2026-12-10 morning: explore mode (0 posts with >=48h data and known format). Filled the 3 rolling-24h slots with Supermoon draft (curiosity/space), El Nino draft (explainer/weather) and 1 new render: Gorilla sisters living ladder (news/animals, new topic). | 2026-12-11 morning: exploit ~70% (animals topic, which leads): news Short on a new garter snake species found in a 1965 museum specimen + 'Ranking Wildest Yellowstone Animal Moments' (new ranking format, animals topic). Explore ~30%: 'Ranking Craziest Rocket Test Moments' (ranking format, space/engineering). No drafts or failed posts were waiting."
 }

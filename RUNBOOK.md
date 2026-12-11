@@ -135,6 +135,8 @@ Never post a video that failed a check.
    - **Posting limit (confirmed 2026-12-09): Buffer refuses a YouTube post if 3 posts already went out on this channel in
      the previous 24 hours** ("daily posting limit for this channel has been reached"). Posts sent directly on YouTube
      probably count too. So: max **3 posts per rolling 24 h**.
+   - **Also (seen 2026-12-11): Buffer refuses a 3rd post scheduled on the same calendar day in ET** ("maximum number of posts YouTube
+     allows in a day (2)"). So at most 2 scheduled posts per ET day; if the 3rd slot lands on the same ET day, move it to 07:00 ET next day (still ≥ 24 h 15 min after its predecessor).
    - `get_account` for currentTime. `list_posts` (statuses sent + scheduled) and take the 3 most recent sent/scheduled
      times T1 ≤ T2 ≤ T3. The 3 new slots are **T1 + 24 h 15 min, T2 + 24 h 15 min, T3 + 24 h 15 min** (use `sentAt` when
      sent, else `dueAt`). If a slot is earlier than now + 30 min, use now + 30 min (then re-space the rest ≥ 60 min apart
