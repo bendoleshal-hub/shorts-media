@@ -240,6 +240,51 @@
    ],
    "buffer_post": "6b1bcaa03075f3a7d0263cba",
    "scheduled": "2026-12-12T07:00:00-05:00"
+  },
+  {
+   "date": "2026-12-12",
+   "run": "morning",
+   "slug": "Europa_Clipper_Looked_Back_At_Earth",
+   "title": "NASA's Jupiter Probe Just Looked Back at Earth 🌍 #shorts",
+   "format": "news",
+   "topics": [
+    "space",
+    "nasa",
+    "europa-clipper"
+   ],
+   "hook": "NASA's Jupiter probe just looked back at Earth.",
+   "voice": "bm_george",
+   "duration": 33.2,
+   "clips": [
+    "File:NASA Minute Dec 4, 2026.webm",
+    "nasa:JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations"
+   ],
+   "buffer_post": "6b1d1cd2bc9ba00e325bfdae",
+   "scheduled": "2026-12-13T07:30:00-05:00"
+  },
+  {
+   "date": "2026-12-12",
+   "run": "morning",
+   "slug": "Ranking_Most_Satisfying_Zero_G_Moments",
+   "title": "Ranking Most Satisfying Zero-G Moments 💧 #shorts",
+   "format": "ranking",
+   "topics": [
+    "space",
+    "microgravity",
+    "iss"
+   ],
+   "hook": "Ranking header (no spoken hook); #4 water steering opens",
+   "voice": "af_heart",
+   "duration": 23.0,
+   "clips": [
+    "nasa:Moving_Water_in_Space-8K",
+    "nasa:jsc2023m000117-STEMonstrations_Properties_of_Water_social",
+    "nasa:SoFIE-GEL",
+    "File:RED 4K Video of Colorful Liquid in Space.webm",
+    "nasa:art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman"
+   ],
+   "buffer_post": "6b1d1cd26424bceeb20d30b6",
+   "scheduled": "2026-12-13T12:30:00-05:00"
   }
  ]
 }
