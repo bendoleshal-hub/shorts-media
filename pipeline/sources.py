@@ -1,3 +1,4 @@
+import os
 """Footage sources with license checks. A spec's `clip` field picks the source:
 
   "File:<name>.webm"         Wikimedia Commons (public domain, CC0, CC BY, CC BY-SA only)
@@ -104,7 +105,22 @@ def ia_fetch(spec):
     json.dump(m, open(mp, "w")); return path, m
 
 # ---------------- dispatcher ----------------
+IMG_EXT = (".png", ".jpg", ".jpeg", ".webp")
+
 def fetch(clip):
+    """Prefixes: nasa:, ia:, File: (Commons), file:<local path>, url:<https url> (e.g. an AI image from Canva or
+    ElevenLabs). For file:/url: put credit info in the segment's "credit"/"license"/"artist" or the spec's "ai_media"."""
+    if clip.startswith("file:"):
+        path = clip[5:]
+        return path, {"title": os.path.basename(path), "artist": "", "license": "", "source": "own/AI-generated"}
+    if clip.startswith("url:"):
+        import hashlib, urllib.request
+        url = clip[4:]; ext = os.path.splitext(url.split("?")[0])[1].lower() or ".png"
+        d = "/home/claude/clips"; os.makedirs(d, exist_ok=True)
+        path = os.path.join(d, "url_" + hashlib.sha1(url.encode()).hexdigest()[:16] + ext)
+        if not os.path.exists(path):
+            subprocess.run(["curl", "-sS", "--fail", "-L", "-m", "180", "-o", path, url], check=True)
+        return path, {"title": os.path.basename(path), "artist": "", "license": "", "source": "AI-generated"}
     if clip.startswith("nasa:"): return nasa_fetch(clip[5:])
     if clip.startswith("ia:"): return ia_fetch(clip[3:])
     path, m = commons.fetch(clip); m.setdefault("source", "Wikimedia Commons"); return path, m

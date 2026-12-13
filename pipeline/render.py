@@ -125,7 +125,11 @@ def render(spec_path, out_dir):
                 if b.get("focus_y") == "auto": b["focus_y"] = fy
                 print(f"auto-framed segment {b['idx']}: focus_x={b['focus_x']} focus_y={b['focus_y']}")
             vf = f"setpts=PTS/{sp},fps={FPS},tpad=stop_mode=clone:stop_duration={b['dur'] + 1:.2f},scale={int(W * float(b.get('punch', 1)))}:{int(H * float(b.get('punch', 1)))}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:(in_w-{W})*{b.get('focus_x', .5)}:(in_h-{H})*{b.get('focus_y', .5)},setsar=1,format=yuv420p"
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(b["clip_start"]), "-t", str(b["dur"] * sp + .5), "-i", b["path"], "-an",
+            is_img = b["path"].lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
+            inp = (["-loop", "1", "-framerate", str(FPS), "-t", str(b["dur"] + .5), "-i", b["path"]] if is_img else
+                   ["-ss", str(b["clip_start"]), "-t", str(b["dur"] * sp + .5), "-i", b["path"]])
+            if is_img: b.setdefault("zoom", .2)  # stills get a slow push-in so they move like footage
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *inp, "-an",
                             "-vf", vf, "-t", str(b["dur"]), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", out + ".tmp.mp4"], check=True)
             os.replace(out + ".tmp.mp4", out); L.write(f"file '{out}'\n")
     base = os.path.join(work, "base_all.mp4")
@@ -244,8 +248,11 @@ def render(spec_path, out_dir):
     # manifest with full credits
     lines = []
     for m in credits.values():
+        if m.get("source") in ("own/AI-generated", "AI-generated"): continue
         nm = re.sub(r"^File:", "", m["title"]); nm = re.sub(r"\.(webm|ogv|mp4)$", "", nm)
         lines.append(f"- {nm[:90]} - {m['artist'] or 'see source page'}, {m['license']} ({m.get('source', 'Wikimedia Commons')})")
+    for sg in segs:  # AI-generated visuals are listed and labelled honestly
+        if sg.get("ai_note"): lines.append(f"- {sg['ai_note']} (AI-generated illustration)")
     nasa = any("NASA" in (m["artist"] or "") for m in credits.values())
     follow = "Follow for one wild fact a day."
     body = spec["description"].rstrip()

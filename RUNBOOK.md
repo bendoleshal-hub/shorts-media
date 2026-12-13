@@ -37,6 +37,82 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 - Vary hooks, voices (see Voice rules), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
+## Quality system (2026-12-13; read this first, it overrides older guidance where they conflict)
+Goal: Shorts that can reach millions. What we know (research 2026-12-13, see "Research notes" below): YouTube shows a
+new Short to a small test audience and widens it only if that audience **chooses to watch instead of swiping**; then
+watch-through, replays, likes, shares and comments decide how far it goes. YouTube says it is now favouring original
+content and cutting reach for re-uploads. Our channel: 42.5 % stayed to watch (target **70 %+**), ~600 views per Short.
+The biggest faceless Shorts channels win with **visual "what if"/explainer scenes** (3D/illustrated), mysteries, and
+oddly satisfying or surprising moments, not with plain archive clips. Every video goes through these 8 gates; record
+the scores in history.json (`scorecard`).
+
+**Gate 1: Idea score (pick only ideas scoring ≥ 16/20).** Score 1–5 each:
+- Curiosity gap: would a stranger *need* to know the answer? ("Why do octopuses have 3 hearts?" 5; "Octopus facts" 1)
+- Emotion: awe, laughter, shock or "no way" (not just interesting).
+- Visual payoff: can we SHOW it big, bright and moving (footage, or an illustration for the impossible shot)?
+- Broad appeal: works for anyone in the US/UK aged 13–65 with no background knowledge.
+Write 3 candidate ideas per slot, score them, keep the best. Timely news gets +2 when it's in the news today.
+
+**Gate 2: Fact sheet.** Every claim with its source URL fetched today. Hedge estimates. No claim, no line.
+
+**Gate 3: Beat sheet (20–35 s; the research's sweet spot is about 25–35 s, our data says shorter is safer: aim 22–30 s).**
+1. HOOK (0–2 s): the most surprising claim, spoken from the first frame AND on screen (`hook_text`), over the most
+   striking visual. First spoken word within 0.5 s. Use one of: bold claim ("Octopuses have three hearts."), curiosity
+   gap ("This fish is older than the Titanic."), visual shock (the payoff shot first), direct question.
+2. CONTEXT (1 line): just enough so a stranger follows (where/what/why it matters). Use a context overlay (below).
+3. ESCALATION (2–3 beats): each beat adds a new "wait, what?" fact AND a new visual. Never two lines on one shot.
+4. PAYOFF: the most satisfying fact or the best shot.
+5. LOOP: the last line hands back to the first ("…and that's why it needs three hearts.") or asks a one-word question.
+Write 3 hook variants and pick the strongest; the title is a 2–6 word version of the hook.
+
+**Gate 4: Shot list (better media).** One shot per beat, 2–4 s each, ≥ 5 shots per video, at least 3 sources/clips.
+Priority of media:
+1. Real footage that shows the thing happening (PD/CC: NASA, Commons, Internet Archive), framed big (`punch`, focus).
+2. **Illustrations for shots that can't be filmed** (inside an animal, scale comparisons, "what if" scenarios, history
+   reconstructions): generate with **Canva `generate-image`** (`aspectRatio: PORTRAIT_9_16`, "stylized 3D
+   illustration … no text, no watermark") or ElevenLabs `creative_generate_image` (~190 credits, competes with voice
+   credits: max 1 per video on the free plan). Use as `"clip": "url:<image url>"`; the renderer adds a slow push-in.
+   Mark it: segment `"credit": "AI illustration"` and `"ai_note": "<what it shows>"` (listed in the description).
+   Practical notes (tested 2026-12-13): ElevenLabs images come back 1280×720 landscape whatever the prompt says, so
+   write the prompt with the subject **centred and filling the middle third** (the 9:16 crop keeps the centre), and
+   use the `master_url` (full PNG) from creative_get_flow_run_status, not the preview webp. Canva's generate-image only
+   hands back a small preview here, so prefer ElevenLabs for stills unless a full-size Canva export is available.
+   Best use: the hook frame or the one "impossible" shot (inside the body, scale, what-if); real footage for the rest.
+   Never generate realistic footage of real events, real people or news; illustrations only, and keep them
+   scientifically faithful to the fact sheet. Set `metadata.youtube.isAiGenerated: true` only when an AI image is
+   photorealistic (YouTube requires disclosure of realistic synthetic media).
+3. Real photos (Commons/NASA) with push-in, for things that don't move.
+**Context overlays** (stamps): every number gets a stamp ("130 YEARS", "25% OF BODY WEIGHT"); add one comparison
+that makes it concrete ("= 40 BURGERS A DAY" only if the math is verified); a where/when badge for news.
+
+**Gate 5: Script & voice.** Writing standard + ElevenLabs (section below). Read the full script aloud in your head at
+2.5 words/s; cut anything that doesn't add surprise.
+
+**Gate 6: Render & automated checks.** `pipeline/check.py` PASS.
+
+**Gate 7: Scorecard (all must be YES, else fix and re-render):**
+- Frame 0 shows the hook text over a striking image; spoken hook starts ≤ 0.5 s.
+- Every shot (frames every ~1.5 s) shows its subject large and clear; no empty water/sky, no dark frames.
+- A new shot at least every 4 s; the visual matches the line being spoken.
+- Captions match the spoken words; no typos; grammar clean.
+- Every number on screen is in the fact sheet.
+- 20–35 s; the ending loops or asks a one-word question.
+- Title ≤ 6 words, matches the video, no clickbait the video doesn't deliver.
+- Credits complete (footage, AI illustrations, voice).
+
+**Gate 8: Packaging & learning.** Title, description (follow line first, question, credits), hashtags (3–5 specific),
+tags in Buffer. Log `scorecard`, `hook_type`, `media_mix` (footage/illustration/photo counts) in history.json so the
+weekly review can see which hook types and media mixes win.
+
+**Research notes (2026-12-13).** Official/attributed: seed audience then widen/taper on "viewed vs swiped away"
+(YouTube Shorts product lead Todd Sherman, Creator Insider, 2023, via outlierkit.com); no posting quota or "ideal
+length" in the system (same); delete-and-repost is treated as spam (same); Shorts views count from first play since
+2025-03-31, old metric kept as "engaged views" (YouTube Help 10059070, via everpop.app). Vendor benchmarks (treat as
+rules of thumb): 70 %+ viewed-vs-swiped is strong, < 50 % stalls (gyre.pro, virvid.ai); best-performing Shorts
+cluster around 25–35 s (toptal.com, citing Piktochart/Resourcera); top faceless channels are 3D/illustrated
+scenario and explainer formats (taletok.io list: Zack D. Films 29M subs, NYKentertain, Zeck Felms, The Paint
+Explainer). Most numeric claims in these sources are unverified; trust our own Studio data over them.
+
 ## Growth plan (2026-12-12, from YouTube Studio; overrides older format guidance below where they conflict)
 Studio, last 28 days: 8.0K views, 20.9 h watch time (~9 s per view), **42.5 % stayed to watch / 57.5 % swiped away**,
 95 % of views from the Shorts feed, 2 subscribers. Almost every Short stalls at ~600 views (the feed's first test
@@ -52,7 +128,7 @@ Rankings (~620 views, 65.9 % average viewed) do no better or worse than news. Go
   for non-ranking videos: 2 lines, ≤ 4 words each, stating the surprising claim ("HONEY NEVER" / "EXPIRES"). It is on
   screen from frame 0. Never open on a slow pan, title card, logo, dark frame or establishing shot. The spoken hook says
   the claim within 1.5 s.
-- **Length 12–25 s** (rankings: 4–5 clips × ~3 s). Cut every word that doesn't add surprise; no outro segment.
+- **Length 20–35 s** (see Quality system; rankings: 5 clips × ~3–4 s). Cut every word that doesn't add surprise; no outro segment.
 - **Loop:** the last line should lead straight back into the opening (end on the question the hook answers, or a
   half-finished sentence the first line completes).
 - **Titles:** ≤ 6 words, curious, plain ("Venus is old?", "Honey never expires", "This fish is 130 years old").

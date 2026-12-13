@@ -37,7 +37,7 @@ def check(path, spec=None, manifest=None):
     if not v or (v["width"], v["height"]) != (W, H): fails.append(f"video is not {W}x{H}")
     if not any(s["codec_type"] == "audio" for s in streams): fails.append("no audio track")
     if not 12 <= dur <= 58: fails.append(f"duration {dur:.1f}s outside 12-58s")
-    elif dur > 25: warns.append(f"duration {dur:.1f}s > 25s (Growth plan target 12-25s)")
+    elif dur > 35: warns.append(f"duration {dur:.1f}s > 35s (Quality system target 20-35s)")
     # first frame: what scrollers see and the thumbnail
     f0 = frame(path, 0.0)
     if f0 is None or f0.mean() < 35: fails.append(f"first frame is dark (mean {0 if f0 is None else f0.mean():.0f}/255)")
