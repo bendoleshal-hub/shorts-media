@@ -274,8 +274,8 @@
     "iss"
    ],
    "hook": "Ranking header (no spoken hook); #4 water steering opens",
-   "voice": "af_heart",
-   "duration": 23.0,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 29.5,
    "clips": [
     "nasa:Moving_Water_in_Space-8K",
     "nasa:jsc2023m000117-STEMonstrations_Properties_of_Water_social",
@@ -284,9 +284,9 @@
     "nasa:art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman"
    ],
    "buffer_post": "6b1d1cd26424bceeb20d30b6",
-   "scheduled": "2026-12-13T12:30:00-05:00",
-   "status": "HELD as Buffer draft on 2026-12-13 at Ben's request (old Kokoro voice + noisy music). Needs remake before scheduling: same clips, ElevenLabs voice, new clean music. Do NOT schedule the existing draft video.",
-   "needs_remake": true
+   "scheduled": null,
+   "status": "Remade 2026-12-13 (ElevenLabs voice, new clean music, new verified script); waiting as a ready Buffer draft for the next free slot.",
+   "needs_remake": false
   },
   {
    "date": "2026-12-12",
