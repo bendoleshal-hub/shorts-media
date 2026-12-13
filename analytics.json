@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-12T05:10:00-05:00",
+ "updated": "2026-12-13T05:40:00-05:00",
  "posts": [
+  {
+   "buffer_post": "6b1bca939ec8fcea655d8029",
+   "title": "Snake from 1965 is a new species",
+   "format": "news",
+   "topics": [
+    "animals",
+    "reptiles"
+   ],
+   "sent": "2026-12-13T00:30:37Z",
+   "views": 195,
+   "likes": 2,
+   "comments": 0,
+   "duration": 39.8,
+   "age_h_at_metrics": 0.4,
+   "views_per_hour": 195.0,
+   "like_rate": 0.01,
+   "note": "age < 1 h at metrics refresh; too early"
+  },
+  {
+   "buffer_post": "6b1bcaa03075f3a7d0263cba",
+   "title": "Ranking Craziest Rocket Test Moments",
+   "format": "ranking",
+   "topics": [
+    "space",
+    "engineering"
+   ],
+   "sent": "2026-12-12T12:02:17Z",
+   "views": 594,
+   "likes": 9,
+   "comments": 0,
+   "duration": 24.2,
+   "age_h_at_metrics": 12.9,
+   "views_per_hour": 46.1,
+   "like_rate": 0.015,
+   "note": null
+  },
   {
    "buffer_post": "6b1bca9353133fb5cc3dac40",
    "title": "Ranking Wildest Yellowstone Animal Moments",
@@ -11,13 +47,14 @@
     "yellowstone"
    ],
    "sent": "2026-12-12T00:04:50Z",
-   "views": 0,
-   "likes": 0,
+   "views": 581,
+   "likes": 9,
    "comments": 0,
-   "age_h_at_metrics": 0.0,
-   "views_per_hour": 0.0,
-   "like_rate": null,
-   "note": "metrics not refreshed since send"
+   "duration": 25.0,
+   "age_h_at_metrics": 24.9,
+   "views_per_hour": 23.4,
+   "like_rate": 0.015,
+   "note": null
   },
   {
    "buffer_post": "6b184f355c20a29e3c590c86",
@@ -27,12 +64,13 @@
     "weather"
    ],
    "sent": "2026-12-11T02:47:03Z",
-   "views": 580,
+   "views": 617,
    "likes": 10,
    "comments": 0,
-   "age_h_at_metrics": 19.9,
-   "views_per_hour": 29.2,
-   "like_rate": 0.017,
+   "duration": 36.9,
+   "age_h_at_metrics": 46.1,
+   "views_per_hour": 13.4,
+   "like_rate": 0.016,
    "note": null
   },
   {
@@ -44,11 +82,12 @@
     "astronomy"
    ],
    "sent": "2026-12-10T23:46:02Z",
-   "views": 585,
+   "views": 611,
    "likes": 6,
    "comments": 0,
-   "age_h_at_metrics": 22.9,
-   "views_per_hour": 25.5,
+   "duration": 35.4,
+   "age_h_at_metrics": 49.2,
+   "views_per_hour": 12.4,
    "like_rate": 0.01,
    "note": null
   },
@@ -61,68 +100,72 @@
     "wildlife"
    ],
    "sent": "2026-12-10T20:46:02Z",
-   "views": 599,
-   "likes": 13,
+   "views": 666,
+   "likes": 15,
    "comments": 0,
-   "age_h_at_metrics": 25.9,
-   "views_per_hour": 23.1,
-   "like_rate": 0.022,
+   "duration": 37.4,
+   "age_h_at_metrics": 52.2,
+   "views_per_hour": 12.8,
+   "like_rate": 0.023,
    "note": null
   },
   {
    "buffer_post": "6b184f34a80e1f4a25cd74f4",
-   "title": "130-year-old fish",
+   "title": "Fish hatched in the 1800s still alive",
    "format": "record",
    "topics": [
     "animals",
     "nature"
    ],
    "sent": "2026-12-10T02:31:09Z",
-   "views": 559,
+   "views": 562,
    "likes": 8,
    "comments": 0,
-   "age_h_at_metrics": 44.1,
-   "views_per_hour": 12.7,
+   "duration": 37.1,
+   "age_h_at_metrics": 70.4,
+   "views_per_hour": 8.0,
    "like_rate": 0.014,
    "note": null
   },
   {
    "buffer_post": "6b184f347c0d254cb1220cf7",
-   "title": "LA mountain lion crossing",
+   "title": "LA $114M bridge for mountain lions",
    "format": "news",
    "topics": [
     "animals",
     "wildlife"
    ],
    "sent": "2026-12-09T23:30:39Z",
-   "views": 1515,
-   "likes": 34,
+   "views": 1538,
+   "likes": 35,
    "comments": 0,
-   "age_h_at_metrics": 47.2,
-   "views_per_hour": 32.1,
-   "like_rate": 0.022,
+   "duration": 37.7,
+   "age_h_at_metrics": 73.4,
+   "views_per_hour": 21.4,
+   "like_rate": 0.023,
    "note": null
   },
   {
    "buffer_post": "6b184f2292559be29290e316",
-   "title": "Geminids peak",
+   "title": "Geminids peak this Sunday",
    "format": "news",
    "topics": [
     "space",
     "astronomy"
    ],
    "sent": "2026-12-09T20:30:54Z",
-   "views": 515,
+   "views": 514,
    "likes": 10,
    "comments": 1,
-   "age_h_at_metrics": 50.2,
-   "views_per_hour": 10.3,
+   "duration": 30.8,
+   "age_h_at_metrics": 76.4,
+   "views_per_hour": 7.1,
    "like_rate": 0.019,
    "note": null
   },
   {
    "buffer_post": "6b183b4bed829864971fa6c9",
-   "title": "Top 5 private jets",
+   "title": "Top 5 most expensive private jets",
    "format": "top5",
    "topics": [
     "luxury",
@@ -132,14 +175,15 @@
    "views": 21,
    "likes": 1,
    "comments": 1,
-   "age_h_at_metrics": 69.7,
+   "duration": 41.3,
+   "age_h_at_metrics": 95.9,
    "views_per_hour": 0.3,
    "like_rate": 0.048,
    "note": null
   },
   {
    "buffer_post": "6b183b4bdb024893293aab10",
-   "title": "Earth's wildest weather",
+   "title": "Wild weather caught on camera",
    "format": "compilation",
    "topics": [
     "weather",
@@ -150,7 +194,8 @@
    "views": 20,
    "likes": 1,
    "comments": 1,
-   "age_h_at_metrics": 72.7,
+   "duration": 23.3,
+   "age_h_at_metrics": 98.9,
    "views_per_hour": 0.3,
    "like_rate": 0.05,
    "note": null
@@ -168,31 +213,37 @@
    "views": 8,
    "likes": 0,
    "comments": 1,
-   "age_h_at_metrics": 75.7,
+   "duration": 34.1,
+   "age_h_at_metrics": 101.9,
    "views_per_hour": 0.1,
    "like_rate": 0.0,
    "note": null
   }
  ],
  "by_format": {
-  "news": {
-   "n": 3,
-   "median_views": 599,
-   "evidence": true
+  "explainer": {
+   "n": 1,
+   "median_views": 617,
+   "evidence": false
   },
   "curiosity": {
    "n": 1,
-   "median_views": 585,
+   "median_views": 611,
    "evidence": false
   },
-  "explainer": {
-   "n": 1,
-   "median_views": 580,
+  "news": {
+   "n": 4,
+   "median_views": 590.0,
+   "evidence": true
+  },
+  "ranking": {
+   "n": 2,
+   "median_views": 587.5,
    "evidence": false
   },
   "record": {
    "n": 1,
-   "median_views": 559,
+   "median_views": 562,
    "evidence": false
   },
   "top5": {
@@ -208,29 +259,44 @@
  },
  "by_topic": {
   "wildlife": {
-   "n": 2,
-   "median_views": 1057.0,
+   "n": 3,
+   "median_views": 666,
+   "evidence": true
+  },
+  "engineering": {
+   "n": 1,
+   "median_views": 594,
    "evidence": false
   },
   "animals": {
-   "n": 3,
-   "median_views": 599,
+   "n": 5,
+   "median_views": 581,
    "evidence": true
   },
-  "nature": {
+  "yellowstone": {
    "n": 1,
-   "median_views": 559,
+   "median_views": 581,
    "evidence": false
   },
   "astronomy": {
    "n": 2,
-   "median_views": 550.0,
+   "median_views": 562.5,
+   "evidence": false
+  },
+  "nature": {
+   "n": 1,
+   "median_views": 562,
    "evidence": false
   },
   "space": {
-   "n": 4,
-   "median_views": 267.5,
+   "n": 5,
+   "median_views": 514,
    "evidence": true
+  },
+  "reptiles": {
+   "n": 1,
+   "median_views": 195,
+   "evidence": false
   },
   "luxury": {
    "n": 1,
@@ -254,12 +320,11 @@
   }
  },
  "winners": [
-  "timely single-story posts with a concrete hook: news (n=3, median 599 views ~1 day after send), curiosity/explainer/record each ~560-585",
-  "topic:animals (n=3, median 599; LA mountain lion crossing 1,515 views, best Buffer post)",
-  "like rates ~1-2% on news posts"
+  "news format (median 590 views over 4 posts; LA mountain-lion bridge 1,538 is the only breakout)",
+  "topic:animals (6 posts; best like rates 2.2-2.3%)"
  ],
  "losers": [
-  "generic compilations (8 and 20 views) and top5 luxury (21 views) - 25-70x below timely news"
+  "compilation/top5 from the first manual day (8-21 views; posted before the channel had feed traction, so weak evidence)"
  ],
  "notes": [
   "Buffer has not refreshed metrics for any Buffer-sent post since send time, so there is no usable per-format data yet.",
@@ -270,7 +335,8 @@
   "2026-12-11 morning: Buffer metrics last refreshed 2026-12-10 21:08Z; the 3 most recent posts (gorilla, supermoon, El Nino) show 0 because they have not been refreshed since send. Clear signal so far: timely news with a concrete hook, especially animals, beats generic compilations/top5 by 20-80x. Still only 6 measured Buffer posts (<20 with 48h), so evidence is thin.",
   "2026-12-11: Buffer refused a 3rd YouTube post on the same calendar day (account time, ET): 'maximum number of posts YouTube allows in a day (2)'. Posts at 16:02 and 19:02 ET Dec 11 were accepted; the 3rd (22:03 ET) was refused and moved to 07:00 ET Dec 12. So the effective cap is also max 2 per ET calendar day for scheduled posts, on top of 3 per rolling 24h.",
   "2026-12-12 morning: Buffer metrics last refreshed 2026-12-11 22:40Z; Yellowstone ranking (sent 00:04Z Dec 12) still shows 0 (not refreshed). Rankings have no data yet; rocket ranking goes out 07:00 ET Dec 12. Every timely news/explainer/curiosity post lands 515-600 views in ~1 day; generic compilations ~20. 0 posts with >=48h data in a format bucket of >=3 except news (n=3).",
-  "2026-12-12: the snake news post (due 16:02 ET Dec 11) FAILED at send time with 'daily posting limit for this channel has been reached', even though only 2 posts (23:46Z Dec 10, 02:47Z Dec 11) were in the previous 24h and it was the first on its ET day. Cause unclear (maybe YouTube-side quota or uploads outside Buffer). Rescheduled to 19:30 ET Dec 12, when only one other post is in its 24h window. New posts placed so at most one of them is 3rd-in-window."
+  "2026-12-12: the snake news post (due 16:02 ET Dec 11) FAILED at send time with 'daily posting limit for this channel has been reached', even though only 2 posts (23:46Z Dec 10, 02:47Z Dec 11) were in the previous 24h and it was the first on its ET day. Cause unclear (maybe YouTube-side quota or uploads outside Buffer). Rescheduled to 19:30 ET Dec 12, when only one other post is in its 24h window. New posts placed so at most one of them is 3rd-in-window.",
+  "2026-12-13: Buffer metrics refreshed 2026-12-13 00:56 UTC. Nearly every Short sits at ~510-670 views (the first test audience); only the mountain-lion news Short broke out (1,538). Rankings (581, 594) perform like news/explainers. Fewer than 20 posts with 48 h of data: stay mostly in explore mode. Comments are rare: keep one-word comment prompts."
  ],
- "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots. | 2026-12-10 morning: explore mode (0 posts with >=48h data and known format). Filled the 3 rolling-24h slots with Supermoon draft (curiosity/space), El Nino draft (explainer/weather) and 1 new render: Gorilla sisters living ladder (news/animals, new topic). | 2026-12-11 morning: exploit ~70% (animals topic, which leads): news Short on a new garter snake species found in a 1965 museum specimen + 'Ranking Wildest Yellowstone Animal Moments' (new ranking format, animals topic). Explore ~30%: 'Ranking Craziest Rocket Test Moments' (ranking format, space/engineering). No drafts or failed posts were waiting. | 2026-12-12 morning: rescheduled failed snake news (animals, exploit) to 19:30 ET Dec 12. 2 new renders: 'NASA's Jupiter Probe Just Looked Back at Earth' (news, timely Europa Clipper Earth flyby; exploit the timely-news format) and 'Ranking Most Satisfying Zero-G Moments' (ranking, space/microgravity; explore - rankings untested until Yellowstone/rocket metrics refresh). Kept to 1 new ranking (not 2) because compilation-like formats are the only proven losers and rankings have no data yet; 2 rankings are already in this 24h window. Revisit once ranking metrics exist."
+ "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots. | 2026-12-10 morning: explore mode (0 posts with >=48h data and known format). Filled the 3 rolling-24h slots with Supermoon draft (curiosity/space), El Nino draft (explainer/weather) and 1 new render: Gorilla sisters living ladder (news/animals, new topic). | 2026-12-11 morning: exploit ~70% (animals topic, which leads): news Short on a new garter snake species found in a 1965 museum specimen + 'Ranking Wildest Yellowstone Animal Moments' (new ranking format, animals topic). Explore ~30%: 'Ranking Craziest Rocket Test Moments' (ranking format, space/engineering). No drafts or failed posts were waiting. | 2026-12-12 morning: rescheduled failed snake news (animals, exploit) to 19:30 ET Dec 12. 2 new renders: 'NASA's Jupiter Probe Just Looked Back at Earth' (news, timely Europa Clipper Earth flyby; exploit the timely-news format) and 'Ranking Most Satisfying Zero-G Moments' (ranking, space/microgravity; explore - rankings untested until Yellowstone/rocket metrics refresh). Kept to 1 new ranking (not 2) because compilation-like formats are the only proven losers and rankings have no data yet; 2 rankings are already in this 24h window. Revisit once ranking metrics exist. | 2026-12-13 morning: Dec 13 ET already held 2 scheduled posts (Europa Clipper news 07:30 ET, Zero-G ranking 12:30 ET), so the 2 new renders go to Dec 14: 07:45 ET 'Flamingos aren't born pink' (fact/animals; test-week weird-fact slot; ElevenLabs voice + 1 AI illustration) and 12:45 ET 'Ranking Craziest Silent-Movie Stunts' (ranking/film; explore: first funny/fail format from public-domain 1923/1928 films). Extra for Ben's trending-sound upload: 'Warm sand makes girl turtles' (NPS footage). Slots keep every rolling 24 h window at <= 3 posts even with Ben's manual upload after 12:30 ET Dec 13."
 }

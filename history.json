@@ -307,6 +307,123 @@
    "status": "sent to Ben for manual upload with trending sound (test week)",
    "first_frame_ok": true,
    "title_words": 3
+  },
+  {
+   "date": "2026-12-13",
+   "run": "morning",
+   "slug": "Flamingos_Arent_Born_Pink",
+   "title": "Flamingos aren't born pink 🦩 #shorts",
+   "topic": "flamingos born white-gray, pink from carotenoids in food",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "birds"
+   ],
+   "hook": "FLAMINGOS AREN'T / BORN PINK",
+   "hook_text": [
+    "FLAMINGOS AREN'T",
+    "BORN PINK"
+   ],
+   "hook_type": "bold claim",
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 32.1,
+   "clips": [
+    "File:043 Greater flamingo vocalizing in the Camargue during mating season (slow motion) Video by Giles Laurent.webm",
+    "AI illustration: flamingo chick (ElevenLabs gpt-image-2.5-sunburst)",
+    "File:Phoenicopterus roseus feeding.ogv",
+    "File:Flamingo at St. Marks National Wildlife Refuge.webm",
+    "File:Lesser flamingos courtship display dance.webm",
+    "File:Leipzig - Zoo - Afrika - Flamingo v 01 ies.webm"
+   ],
+   "media_mix": {
+    "footage": 5,
+    "illustration": 1,
+    "photo": 0
+   },
+   "buffer_post": "6b1e73c44e5641fbccb6452a",
+   "scheduled": "2026-12-14T07:45:00-05:00",
+   "first_frame_ok": true,
+   "title_words": 4,
+   "scorecard": {
+    "idea": 17,
+    "frame0_hook": true,
+    "subjects_large": true,
+    "new_shot_every_4s": false,
+    "captions_ok": true,
+    "numbers_in_factsheet": true,
+    "length_ok": true,
+    "title_ok": true,
+    "credits_ok": true,
+    "note": "carotenoid line holds one shot ~7.6 s"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "run": "morning",
+   "slug": "Ranking_Craziest_Silent_Movie_Stunts",
+   "title": "Ranking Craziest Silent-Movie Stunts 🎬 #shorts",
+   "topic": "Keaton/Lloyd silent-film stunts",
+   "format": "ranking",
+   "topics": [
+    "film",
+    "comedy",
+    "stunts"
+   ],
+   "hook": "Ranking Craziest Silent-Movie Stunts",
+   "hook_type": "ranking header",
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 32.9,
+   "clips": [
+    "ia:steamboat-bill-jr-1928-tmdb25768 (cyclone 3600-3785 s, facade 3578-3602 s)",
+    "ia:safety-last-final_202506 (3380-3920 s)"
+   ],
+   "media_mix": {
+    "footage": 5,
+    "illustration": 0,
+    "photo": 0
+   },
+   "buffer_post": "6b1e73c44e5641fbccb64571",
+   "scheduled": "2026-12-14T12:45:00-05:00",
+   "first_frame_ok": true,
+   "title_words": 4,
+   "scorecard": {
+    "idea": 16,
+    "frame0_hook": true,
+    "subjects_large": true,
+    "new_shot_every_4s": false,
+    "captions_ok": true,
+    "numbers_in_factsheet": true,
+    "length_ok": true,
+    "title_ok": true,
+    "credits_ok": true,
+    "note": "#1 facade shot is wide; the falling house is the subject"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "run": "manual-sound",
+   "slug": "Warm_Sand_Girl_Turtles_SOUND",
+   "title": "Warm sand makes girl turtles 🐢 #shorts",
+   "topic": "sea turtle sex set by sand temperature",
+   "format": "sound",
+   "topics": [
+    "animals",
+    "ocean"
+   ],
+   "hook": "WARM SAND MAKES / GIRL TURTLES",
+   "hook_text": [
+    "WARM SAND MAKES",
+    "GIRL TURTLES"
+   ],
+   "duration": 17.5,
+   "clips": [
+    "ia:nps-video-drto-journey-to-the-sea"
+   ],
+   "sound": "Numbers - TEMPOREX",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload with trending sound (test week)",
+   "first_frame_ok": true,
+   "title_words": 5
   }
  ]
 }
