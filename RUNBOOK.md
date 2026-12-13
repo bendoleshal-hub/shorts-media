@@ -37,13 +37,39 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 - Vary hooks, voices (`am_puck`, `am_michael`, `af_heart`, `bm_george`), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
+## Growth plan (2026-12-12, from YouTube Studio; overrides older format guidance below where they conflict)
+Studio, last 28 days: 8.0K views, 20.9 h watch time (~9 s per view), **42.5 % stayed to watch / 57.5 % swiped away**,
+95 % of views from the Shorts feed, 2 subscribers. Almost every Short stalls at ~600 views (the feed's first test
+audience). The only ones that went further were **single jaw-dropping facts with a short, curious title**:
+"LA Just Opened a $114 Million Bridge… for Mountain Lions" 1.5K, "Honey never expires" 1.3K, "Venus is old?" 1.1K.
+Rankings (~620 views, 65.9 % average viewed) do no better or worse than news. Goal: get stayed-to-watch above 60 %.
+- **YouTube allows only 2 posts per day on this channel. Make 2 videos a day, not 3**, and put the saved time into
+  better footage and hooks.
+- **Daily mix:** (1) a **weird-fact Short**: one true, surprising, verified fact about animals, space, food or the human
+  body (format `fact`; "Honey never expires" style). (2) Alternate days: a timely **animal/nature news** Short with a
+  concrete number, or a **ranking** (animals first; space/rockets second).
+- **First frame = the hook.** The most striking shot of the whole video goes first, mid-action. `hook_text` is required
+  for non-ranking videos: 2 lines, ≤ 4 words each, stating the surprising claim ("HONEY NEVER" / "EXPIRES"). It is on
+  screen from frame 0. Never open on a slow pan, title card, logo, dark frame or establishing shot. The spoken hook says
+  the claim within 1.5 s.
+- **Length 12–25 s** (rankings: 4–5 clips × ~3 s). Cut every word that doesn't add surprise; no outro segment.
+- **Loop:** the last line should lead straight back into the opening (end on the question the hook answers, or a
+  half-finished sentence the first line completes).
+- **Titles:** ≤ 6 words, curious, plain ("Venus is old?", "Honey never expires", "This fish is 130 years old").
+  Emoji optional, keep `#shorts`.
+- **Comments:** end with a prompt answerable in one word or a number ("Would you eat it? Yes or no").
+- **Subscribers (2 from 9.3K views):** add "Follow for one wild fact a day." as the description's first line. Keep the
+  channel's topics consistent (animals, space, nature facts) so a follow makes sense.
+- **Footage check:** reject any clip that is dark, grainy, black-and-white or < 720p in the 9:16 crop. One weak clip is
+  where viewers swipe.
+
 ## Main format: "Ranking … Moments" (adopted 2026-12-10, modelled on RankZilla's strategy)
 Owner asked to follow the RankZilla channel's strategy (1.8M subs; top Shorts 31M–86M views). What they do: a black header
 "Ranking **Best/Funniest/Craziest** (red) **X** (yellow) Moments", numbers 1–6 down the left, 5–6 fast clips (3–5 s each),
 each slot filled with a 1–3 word label + emoji (or a score like "2/10") as its clip plays, slots filled out of order with
 #1 saved for last, no outro. **We copy the strategy, never their videos.** Their clips are other creators' viral videos;
 reposting those is copyright infringement and "reused content" that YouTube refuses to monetize.
-- **2 of the 3 daily videos use this format** (`"template": "ranking"`, see `pipeline/example_ranking_spec.json`);
+- **Use this format on alternate days** (see Growth plan) (`"template": "ranking"`, see `pipeline/example_ranking_spec.json`);
   the 3rd stays a trending news/explainer/curiosity Short.
 - Footage only from the sources in section 4 (public domain / CC). Good fits: rocket tests and launches, ISS zero-g
   moments, aircraft (NASA Armstrong), lightning/tornadoes/hurricanes (NOAA/NASA), eruptions (USGS), wildlife (NPS/USFWS
@@ -148,7 +174,7 @@ Never post a video that failed a check.
      `mode: customScheduled`, `dueAt`, `text` = manifest description, `assets: [{video: {id}}]`,
      `metadata.youtube = {type: "short", title, categoryId, privacy: "public", madeForKids: false}`,
      and `tagIds` for its format and topic (`list_tags`; create missing tags named `fmt:<format>` / `topic:<topic>`,
-     formats: ranking, compilation, news, record, curiosity, top5, explainer).
+     formats: fact, ranking, compilation, news, record, curiosity, top5, explainer).
 3. Append today's entries (date, run, slug, title, format, topics, hook, voice, duration, clips, buffer_post) to `history.json`, commit to `main`
    and push (`git -c push.negotiate=true push origin main`).
 

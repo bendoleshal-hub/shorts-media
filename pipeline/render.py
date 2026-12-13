@@ -107,7 +107,9 @@ def render(spec_path, out_dir):
         elif role in ("hook", "outro"):
             lines = spec.get("hook_text" if role == "hook" else "outro_text", ["COMMENT", "& FOLLOW"] if role == "outro" else [])
             for j, ln in enumerate(lines):
-                text(d, ln, W / 2, 330 + j * 140, 120 if j == 0 else 92, YEL if j == 0 else WHITE, (t - .25 * j) / .3, 14 if j == 0 else 12)
+                # hook text is fully on screen from frame 0 (the frame people see while scrolling, and the thumbnail)
+                tt = 1.0 if role == "hook" else (t - .25 * j) / .3
+                text(d, ln, W / 2, 330 + j * 140, 120 if j == 0 else 92, YEL if j == 0 else WHITE, tt, 14 if j == 0 else 12)
         if b.get("label") and not ranking:
             u = ease_back(t / .35)
             if u > 0:
@@ -125,7 +127,8 @@ def render(spec_path, out_dir):
         cur = None
         for w, ws, we in words:
             if ws <= gt: cur = (w, ws, we)
-        if cur and gt < cur[2] + .5:
+        hook_shown = role == "hook" and spec.get("hook_text") and not ranking
+        if cur and gt < cur[2] + .5 and not hook_shown:
             w, ws, we = cur
             clean = re.sub(r"[^\w'$%,.\-]", "", w).strip(",.").upper(); core = re.sub(r"[^\w.]", "", clean)
             col = YEL if (core in HL or any(c.isdigit() for c in core)) else WHITE
