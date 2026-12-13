@@ -109,7 +109,11 @@ def render(spec_path, out_dir):
             for j, ln in enumerate(lines):
                 # hook text is fully on screen from frame 0 (the frame people see while scrolling, and the thumbnail)
                 tt = 1.0 if role == "hook" else (t - .25 * j) / .3
-                text(d, ln, W / 2, 330 + j * 140, 120 if j == 0 else 92, YEL if j == 0 else WHITE, tt, 14 if j == 0 else 12)
+                big = spec.get("hook_big_line", 0)  # which line is the payoff: drawn biggest and in yellow
+                sz = 130 if j == big else 92
+                while d.textlength(ln, font=font(sz)) > W - 120 and sz > 50: sz -= 4  # never touch the edges
+                y = 330 + j * (150 if big == 1 else 140)
+                text(d, ln, W / 2, y, sz, YEL if j == big else WHITE, tt, 14 if j == big else 12)
         if b.get("label") and not ranking:
             u = ease_back(t / .35)
             if u > 0:
@@ -164,12 +168,14 @@ def render(spec_path, out_dir):
     duck = 1 - .45 * np.clip(np.convolve(active, np.ones(4410) / 4410, "same"), 0, 1)
     mix = mus * .9 + sfx * duck + voice * .95
     fo = int(.7 * SR); mix[-fo:] *= np.linspace(1, 0, fo); mix = np.tanh(mix * 1.1); mix /= np.abs(mix).max() * 1.05
+    if spec.get("sound_pairing"):  # owner adds a trending sound in the YouTube app: ship a silent track
+        mix = np.zeros(n)
     pcm = (mix * 32767).astype(np.int16); wav = os.path.join(work, "mix.wav")
     with wave.open(wav, "wb") as f:
         f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes(np.stack([pcm, pcm], 1).tobytes())
     out = os.path.join(out_dir, slug + ".mp4")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", over, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", out + ".tmp.mp4"], check=True)
+                    "-af", "anull" if spec.get("sound_pairing") else "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", out + ".tmp.mp4"], check=True)
     os.replace(out + ".tmp.mp4", out)
     # manifest with full credits
     lines = []
@@ -177,7 +183,9 @@ def render(spec_path, out_dir):
         nm = re.sub(r"^File:", "", m["title"]); nm = re.sub(r"\.(webm|ogv|mp4)$", "", nm)
         lines.append(f"- {nm[:90]} - {m['artist'] or 'see source page'}, {m['license']} ({m.get('source', 'Wikimedia Commons')})")
     nasa = any("NASA" in (m["artist"] or "") for m in credits.values())
-    desc = spec["description"].rstrip() + "\n\nFootage:\n" + "\n".join(lines)
+    follow = "Follow for one wild fact a day."
+    body = spec["description"].rstrip()
+    desc = (body if body.startswith(follow) else follow + "\n" + body) + "\n\nFootage:\n" + "\n".join(lines)
     if spec.get("sources"): desc += "\nFacts: " + spec["sources"]
     if nasa: desc += "\nNASA does not endorse this video."
     desc += "\n\n" + " ".join(spec.get("hashtags", ["#shorts"]))

@@ -63,6 +63,35 @@ Rankings (~620 views, 65.9 % average viewed) do no better or worse than news. Go
 - **Footage check:** reject any clip that is dark, grainy, black-and-white or < 720p in the 9:16 crop. One weak clip is
   where viewers swipe.
 
+## Daily extra: one Short for Ben to upload with the day's top trending sound (added 2026-12-12)
+Besides the 2 Buffer posts, every run makes **one extra video that is NOT posted through Buffer**. Ben uploads it himself
+in the YouTube app and adds the day's top trending sound there (Buffer can't attach YouTube sounds).
+1. **Find the top sound.** WebSearch + fetch for current Shorts sounds (e.g. trendingsongsnow.com chart, YouTube Charts,
+   articles dated this week). Prefer sounds that are trending on **YouTube Shorts** specifically; TikTok-only charts
+   are a weaker signal. Note the source and date. Pick the top sound that fits a fact/ranking video (upbeat, instrumental
+   or a clear beat drop; skip sad ballads and anything with explicit lyrics). Name 2 backups.
+   Ben's own YouTube app shows the best list (Studio → "Trends for you", with Shorts counts); on 2026-12-12 it showed
+   "Jingle Bell x Brazzilian" (Monkippu, 1M Shorts) and "Boom Clap" (Charli xcx, 705K Shorts).
+2. **Make the video** with `"sound_pairing": true` (see `pipeline/example_sound_pairing_spec.json`): no voice, no music,
+   silent audio track; every fact on screen via `hook_text` (from frame 0) and `stamps`; 12–20 s; a cut every
+   2.5–4 s so it rides any beat. Same fact rules (verified today) and footage rules as everything else. Its topic must
+   differ from the day's 2 Buffer videos. Run `pipeline/check.py` with `--spec` (silent audio is allowed in this mode).
+3. **Deliver it:** `SendUserFile` (status `proactive`) with the .mp4, then `PushNotification` with: the sound (title,
+   artist, where it's trending, source/date), 2 backup sounds, the title, the description (with credits) to paste,
+   and how to sync it ("start the sound at its hook/drop; the text changes every ~3 s"). Tell Ben to **upload it after
+   that day's second Buffer post has gone out**, because a manual upload may count toward the channel's daily limit.
+4. Log it in history.json with `"run": "manual-sound"`, `"sound": "<title - artist>"`, `"buffer_post": null`.
+
+## Test week 2026-12-13 → 2026-12-19 (re-evaluate on 2026-12-20)
+Goal: double weekly views. Ben is verifying the channel (may lift the daily cap). Each day:
+- Buffer slot 1: a **weird-fact** Short (Growth plan rules). Buffer slot 2: alternate **animal news** and **ranking**.
+- Extra: the **trending-sound** video above.
+- In history.json record for every video: `format`, `duration`, `hook_text`, `title_words` (count), `topics`,
+  `sound` (extra only), `first_frame_ok: true` (from check.py). That lets the re-evaluation compare formats, lengths,
+  hooks and voiced vs trending-sound fairly.
+- Every video must pass `python3 pipeline/check.py <mp4> --spec <spec>` (exit code 0) **and** a visual frame check
+  before it's posted or sent. Fix WARN lines where possible.
+
 ## Main format: "Ranking … Moments" (adopted 2026-12-10, modelled on RankZilla's strategy)
 Owner asked to follow the RankZilla channel's strategy (1.8M subs; top Shorts 31M–86M views). What they do: a black header
 "Ranking **Best/Funniest/Craziest** (red) **X** (yellow) Moments", numbers 1–6 down the left, 5–6 fast clips (3–5 s each),
@@ -149,7 +178,9 @@ Sources, in order of preference (`clip` prefix in the spec):
 ## 6. Render and check
 `TTS_MODEL_DIR=/home/claude/tts python3 pipeline/render.py spec.json /tmp/out`
 → `/tmp/out/<slug>.mp4` + `/tmp/out/<slug>.json` (title, description with full credits).
-Then **check every video**: duration 15–58 s (ffprobe), and extract ~6 frames across it and Read them.
+Then **check every video**: `python3 pipeline/check.py /tmp/out/<slug>.mp4 --spec spec.json` must PASS (exit 0;
+it checks size, length, dark/frozen frames, first-frame hook, audio, title/description rules), and extract ~6 frames
+across it, including the very first frame, and Read them.
 Fix anything wrong (black/blank footage, text overlapping, footage not matching narration) and re-render.
 Never post a video that failed a check.
 
@@ -174,7 +205,7 @@ Never post a video that failed a check.
      `mode: customScheduled`, `dueAt`, `text` = manifest description, `assets: [{video: {id}}]`,
      `metadata.youtube = {type: "short", title, categoryId, privacy: "public", madeForKids: false}`,
      and `tagIds` for its format and topic (`list_tags`; create missing tags named `fmt:<format>` / `topic:<topic>`,
-     formats: fact, ranking, compilation, news, record, curiosity, top5, explainer).
+     formats: fact, sound, ranking, compilation, news, record, curiosity, top5, explainer).
 3. Append today's entries (date, run, slug, title, format, topics, hook, voice, duration, clips, buffer_post) to `history.json`, commit to `main`
    and push (`git -c push.negotiate=true push origin main`).
 

@@ -1,0 +1,54 @@
+{
+ "slug": "Octopus_Three_Hearts",
+ "title": "Octopuses have three hearts 🐙 #shorts",
+ "description": "An octopus has three hearts and blue blood. Would you trade your one heart for three? Yes or no.",
+ "hashtags": [
+  "#shorts",
+  "#octopus",
+  "#animals",
+  "#ocean",
+  "#facts"
+ ],
+ "category": "15",
+ "sources": "Live Science, 'How many hearts does an octopus have?' (quotes octopus biologist Kirt Onthank, Walla Walla University)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "music_seed": 31,
+ "hook_text": [
+  "OCTOPUSES HAVE",
+  "3 HEARTS"
+ ],
+ "highlight": [
+  "THREE",
+  "BLUE",
+  "COPPER"
+ ],
+ "segments": [
+  {
+   "role": "hook",
+   "narration": "Octopuses have three hearts.",
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 1.8,
+   "sfx": "water"
+  },
+  {
+   "narration": "Two pump blood through the gills. One pumps it everywhere else.",
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 9,
+   "sfx": "water"
+  },
+  {
+   "narration": "And that blood is blue, because it carries oxygen with copper, not iron.",
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 14,
+   "sfx": "water"
+  },
+  {
+   "narration": "When they swim, their hearts pause, so most of the time, they crawl. Would you want three hearts?",
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 21,
+   "sfx": "water"
+  }
+ ],
+ "hook_big_line": 1
+}

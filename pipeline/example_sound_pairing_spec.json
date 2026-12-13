@@ -1,0 +1,117 @@
+{
+ "slug": "Octopus_Three_Hearts_SOUND",
+ "sound_pairing": true,
+ "title": "Octopuses have three hearts 🐙 #shorts",
+ "description": "An octopus has three hearts and blue blood. Would you trade your one heart for three? Yes or no.",
+ "hashtags": [
+  "#shorts",
+  "#octopus",
+  "#animals",
+  "#ocean",
+  "#facts"
+ ],
+ "category": "15",
+ "sources": "Live Science, 'How many hearts does an octopus have?' (quotes octopus biologist Kirt Onthank, Walla Walla University)",
+ "hook_text": [
+  "OCTOPUSES HAVE",
+  "3 HEARTS"
+ ],
+ "segments": [
+  {
+   "role": "hook",
+   "narration": "",
+   "dur": 3.0,
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 1.8
+  },
+  {
+   "narration": "",
+   "dur": 3.5,
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 9,
+   "stamps": [
+    {
+     "text": "2 PUMP THE GILLS",
+     "at": 0.1,
+     "size": 96,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "1 PUMPS THE BODY",
+     "at": 1.2,
+     "size": 96,
+     "color": "yellow",
+     "y": 1390
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.5,
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 14,
+   "stamps": [
+    {
+     "text": "THEIR BLOOD",
+     "at": 0.1,
+     "size": 110,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "IS BLUE",
+     "at": 0.8,
+     "size": 140,
+     "color": "cyan",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 17.5,
+   "stamps": [
+    {
+     "text": "COPPER,",
+     "at": 0.1,
+     "size": 120,
+     "color": "yellow",
+     "y": 1250
+    },
+    {
+     "text": "NOT IRON",
+     "at": 0.8,
+     "size": 120,
+     "color": "white",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 4.0,
+   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "start": 21,
+   "stamps": [
+    {
+     "text": "SWIMMING",
+     "at": 0.1,
+     "size": 110,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "PAUSES THEIR HEARTS",
+     "at": 1.0,
+     "size": 86,
+     "color": "yellow",
+     "y": 1390
+    }
+   ]
+  }
+ ],
+ "hook_big_line": 1
+}
