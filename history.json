@@ -284,7 +284,9 @@
     "nasa:art002m1200950026_SHARED_Returned_0025_Z9_019_Wiseman"
    ],
    "buffer_post": "6b1d1cd26424bceeb20d30b6",
-   "scheduled": "2026-12-13T12:30:00-05:00"
+   "scheduled": "2026-12-13T12:30:00-05:00",
+   "status": "HELD as Buffer draft on 2026-12-13 at Ben's request (old Kokoro voice + noisy music). Needs remake before scheduling: same clips, ElevenLabs voice, new clean music. Do NOT schedule the existing draft video.",
+   "needs_remake": true
   },
   {
    "date": "2026-12-12",

@@ -33,7 +33,8 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 - Mix formats across the day's videos: e.g. a news-hook explainer ("NASA just…"), a compilation ("Most powerful X ever
   filmed"), a curiosity ("What X looks like from space").
 - **Use waiting drafts first.** Buffer drafts that are verified and still timely fill slots before new renders; only
-  render as many new videos as there are slots left. Delete nothing; drop a draft from consideration if its facts went stale.
+  render as many new videos as there are slots left. Delete nothing; drop a draft from consideration if its facts went stale. A draft whose history.json entry has `needs_remake: true` must be re-rendered (ElevenLabs voice, current
+  music) and its Buffer asset replaced before it is scheduled.
 - Vary hooks, voices (see Voice rules), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
