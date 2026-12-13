@@ -11,8 +11,7 @@
  ],
  "category": "15",
  "sources": "Ocean Conservancy / marinesanctuary.org 'Sea otter fun facts' (skin pouches, rock tools, 25% of body weight daily); Seattle Aquarium sea otter page (paw holding while sleeping; not frequent)",
- "voice": "af_heart",
- "speed": 1.05,
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
  "music_seed": 12,
  "hook_text": [
   "SEA OTTERS HAVE",
@@ -36,7 +35,7 @@
    "focus_y": 0.39
   },
   {
-   "narration": "A flap of loose skin under each arm. For snacks, and their favorite rock.",
+   "narration": "Under each arm is a flap of loose skin, where they keep their snacks and their favorite rock.",
    "clip": "File:Sea otters (Enhydra lutris) in a zoo.webm",
    "start": 9.5,
    "punch": 1.2,
@@ -44,7 +43,7 @@
    "focus_y": 1.0
   },
   {
-   "narration": "Why a rock? It's a hammer, for smashing shells open.",
+   "narration": "Why a rock? They use it as a hammer to smash open shells.",
    "clip": "File:Sea otters (Enhydra lutris) in a zoo.webm",
    "start": 14.0,
    "punch": 1.1,
@@ -52,7 +51,7 @@
    "focus_y": 0.8
   },
   {
-   "narration": "They need to eat at least a quarter of their body weight. Every. Single. Day.",
+   "narration": "And they need a lot of shells, because they eat at least a quarter of their body weight every single day.",
    "clip": "File:Enhydra lutris - September 2023 - Sarah Stierch 12.webm",
    "start": 7.0,
    "punch": 1.8,
@@ -60,12 +59,14 @@
    "focus_y": 0.6
   },
   {
-   "narration": "Then, nap time. Some even hold paws so they don't drift apart. Would you hold paws with an otter?",
+   "narration": "Then it's nap time. Some otters even hold paws so they don't drift apart. Would you hold paws with an otter?",
    "clip": "File:Sea otters (Enhydra lutris) in a zoo.webm",
    "start": 21,
    "punch": 1.2,
    "focus_x": 0.3,
    "focus_y": 1.0
   }
- ]
+ ],
+ "exaggeration": 0.55,
+ "cfg_weight": 0.45
 }

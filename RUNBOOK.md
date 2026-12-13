@@ -64,7 +64,7 @@ Rankings (~620 views, 65.9 % average viewed) do no better or worse than news. Go
   where viewers swipe.
 
 ## Voice, sound and "fun" rules (2026-12-12, after Ben: "voiceover mispronounces words, lots of static, clips need to be more entertaining and fun")
-**Voice**
+**Voice (fallback only: Kokoro/Chatterbox)**
 - Kokoro now runs through **misaki** pronunciation (installed by setup.sh); abbreviations, units, %, °F and $ amounts are
   expanded automatically (`engine.normalize`). Still write narration the way it should be *spoken*: "December 13", not
   "Dec. 13"; avoid rare names/acronyms or spell them phonetically. If the render log prints
@@ -73,6 +73,32 @@ Rankings (~620 views, 65.9 % average viewed) do no better or worse than news. Go
   `am_puck`. Rotate, but never at the cost of clarity.
 - **Script like a person, not a textbook:** short lines, second person, one playful line or joke per video, pauses for
   effect ("Every. Single. Day."), end on a question people can answer in one word.
+
+**Voice = ElevenLabs (from 2026-12-13; one-week test, Ben's decision)**
+- Every narrated video uses ElevenLabs through its connector: voice **"James - Natural, Conversational, Warm"**
+  `c1rY2UegY9FCAFayo2PO`, model `eleven_v4`. Steps per video:
+  1. `account_get_usage` once per run; remaining = character_limit − character_count. Skip ElevenLabs if remaining
+     < 1,000 and say so in the notification (free plan = 10,000 chars/month, ~330 per video).
+  2. `creative_create_flow` (name "Weekly Status <date>"), then one `creative_generate_speech` per narrated segment
+     with that flow_id, `generations_count: 1`. **Never re-call a generation to retry** (it charges again).
+  3. Poll `creative_get_flow_run_status` (all session_ids) until all_completed. For each segment copy the media `url`
+     into the spec as `"vo_url"` and its `words` as `"words": [[text, start, end], ...]`. The renderer downloads the
+     audio, uses it instead of local TTS, times the captions from the real words, and adds "Voice: ElevenLabs" to the
+     description.
+  4. Listen-check substitute: compare each line's duration with its text (≈2.3–3 words/s). Flag anything far off.
+- If the ElevenLabs connector isn't in the session or credits are short: `bash pipeline/setup_chatterbox.sh` and render
+  normally (Chatterbox fallback, natural but less polished); if that fails, Kokoro runs automatically. Tell Ben which
+  voice was used.
+- **Licence:** the ElevenLabs free plan doesn't include commercial use. Before the channel is monetized Ben must be on a
+  paid plan (Starter or higher). Mention it in the weekly summary until he confirms.
+
+**Writing standard (every script)**
+- Write the whole narration as one paragraph first, then split it into segments. Read it back: it must be grammatical,
+  in complete sentences, and each line must lead into the next ("Why a rock?" → "They use it as a hammer…" → "And they
+  need a lot of shells, because…"). Fragments only for a deliberate punchline.
+- Use contractions and everyday words (it's, they're, don't). No textbook phrasing, no filler ("Did you know that…").
+- Check: subject-verb agreement, tense consistency, no repeated words in adjacent lines, numbers written the way they're
+  said, names spelled the way they're pronounced. Fix before generating audio (audio costs credits).
 
 **Sound**
 - No noise beds: `water`/`wind`/`rush`/`rumble`/`lava` sfx are now OFF (they were heard as static). Use `impact` (clean
@@ -90,6 +116,27 @@ Rankings (~620 views, 65.9 % average viewed) do no better or worse than news. Go
   exists but fails on water/reflections; only use it for land/sky shots and still check the frames.
 - After rendering, read frames every ~1.5 s: **the subject must be clearly visible and large in every one.** If an animal
   leaves the frame or dives, change `start`, `focus_x` or the clip, and re-render.
+
+## Funny and fail formats (added 2026-12-13, Ben: "funny compilations, fail compilations, anything really popular")
+Other people's viral fail/funny clips and game footage are copyrighted and count as "reused content", so they are out.
+These versions use footage we're allowed to use and are proven crowd-pleasers. Use the **ranking template** (header +
+list) with short labels, or a fact Short, always with our own narration or on-screen commentary:
+1. **Silent-movie stunts & slapstick** ("Ranking Craziest Silent-Movie Stunts", "This stunt nearly killed him"):
+   Buster Keaton, Harold Lloyd, Charlie Chaplin, etc. Only US films **published in 1930 or earlier** (public domain in
+   2026). Internet Archive items like `ia:steamboat-bill-jr-1928-tmdb25768`, `ia:the-cameraman-1928-by-buster-keaton`,
+   `ia:safety-last-final_202506`. Footage audio is stripped anyway; prefer plain transfers over branded "restored"
+   editions (those can trigger Content ID claims); never use `youtube-`/`y2mate` rips; no cartoon characters. Verify
+   stunt facts from fetched sources (film histories, museum/archive pages).
+2. **Early flying-machine and invention fails** ("Ranking Worst First Flying Machines"): public-domain newsreels on
+   Wikimedia Commons / Internet Archive (e.g. `File:First flights in aviation history.ogv`).
+3. **Rocket & test fails** ("Ranking Biggest Rocket Fails"): NASA / U.S. military public-domain footage.
+4. **Animal bloopers**: CC-licensed animal clips where something clearly goes wrong (slips, misses, splashes).
+- Low-res archival footage (< 480p) is allowed for pre-1960 films; keep `punch` ≤ 1.2 and check sharpness.
+- **Video-game glitches are not supported**: we can't record gameplay here and others' clips aren't ours. If Ben records
+  his own gameplay (from a game whose publisher allows monetized videos), put the files in the repo's `incoming/` folder
+  and the run can cut them into ranking Shorts.
+- Test week mix: Buffer slot 1 = weird fact (ElevenLabs voice); slot 2 rotates funny/fail ranking → animal news →
+  ranking; the trending-sound extra suits the funny/fail formats best.
 
 ## Daily extra: one Short for Ben to upload with the day's top trending sound (added 2026-12-12)
 Besides the 2 Buffer posts, every run makes **one extra video that is NOT posted through Buffer**. Ben uploads it himself
@@ -110,9 +157,9 @@ in the YouTube app and adds the day's top trending sound there (Buffer can't att
    that day's second Buffer post has gone out**, because a manual upload may count toward the channel's daily limit.
 4. Log it in history.json with `"run": "manual-sound"`, `"sound": "<title - artist>"`, `"buffer_post": null`.
 
-## Test week 2026-12-13 → 2026-12-19 (re-evaluate on 2026-12-20)
+## Test week 2026-12-13 → 2026-12-19 (re-evaluate on 2026-12-20; ElevenLabs voice on test from 2026-12-13)
 Goal: double weekly views. Ben is verifying the channel (may lift the daily cap). Each day:
-- Buffer slot 1: a **weird-fact** Short (Growth plan rules). Buffer slot 2: alternate **animal news** and **ranking**.
+- Buffer slot 1: a **weird-fact** Short (Growth plan rules). Buffer slot 2: rotate **funny/fail ranking**, **animal news**, **ranking**.
 - Extra: the **trending-sound** video above.
 - In history.json record for every video: `format`, `duration`, `hook_text`, `title_words` (count), `topics`,
   `sound` (extra only), `first_frame_ok: true` (from check.py). That lets the re-evaluation compare formats, lengths,

@@ -70,6 +70,40 @@ def render(spec_path, out_dir):
     import shutil; shutil.rmtree(work, ignore_errors=True); os.makedirs(work, exist_ok=True); os.makedirs(out_dir, exist_ok=True)
     HL = {w.upper() for w in spec.get("highlight", [])}
     segs = spec["segments"]; beats = []; t = 0.0; credits = {}
+    # ElevenLabs voice (default, see RUNBOOK "Voice"): segments carry "vo_url" (or "vo_file") from
+    # creative_generate_speech and optionally "words": [[text, start, end], ...]. Convert each to the cached
+    # vo_<i>.wav that engine.tts() picks up, so no local TTS runs for those lines.
+    have_el = False
+    for i, sg in enumerate(segs):
+        src = sg.get("vo_file") or sg.get("vo_url")
+        if not src or not sg.get("narration", "").strip(): continue
+        raw = os.path.join(work, f"vo_{i}_src.mp3")
+        if sg.get("vo_url"):
+            subprocess.run(["curl", "-sS", "--fail", "-m", "120", "-o", raw, sg["vo_url"]], check=True)
+        else: raw = sg["vo_file"]
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", raw, "-ac", "1", "-ar", "44100",
+                        "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+                        os.path.join(work, f"vo_{i}.wav")], check=True)
+        have_el = True
+    if have_el: print("voice: elevenlabs")
+    # Fallback natural voice: pre-generate missing narration lines with Chatterbox; engine.tts() then reads these cached WAVs.
+    # Falls back to Kokoro automatically if the venv/model is missing or generation fails.
+    cbx = "/home/claude/cbx/bin/python"
+    if spec.get("voice_engine", "chatterbox") == "chatterbox" and os.path.exists(cbx):
+        from engine import normalize
+        items = [{"text": normalize(s["narration"]), "out": os.path.join(work, f"vo_{i}.wav")}
+                 for i, s in enumerate(segs) if s.get("narration", "").strip() and not os.path.exists(os.path.join(work, f"vo_{i}.wav"))]
+        if items:
+            job = dict(items=items, exaggeration=spec.get("exaggeration", .55), cfg_weight=spec.get("cfg_weight", .45),
+                       voice_ref=spec.get("voice_ref"), seed=spec.get("voice_seed", 7))
+            jp = os.path.join(work, "tts_job.json"); json.dump(job, open(jp, "w"))
+            r = subprocess.run([cbx, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tts_chatterbox.py"), jp],
+                               capture_output=True, text=True)
+            if r.returncode != 0 or not all(os.path.exists(it["out"]) for it in items):
+                print("WARN chatterbox failed, falling back to Kokoro:", (r.stderr or "")[-400:])
+                for it in items:
+                    if os.path.exists(it["out"]): os.remove(it["out"])
+            else: print("voice: chatterbox")
     for i, s in enumerate(segs):
         path, m = sources.fetch(s["clip"]); credits[m["title"]] = m
         if s.get("narration", "").strip():
@@ -101,7 +135,11 @@ def render(spec_path, out_dir):
     for b in beats:
         if not b.get("narration", "").strip(): continue
         off = b["start"] + (0.15 if b["idx"] == 0 else 0.05)
-        for w, ws, we in word_times(b["narration"], len(b["audio"]) / SR): words.append((w, off + ws, off + we))
+        if b.get("words"):  # exact timings from ElevenLabs (seconds from the line's start)
+            lead = 0.0
+            for w, ws, we in b["words"]: words.append((w, off + float(ws) - lead, off + float(we) - lead))
+        else:
+            for w, ws, we in word_times(b["narration"], len(b["audio"]) / SR): words.append((w, off + ws, off + we))
     ranking = spec.get("template") == "ranking"
     n_ranks = max([b.get("rank", 0) for b in beats] + [0])
     over = os.path.join(work, "over.mp4"); nf = int(round(T * FPS))
@@ -214,6 +252,7 @@ def render(spec_path, out_dir):
     desc = (body if body.startswith(follow) else follow + "\n" + body) + "\n\nFootage:\n" + "\n".join(lines)
     if spec.get("sources"): desc += "\nFacts: " + spec["sources"]
     if nasa: desc += "\nNASA does not endorse this video."
+    if any(sg.get("vo_url") or sg.get("vo_file") for sg in segs): desc += "\nVoice: ElevenLabs (elevenlabs.io)"
     desc += "\n\n" + " ".join(spec.get("hashtags", ["#shorts"]))
     man = dict(slug=slug, title=spec["title"][:100], description=desc[:4900], duration=round(T, 1), file=out, category=spec.get("category", "28"))
     json.dump(man, open(os.path.join(out_dir, slug + ".json"), "w"), indent=1)
