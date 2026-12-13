@@ -237,44 +237,57 @@ def word_times(txt, dur):
     return out
 
 # ---------- music ----------
+# Clean beat, no noise anywhere (white-noise hats/snares and hard note cut-offs read as static/crackle on phones).
+# Every sound is a sum of sines with a smooth attack and a release that reaches exactly zero; the bus is low-passed.
+def _env(n, a=0.004, r=0.03, decay=0.0):
+    t = np.arange(n) / SR; e = np.exp(-t * decay) if decay else np.ones(n)
+    na, nr = max(1, int(a * SR)), max(1, min(n - 1, int(r * SR)))
+    e[:na] *= np.linspace(0, 1, na); e[-nr:] *= np.cos(np.linspace(0, np.pi / 2, nr)) ** 2
+    return e
+
+def _lowpass(x, fc):
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR)
+    return np.fft.irfft(X / np.sqrt(1 + (f / fc) ** 8), len(x))
+
 def make_music(T, seed, cuts, active):
-    n = int(SR * T); out = np.zeros(n); rng = np.random.default_rng(seed)
+    n = int(SR * T); out = np.zeros(n)
     keys = [1.0, 1.122, 0.891, 1.189, 0.944]
-    kf = keys[seed % len(keys)]; bpm = [122, 126, 128, 124, 130][seed % 5]; beat = 60 / bpm
+    kf = keys[seed % len(keys)]; bpm = [100, 104, 108, 96, 112][seed % 5]; beat = 60 / bpm
     def add(sig, start):
         i = int(start * SR); j = min(n, i + len(sig))
         if i < n and j > i: out[i:j] += sig[:j - i]
-    kt = np.arange(int(.35 * SR)) / SR; kick = np.sin(2 * np.pi * (50 + 90 * np.exp(-kt * 30)) * kt) * np.exp(-kt * 9)
-    ht = np.arange(int(.06 * SR)) / SR; hat = np.diff(rng.standard_normal(len(ht)) * np.exp(-ht * 120), prepend=0) * .5  # very short tick, not hiss
-    st = np.arange(int(.2 * SR)) / SR; snare = (np.convolve(rng.standard_normal(len(st)), np.ones(6) / 6, 'same') * .35 + np.sin(2 * np.pi * 190 * st) * .6) * np.exp(-st * 30)
+    def tone(freqs, dur, decay, amp, a=0.004, r=0.04, harm=(1.0,)):
+        m = int(dur * SR); t = np.arange(m) / SR
+        s = sum(amp * h * np.sin(2 * np.pi * f * (k + 1) * t) for f in freqs for k, h in enumerate(harm))
+        return s * _env(m, a, r, decay)
+    kt = np.arange(int(.32 * SR)) / SR
+    kick = np.sin(2 * np.pi * (45 * kt + 110 / 28 * (1 - np.exp(-kt * 28)))) * _env(len(kt), .002, .05, 10)
+    clap = tone([196, 311, 466], .16, 26, .22, a=.002, r=.03)          # tonal clap/rim, no noise
+    tick = tone([3520, 5274], .035, 90, .05, a=.001, r=.012)            # soft tonal shaker tick (no hiss)
     progs = [[(130.81, [261.63, 329.63, 392.0]), (98.0, [246.94, 293.66, 392.0]), (110.0, [220.0, 261.63, 329.63]), (87.31, [220.0, 261.63, 349.23])],
              [(110.0, [220.0, 261.63, 329.63]), (87.31, [220.0, 261.63, 349.23]), (130.81, [261.63, 329.63, 392.0]), (98.0, [246.94, 293.66, 392.0])]]
-    prog = progs[seed % 2]
-    nb = int(T / beat) + 1
+    prog = progs[seed % 2]; nb = int(T / beat) + 1
     for b in range(nb):
         s = b * beat
-        if s >= T - .2: break
-        add(kick * .9, s)
-        if b % 2: add(snare * .4, s); add(hat * .12, s + beat * .75)
-        add(hat * .25, s + beat / 2)
+        if s >= T - .25: break
         root, ch = prog[(b // 4) % 4]
-        bt = np.arange(int(beat * .9 * SR)) / SR
-        add(np.tanh(2.2 * np.sin(2 * np.pi * root * kf * bt)) * .5 * np.exp(-bt * 6) * .33, s + beat / 2)  # warm bass, no square buzz
-        if b % 4 in (1, 3):
-            ct = np.arange(int(.18 * SR)) / SR
-            stab = sum(np.sin(2 * np.pi * f * kf * ct) + .3 * np.sin(4 * np.pi * f * kf * ct) for f in ch) * np.exp(-ct * 14)
-            add(stab * .11, s); add(stab * .07, s + beat * .5)
-    for b in range(nb * 2):
+        add(kick * .95, s)
+        if b % 2: add(clap, s)
+        add(tick, s + beat / 2); add(tick * .6, s + beat * .75)
+        add(tone([root * kf], beat * .48, 5, .30, a=.006, r=.06, harm=(1, .35, .12)), s)                 # bass on the beat
+        add(tone([root * kf], beat * .40, 6, .22, a=.006, r=.06, harm=(1, .35, .12)), s + beat * .5)     # and the off-beat
+        if b % 4 == 0:  # warm pad, one chord per bar
+            add(tone([f * kf for f in ch], beat * 3.9, .6, .045, a=.08, r=.4, harm=(1, .25)), s)
+    for b in range(nb * 2):  # pluck arpeggio on eighths
         s = b * beat / 2
         if s >= T - .3: break
         root, ch = prog[(int(s / beat) // 4) % 4]
         f = ch[(b * (1 + seed % 2)) % 3] * 2 * kf
-        mt = np.arange(int(.14 * SR)) / SR; add(np.sin(2 * np.pi * f * mt) * np.exp(-mt * 25) * .065, s)
-    wl = int(.3 * SR); wt = np.arange(wl) / SR
-    # (noise whooshes at cuts removed: they read as static)
+        add(tone([f], .22, 16, .07, a=.003, r=.05, harm=(1, .3)), s)
+    out = _lowpass(out, 7000)
     m = out / max(1e-9, np.abs(out).max())
     k = int(.15 * SR); env = np.convolve(active, np.ones(k) / k, "same")
-    return m * (0.5 - 0.37 * np.clip(env, 0, 1))
+    return m * (0.62 - 0.30 * np.clip(env, 0, 1))  # clearly audible beat, still under the voice
 
 # ---------- short renderer ----------
 def render_short(name, title, title_emoji, colors, dotcol, beats, highlight, seed, outdir, stills=False):

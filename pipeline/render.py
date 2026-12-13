@@ -215,13 +215,15 @@ def render(spec_path, out_dir):
     n = int(T * SR); voice = np.zeros(n); active = np.zeros(n); sfx = np.zeros(n); rng = np.random.default_rng(3)
     lp = lambda x, k: np.convolve(x, np.ones(k) / k, "same")
     for b in beats:
-        i = int((b["start"] + (0.15 if b["idx"] == 0 else 0.05)) * SR); a = b["audio"]; j = min(n, i + len(a))
+        i = int((b["start"] + (0.15 if b["idx"] == 0 else 0.05)) * SR); a = np.array(b["audio"], dtype=float); j = min(n, i + len(a))
+        if len(a) > 4000:  # smooth edges: trimmed lines otherwise start/stop on a hard edge and click (heard as static)
+            fi, fo_ = int(.012 * SR), int(.045 * SR); a[:fi] *= np.linspace(0, 1, fi); a[-fo_:] *= np.cos(np.linspace(0, np.pi / 2, fo_)) ** 2
         voice[i:j] += a[:j - i]; active[i:j] = 1
         i0 = int(b["start"] * SR); L = min(int(b["dur"] * SR), n - i0); kind = b.get("sfx", "none")
         if kind == "rumble" and spec.get("noise_sfx"):
             ns = lp(lp(rng.standard_normal(L), 60), 40); env = np.minimum(1, np.arange(L) / (SR * .6)) * np.minimum(1, (L - np.arange(L)) / (SR * .4))
             sfx[i0:i0 + L] += ns / np.abs(ns).max() * env * .5
-        elif kind == "thunder":
+        elif kind == "thunder" and spec.get("noise_sfx"):  # noise-based: off by default (reads as static)
             for tt in (0.25, 1.1):
                 Lc = int(1.6 * SR); ns = rng.standard_normal(Lc); e = np.exp(-np.arange(Lc) / (SR * .35))
                 cr = lp(ns, 6) * e * .8 + lp(lp(ns, 80), 40) * e * 6; s0 = i0 + int(tt * SR); m_ = max(0, min(Lc, n - s0)); sfx[s0:s0 + m_] += cr[:m_]

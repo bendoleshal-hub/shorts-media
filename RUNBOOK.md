@@ -177,6 +177,12 @@ Rankings (~620 views, 65.9 % average viewed) do no better or worse than news. Go
   said, names spelled the way they're pronounced. Fix before generating audio (audio costs credits).
 
 **Sound**
+- (2026-12-13, Ben: "still a ton of static; don't be afraid to have music or a beat") The music generator now makes a
+  clean, clearly audible beat (kick, tonal clap, soft tonal shaker, bass, pad, pluck arp, 96-112 bpm) with **no noise
+  sources at all**, smooth note edges and a 7 kHz low-pass. Voice lines get 12 ms / 45 ms fades so trimmed lines don't
+  click. The music sits clearly under the voice (not buried). Never add white-noise hats, snares, whooshes or noise sfx.
+  After rendering, check the spectrogram (`ffmpeg -i out.mp4 -lavfi showspectrumpic=s=1200x500:scale=log spec.png`
+  and Read it): no regular vertical lines up to 19 kHz (clicks) and no constant haze across the top (hiss).
 - No noise beds: `water`/`wind`/`rush`/`rumble`/`lava` sfx are now OFF (they were heard as static). Use `impact` (clean
   low boom) only on a real hit, launch or splash. Music is the cleaned-up generator; voice sits clearly on top.
 
