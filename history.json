@@ -285,6 +285,28 @@
    ],
    "buffer_post": "6b1d1cd26424bceeb20d30b6",
    "scheduled": "2026-12-13T12:30:00-05:00"
+  },
+  {
+   "date": "2026-12-12",
+   "run": "manual-sound",
+   "slug": "Octopus_Three_Hearts_SOUND",
+   "title": "Octopuses have three hearts 🐙 #shorts",
+   "topic": "octopus three hearts, blue copper blood",
+   "format": "sound",
+   "topics": [
+    "animals",
+    "ocean"
+   ],
+   "hook": "OCTOPUSES HAVE / 3 HEARTS",
+   "duration": 17.0,
+   "clips": [
+    "File:Sealife-Munich-Octopus-2.ogv"
+   ],
+   "sound": "Jingle Bell x Brazzilian - Monkippu",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload with trending sound (test week)",
+   "first_frame_ok": true,
+   "title_words": 3
   }
  ]
 }
