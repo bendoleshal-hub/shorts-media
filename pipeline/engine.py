@@ -156,20 +156,63 @@ def bg_dots(d, t, col, seed):
         d.ellipse([x - r, y - r, x + r, y + r], fill=col)
 
 # ---------- TTS ----------
-_k = None
-def tts(txt, path, voice="am_puck", speed=1.25):
+# Kokoro voice + misaki G2P (Kokoro's own pronunciation front end; much better than raw espeak on names, numbers
+# and stress). Unknown words fall back to Kokoro's espeak phonemizer. Speed is capped: >1.1 slurs words.
+_k = None; _g2p = None
+ABBR = {"Dec.": "December", "Jan.": "January", "Feb.": "February", "Aug.": "August", "Sept.": "September",
+        "Oct.": "October", "Nov.": "November", "Mt.": "Mount", "St.": "Saint", "Dr.": "Doctor", "vs.": "versus",
+        "approx.": "about", "ft": "feet", "mph": "miles per hour", "km": "kilometers", "kg": "kilograms",
+        "lbs": "pounds", "°F": " degrees Fahrenheit", "°C": " degrees Celsius", "%": " percent", "&": " and "}
+
+def normalize(txt):
+    for a, b in ABBR.items():
+        if a in ("°F", "°C", "%", "&"): txt = txt.replace(a, b)
+        else: txt = re.sub(r"(?<![\w])" + re.escape(a) + r"(?![\w])", b, txt)
+    func = r"(?:to|in|and|of|for|a|an|the|per|each|on|at|by|from|with|or|is|was|were|that|which|this|it)\b"
+    def money(m):  # "$114 million bridge" -> "114 million dollar bridge"; "cost $5 million." -> "5 million dollars."
+        amt = m.group(1) + (" " + m.group(2) if m.group(2) else "")
+        nxt = txt[m.end():]
+        adj = re.match(r"\s+[a-z]", nxt) and not re.match(r"\s+" + func, nxt)
+        return amt + (" dollar" if adj else " dollars")
+    txt = re.sub(r"\$(\d[\d,.]*)(?:\s*(million|billion|trillion))?", money, txt)
+    txt = txt.replace("…", ",").replace("—", ",").replace("–", " to ")
+    return re.sub(r"\s+", " ", txt).strip()
+
+def phonemes(txt):
+    global _g2p
+    try:
+        from misaki import en
+        if _g2p is None: _g2p = en.G2P(trf=False, british=False, fallback=None)
+        _, toks = _g2p(txt)
+    except Exception as e:
+        print("WARN misaki unavailable, using espeak:", e); return None
+    out = []
+    for t in toks:
+        ph = t.phonemes
+        if not ph or "❓" in ph:
+            try: ph = _k.tokenizer.phonemize(t.text, "en-us").strip()
+            except Exception: return None  # give up on G2P for this line; Kokoro phonemizes the raw text
+            print(f"note: '{t.text}' pronounced via espeak fallback")
+        out.append(ph + (t.whitespace or ""))
+    return "".join(out)
+
+def tts(txt, path, voice="af_heart", speed=1.05):
     global _k
     if os.path.exists(path):
         a, sr = read_wav(path); return a
     import soundfile as sf
     from kokoro_onnx import Kokoro
+    from scipy.signal import resample_poly
     if _k is None: _md = os.environ.get("TTS_MODEL_DIR", "/home/claude/tts"); _k = Kokoro(os.path.join(_md, "kokoro-v1.0.onnx"), os.path.join(_md, "voices-v1.0.bin"))
-    a, sr = _k.create(txt, voice=voice, speed=speed, lang="en-us")
+    speed = min(float(speed), 1.1)
+    clean = normalize(txt); ph = phonemes(clean)
+    if ph: a, sr = _k.create(ph, voice=voice, speed=speed, lang="en-us", is_phonemes=True)
+    else: a, sr = _k.create(clean, voice=voice, speed=speed, lang="en-us")
     a = np.asarray(a, dtype=np.float64)
-    # trim silence
     thr = 0.02 * np.abs(a).max(); idx = np.where(np.abs(a) > thr)[0]
-    a = a[max(0, idx[0] - int(.02 * sr)): idx[-1] + int(.05 * sr)]
-    a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a)
+    a = a[max(0, idx[0] - int(.03 * sr)): idx[-1] + int(.08 * sr)]
+    a = resample_poly(a, SR, sr)  # band-limited resample (linear interpolation added hiss/aliasing)
+    f = int(.008 * SR); a[:f] *= np.linspace(0, 1, f); a[-f:] *= np.linspace(1, 0, f)  # no clicks at edges
     sf.write(path, a, SR)
     return a
 
@@ -202,8 +245,8 @@ def make_music(T, seed, cuts, active):
         i = int(start * SR); j = min(n, i + len(sig))
         if i < n and j > i: out[i:j] += sig[:j - i]
     kt = np.arange(int(.35 * SR)) / SR; kick = np.sin(2 * np.pi * (50 + 90 * np.exp(-kt * 30)) * kt) * np.exp(-kt * 9)
-    ht = np.arange(int(.06 * SR)) / SR; hat = np.diff(rng.standard_normal(len(ht)) * np.exp(-ht * 70), prepend=0)
-    st = np.arange(int(.2 * SR)) / SR; snare = (rng.standard_normal(len(st)) * .7 + np.sin(2 * np.pi * 190 * st) * .5) * np.exp(-st * 18)
+    ht = np.arange(int(.06 * SR)) / SR; hat = np.diff(rng.standard_normal(len(ht)) * np.exp(-ht * 120), prepend=0) * .5  # very short tick, not hiss
+    st = np.arange(int(.2 * SR)) / SR; snare = (np.convolve(rng.standard_normal(len(st)), np.ones(6) / 6, 'same') * .35 + np.sin(2 * np.pi * 190 * st) * .6) * np.exp(-st * 30)
     progs = [[(130.81, [261.63, 329.63, 392.0]), (98.0, [246.94, 293.66, 392.0]), (110.0, [220.0, 261.63, 329.63]), (87.31, [220.0, 261.63, 349.23])],
              [(110.0, [220.0, 261.63, 329.63]), (87.31, [220.0, 261.63, 349.23]), (130.81, [261.63, 329.63, 392.0]), (98.0, [246.94, 293.66, 392.0])]]
     prog = progs[seed % 2]
@@ -216,7 +259,7 @@ def make_music(T, seed, cuts, active):
         add(hat * .25, s + beat / 2)
         root, ch = prog[(b // 4) % 4]
         bt = np.arange(int(beat * .9 * SR)) / SR
-        add(np.sign(np.sin(2 * np.pi * root * kf * bt)) * .5 * np.exp(-bt * 6) * .33, s + beat / 2)
+        add(np.tanh(2.2 * np.sin(2 * np.pi * root * kf * bt)) * .5 * np.exp(-bt * 6) * .33, s + beat / 2)  # warm bass, no square buzz
         if b % 4 in (1, 3):
             ct = np.arange(int(.18 * SR)) / SR
             stab = sum(np.sin(2 * np.pi * f * kf * ct) + .3 * np.sin(4 * np.pi * f * kf * ct) for f in ch) * np.exp(-ct * 14)
@@ -228,10 +271,8 @@ def make_music(T, seed, cuts, active):
         f = ch[(b * (1 + seed % 2)) % 3] * 2 * kf
         mt = np.arange(int(.14 * SR)) / SR; add(np.sin(2 * np.pi * f * mt) * np.exp(-mt * 25) * .065, s)
     wl = int(.3 * SR); wt = np.arange(wl) / SR
-    for c in cuts:
-        w = np.convolve(rng.standard_normal(wl), np.ones(8) / 8, "same") * np.sin(np.pi * wt / .3) ** 2 * .3
-        add(w, c - .25)
-    m = np.tanh(out * 1.1); m /= np.abs(m).max()
+    # (noise whooshes at cuts removed: they read as static)
+    m = out / max(1e-9, np.abs(out).max())
     k = int(.15 * SR); env = np.convolve(active, np.ones(k) / k, "same")
     return m * (0.5 - 0.37 * np.clip(env, 0, 1))
 

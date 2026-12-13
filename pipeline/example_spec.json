@@ -1,6 +1,6 @@
 {
  "slug": "Wild_Weather_Caught_On_Camera",
- "title": "Earth's Wildest Weather Caught On Camera \ud83c\udf2a\ufe0f #shorts",
+ "title": "Earth's Wildest Weather Caught On Camera 🌪️ #shorts",
  "description": "A wall of dust, a hurricane seen from space, and the tallest volcanic plume ever recorded. Which would you want to see in person?",
  "hashtags": [
   "#shorts",
@@ -30,10 +30,9 @@
   {
    "role": "hook",
    "narration": "Earth's weather can get absolutely wild.",
-   "clip": "File:Close-Up View of Hunga Tonga-Hunga Ha\u2018apai Eruption (CIRA 2022-01-15 - nolabels).webm",
+   "clip": "File:Close-Up View of Hunga Tonga-Hunga Ha‘apai Eruption (CIRA 2022-01-15 - nolabels).webm",
    "start": 0.8,
-   "speed": 0.5,
-   "sfx": "rumble"
+   "speed": 0.5
   },
   {
    "narration": "This is a haboob, a giant wall of dust pushed out by thunderstorms, rolling across northern Mexico in 2025.",
@@ -41,7 +40,6 @@
    "start": 0,
    "speed": 1.0,
    "label": "HABOOB",
-   "sfx": "wind",
    "stamps": [
     {
      "text": "SEEN FROM SPACE",
@@ -57,12 +55,11 @@
    "clip": "File:Hurricane Erin Seen From International Space Station - 8-19-2025 (jsc2025m000148).webm",
    "start": 25.0,
    "speed": 3.0,
-   "label": "HURRICANE",
-   "sfx": "wind"
+   "label": "HURRICANE"
   },
   {
    "narration": "And in 2022, the Hunga Tonga volcano blasted a plume 58 kilometers high, the tallest ever recorded.",
-   "clip": "File:Close-Up View of Hunga Tonga-Hunga Ha\u2018apai Eruption (CIRA 2022-01-15 - nolabels).webm",
+   "clip": "File:Close-Up View of Hunga Tonga-Hunga Ha‘apai Eruption (CIRA 2022-01-15 - nolabels).webm",
    "start": 0.0,
    "speed": 0.45,
    "label": "TONGA ERUPTION",

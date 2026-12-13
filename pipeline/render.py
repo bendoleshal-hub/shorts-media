@@ -43,6 +43,27 @@ def draw_rank_list(img, d, beats, cur, t, n):
             if b.get("rank_emoji"): paste_emoji(img, b["rank_emoji"], x, y + 2, 54 * ease_back(u))
 
 
+def auto_focus(path, start, span, punch=1.0):
+    """Find where the action is: centroid of frame-to-frame motion over the segment, returned as (focus_x, focus_y)
+    for the 9:16 cover crop. Falls back to the centre when nothing moves."""
+    try:
+        pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                                        "-of", "json", path], capture_output=True, text=True).stdout)["streams"][0]
+        sw, sh = pr["width"], pr["height"]; w = 192; h = max(2, int(round(w * sh / sw / 2)) * 2)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{start:.2f}", "-t", f"{max(.5, span):.2f}", "-i", path,
+                              "-vf", f"fps=6,scale={w}:{h}", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+        fr = np.frombuffer(raw, np.uint8)[: len(raw) // (w * h) * w * h].reshape(-1, h, w).astype(np.float32)
+        if len(fr) < 2: return .5, .5
+        m = np.abs(np.diff(fr, axis=0)).mean(0); m = np.where(m > np.percentile(m, 90), m, 0)
+        if m.sum() < 1e-3: return .5, .5
+        cx = (m.sum(0) * np.arange(w)).sum() / m.sum() / w; cy = (m.sum(1) * np.arange(h)).sum() / m.sum() / h
+        sc = max(W * punch / sw, H * punch / sh); wf = W / (sw * sc); hf = H / (sh * sc)  # visible fraction of the source
+        fx = clamp((cx - wf / 2) / (1 - wf), 0, 1) if wf < .999 else .5
+        fy = clamp((cy - hf / 2) / (1 - hf), 0, 1) if hf < .999 else .5
+        return round(float(fx), 3), round(float(fy), 3)
+    except Exception as e:
+        print("auto_focus failed:", e); return .5, .5
+
 def render(spec_path, out_dir):
     spec = json.load(open(spec_path)); slug = spec["slug"]
     work = os.path.join("/tmp/shorts_work", slug)
@@ -52,7 +73,7 @@ def render(spec_path, out_dir):
     for i, s in enumerate(segs):
         path, m = sources.fetch(s["clip"]); credits[m["title"]] = m
         if s.get("narration", "").strip():
-            a = tts(s["narration"], os.path.join(work, f"vo_{i}.wav"), voice=spec.get("voice", "am_puck"), speed=spec.get("speed", 1.22))
+            a = tts(s["narration"], os.path.join(work, f"vo_{i}.wav"), voice=spec.get("voice", "af_heart"), speed=spec.get("speed", 1.05))
             dur = max(len(a) / SR + (0.3 if i < len(segs) - 1 else 0.8) + (0.15 if i == 0 else 0), float(s.get("dur", 0)))
         else:  # silent segment (music + sfx only): explicit duration
             a = np.zeros(1); dur = float(s["dur"])
@@ -64,7 +85,12 @@ def render(spec_path, out_dir):
     with open(lst, "w") as L:
         for b in beats:
             sp = float(b.get("speed", 1.0)); out = os.path.join(work, f"base_{b['idx']}.mp4")
-            vf = f"setpts=PTS/{sp},fps={FPS},tpad=stop_mode=clone:stop_duration={b['dur'] + 1:.2f},scale={W}:{H}:force_original_aspect_ratio=increase:flags=bicubic,crop={W}:{H}:(in_w-{W})*{b.get('focus_x', .5)}:(in_h-{H})*{b.get('focus_y', .5)},setsar=1,format=yuv420p"
+            if b.get("focus_x") == "auto" or b.get("focus_y") == "auto":  # opt-in; unreliable on water/reflections
+                fx, fy = auto_focus(b["path"], b["clip_start"], b["dur"] * sp, float(b.get("punch", 1)))
+                if b.get("focus_x") == "auto": b["focus_x"] = fx
+                if b.get("focus_y") == "auto": b["focus_y"] = fy
+                print(f"auto-framed segment {b['idx']}: focus_x={b['focus_x']} focus_y={b['focus_y']}")
+            vf = f"setpts=PTS/{sp},fps={FPS},tpad=stop_mode=clone:stop_duration={b['dur'] + 1:.2f},scale={int(W * float(b.get('punch', 1)))}:{int(H * float(b.get('punch', 1)))}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:(in_w-{W})*{b.get('focus_x', .5)}:(in_h-{H})*{b.get('focus_y', .5)},setsar=1,format=yuv420p"
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(b["clip_start"]), "-t", str(b["dur"] * sp + .5), "-i", b["path"], "-an",
                             "-vf", vf, "-t", str(b["dur"]), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", out + ".tmp.mp4"], check=True)
             os.replace(out + ".tmp.mp4", out); L.write(f"file '{out}'\n")
@@ -150,24 +176,24 @@ def render(spec_path, out_dir):
         i = int((b["start"] + (0.15 if b["idx"] == 0 else 0.05)) * SR); a = b["audio"]; j = min(n, i + len(a))
         voice[i:j] += a[:j - i]; active[i:j] = 1
         i0 = int(b["start"] * SR); L = min(int(b["dur"] * SR), n - i0); kind = b.get("sfx", "none")
-        if kind == "rumble":
+        if kind == "rumble" and spec.get("noise_sfx"):
             ns = lp(lp(rng.standard_normal(L), 60), 40); env = np.minimum(1, np.arange(L) / (SR * .6)) * np.minimum(1, (L - np.arange(L)) / (SR * .4))
             sfx[i0:i0 + L] += ns / np.abs(ns).max() * env * .5
         elif kind == "thunder":
             for tt in (0.25, 1.1):
                 Lc = int(1.6 * SR); ns = rng.standard_normal(Lc); e = np.exp(-np.arange(Lc) / (SR * .35))
                 cr = lp(ns, 6) * e * .8 + lp(lp(ns, 80), 40) * e * 6; s0 = i0 + int(tt * SR); m_ = max(0, min(Lc, n - s0)); sfx[s0:s0 + m_] += cr[:m_]
-        elif kind in ("rush", "lava", "wind", "water"):
+        elif kind in ("rush", "lava", "wind", "water") and spec.get("noise_sfx"):  # off by default: sounds like static
             ns = lp(rng.standard_normal(L), 25 if kind != "wind" else 120) * (0.6 + 0.4 * np.sin(np.arange(L) / SR * 7) ** 2)
             sfx[i0:i0 + L] += ns / np.abs(ns).max() * (.25 if kind != "wind" else .4)
-        elif kind == "impact":
-            Lc = int(1.2 * SR); ns = rng.standard_normal(Lc); e = np.exp(-np.arange(Lc) / (SR * .25)); m_ = min(Lc, n - i0)
-            sfx[i0:i0 + m_] += (lp(lp(ns, 60), 30) * e * 7)[:m_]
+        elif kind == "impact":  # clean low boom (sine sweep), no noise
+            Lc = int(1.0 * SR); tt_ = np.arange(Lc) / SR; m_ = min(Lc, n - i0)
+            sfx[i0:i0 + m_] += (np.sin(2 * np.pi * (40 + 60 * np.exp(-tt_ * 8)) * tt_) * np.exp(-tt_ * 4) * .7)[:m_]
     voice /= max(1e-9, np.abs(voice).max())
     mus = make_music(T, spec.get("music_seed", abs(hash(slug)) % 50), [b["start"] for b in beats[1:]], active)
     duck = 1 - .45 * np.clip(np.convolve(active, np.ones(4410) / 4410, "same"), 0, 1)
     mix = mus * .9 + sfx * duck + voice * .95
-    fo = int(.7 * SR); mix[-fo:] *= np.linspace(1, 0, fo); mix = np.tanh(mix * 1.1); mix /= np.abs(mix).max() * 1.05
+    fo = int(.7 * SR); mix[-fo:] *= np.linspace(1, 0, fo); mix /= max(1e-9, np.abs(mix).max()) * 1.05  # no tanh drive
     if spec.get("sound_pairing"):  # owner adds a trending sound in the YouTube app: ship a silent track
         mix = np.zeros(n)
     pcm = (mix * 32767).astype(np.int16); wav = os.path.join(work, "mix.wav")

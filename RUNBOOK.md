@@ -34,7 +34,7 @@ videos, so quality and accuracy checks below are mandatory, not optional.
   filmed"), a curiosity ("What X looks like from space").
 - **Use waiting drafts first.** Buffer drafts that are verified and still timely fill slots before new renders; only
   render as many new videos as there are slots left. Delete nothing; drop a draft from consideration if its facts went stale.
-- Vary hooks, voices (`am_puck`, `am_michael`, `af_heart`, `bm_george`), music_seed, and categories day to day.
+- Vary hooks, voices (see Voice rules), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
 ## Growth plan (2026-12-12, from YouTube Studio; overrides older format guidance below where they conflict)
@@ -62,6 +62,34 @@ Rankings (~620 views, 65.9 % average viewed) do no better or worse than news. Go
   channel's topics consistent (animals, space, nature facts) so a follow makes sense.
 - **Footage check:** reject any clip that is dark, grainy, black-and-white or < 720p in the 9:16 crop. One weak clip is
   where viewers swipe.
+
+## Voice, sound and "fun" rules (2026-12-12, after Ben: "voiceover mispronounces words, lots of static, clips need to be more entertaining and fun")
+**Voice**
+- Kokoro now runs through **misaki** pronunciation (installed by setup.sh); abbreviations, units, %, °F and $ amounts are
+  expanded automatically (`engine.normalize`). Still write narration the way it should be *spoken*: "December 13", not
+  "Dec. 13"; avoid rare names/acronyms or spell them phonetically. If the render log prints
+  `pronounced via espeak fallback` for a word, reword or respell it.
+- `speed` 1.0–1.08 (hard cap 1.1; faster slurs words). Voices: `af_heart` (default, clearest), `af_bella`, `am_michael`,
+  `am_puck`. Rotate, but never at the cost of clarity.
+- **Script like a person, not a textbook:** short lines, second person, one playful line or joke per video, pauses for
+  effect ("Every. Single. Day."), end on a question people can answer in one word.
+
+**Sound**
+- No noise beds: `water`/`wind`/`rush`/`rumble`/`lava` sfx are now OFF (they were heard as static). Use `impact` (clean
+  low boom) only on a real hit, launch or splash. Music is the cleaned-up generator; voice sits clearly on top.
+
+**Fun, entertaining clips**
+- Every video uses **at least 3 different clips** (ideally 2+ sources) and **cuts every 2–4 s**. No single-clip videos.
+- Each shot must show **something happening**: an animal doing something funny or surprising (rolling, diving,
+  grabbing, sliding, fighting, playing), a launch, a splash, a collapse, a slow-mo peak. Reject static aquarium/zoo
+  shots, slow pans, talking heads, distant tiny subjects.
+- **Frame the subject big.** Free footage is usually wide: use `punch` (1.2–1.8 on 1080p+, up to 2.0 on 4K) and set
+  `focus_x`/`focus_y` from where the subject actually is. Grab a gridded frame at the segment's start time to measure it.
+  Convert source position (cx, cy as 0–1) to focus with wf = 0.316/punch, hf = 1/punch (for 16:9 sources):
+  focus_x = (cx − wf/2)/(1 − wf), focus_y = (cy − hf/2)/(1 − hf), clamped 0–1. `"focus_x": "auto"` (motion tracking)
+  exists but fails on water/reflections; only use it for land/sky shots and still check the frames.
+- After rendering, read frames every ~1.5 s: **the subject must be clearly visible and large in every one.** If an animal
+  leaves the frame or dives, change `start`, `focus_x` or the clip, and re-render.
 
 ## Daily extra: one Short for Ben to upload with the day's top trending sound (added 2026-12-12)
 Besides the 2 Buffer posts, every run makes **one extra video that is NOT posted through Buffer**. Ben uploads it himself

@@ -1,54 +1,71 @@
 {
- "slug": "Octopus_Three_Hearts",
- "title": "Octopuses have three hearts 🐙 #shorts",
- "description": "An octopus has three hearts and blue blood. Would you trade your one heart for three? Yes or no.",
+ "slug": "Sea_Otters_Secret_Pocket",
+ "title": "Sea otters have a secret pocket 🦦 #shorts",
+ "description": "Snacks, a favorite rock, and a nap. Would you hold paws with an otter? Yes or no.",
  "hashtags": [
   "#shorts",
-  "#octopus",
+  "#seaotter",
+  "#otter",
   "#animals",
-  "#ocean",
-  "#facts"
+  "#cute"
  ],
  "category": "15",
- "sources": "Live Science, 'How many hearts does an octopus have?' (quotes octopus biologist Kirt Onthank, Walla Walla University)",
+ "sources": "Ocean Conservancy / marinesanctuary.org 'Sea otter fun facts' (skin pouches, rock tools, 25% of body weight daily); Seattle Aquarium sea otter page (paw holding while sleeping; not frequent)",
  "voice": "af_heart",
- "speed": 1.15,
- "music_seed": 31,
+ "speed": 1.05,
+ "music_seed": 12,
  "hook_text": [
-  "OCTOPUSES HAVE",
-  "3 HEARTS"
+  "SEA OTTERS HAVE",
+  "A SECRET POCKET"
  ],
+ "hook_big_line": 1,
  "highlight": [
-  "THREE",
-  "BLUE",
-  "COPPER"
+  "POCKET",
+  "ROCK",
+  "QUARTER"
  ],
  "segments": [
   {
    "role": "hook",
-   "narration": "Octopuses have three hearts.",
-   "clip": "File:Sealife-Munich-Octopus-2.ogv",
-   "start": 1.8,
-   "sfx": "water"
+   "narration": "Sea otters have a secret pocket.",
+   "clip": "File:Enhydra lutris - September 2023 - Sarah Stierch 12.webm",
+   "start": 3.5,
+   "punch": 1.8,
+   "zoom": 0.06,
+   "focus_x": 0.44,
+   "focus_y": 0.39
   },
   {
-   "narration": "Two pump blood through the gills. One pumps it everywhere else.",
-   "clip": "File:Sealife-Munich-Octopus-2.ogv",
-   "start": 9,
-   "sfx": "water"
+   "narration": "A flap of loose skin under each arm. For snacks, and their favorite rock.",
+   "clip": "File:Sea otters (Enhydra lutris) in a zoo.webm",
+   "start": 9.5,
+   "punch": 1.2,
+   "focus_x": 0.66,
+   "focus_y": 1.0
   },
   {
-   "narration": "And that blood is blue, because it carries oxygen with copper, not iron.",
-   "clip": "File:Sealife-Munich-Octopus-2.ogv",
-   "start": 14,
-   "sfx": "water"
+   "narration": "Why a rock? It's a hammer, for smashing shells open.",
+   "clip": "File:Sea otters (Enhydra lutris) in a zoo.webm",
+   "start": 14.0,
+   "punch": 1.1,
+   "focus_x": 0.8,
+   "focus_y": 0.8
   },
   {
-   "narration": "When they swim, their hearts pause, so most of the time, they crawl. Would you want three hearts?",
-   "clip": "File:Sealife-Munich-Octopus-2.ogv",
+   "narration": "They need to eat at least a quarter of their body weight. Every. Single. Day.",
+   "clip": "File:Enhydra lutris - September 2023 - Sarah Stierch 12.webm",
+   "start": 7.0,
+   "punch": 1.8,
+   "focus_x": 0.54,
+   "focus_y": 0.6
+  },
+  {
+   "narration": "Then, nap time. Some even hold paws so they don't drift apart. Would you hold paws with an otter?",
+   "clip": "File:Sea otters (Enhydra lutris) in a zoo.webm",
    "start": 21,
-   "sfx": "water"
+   "punch": 1.2,
+   "focus_x": 0.3,
+   "focus_y": 1.0
   }
- ],
- "hook_big_line": 1
+ ]
 }
