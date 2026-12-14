@@ -2,6 +2,25 @@
  "updated": "2026-12-13T05:40:00-05:00",
  "posts": [
   {
+   "buffer_post": "6b1d1cd2bc9ba00e325bfdae",
+   "title": "NASA's Jupiter Probe Just Looked Back at Earth 🌍 #shorts",
+   "format": "news",
+   "topics": [
+    "space",
+    "nasa",
+    "europa-clipper"
+   ],
+   "sent": "2026-12-13T12:30:35Z",
+   "views": 475,
+   "likes": 4,
+   "comments": 0,
+   "duration": 33.2,
+   "age_h_at_metrics": 15.7,
+   "views_per_hour": 30.4,
+   "like_rate": 0.008,
+   "note": "<48 h of data"
+  },
+  {
    "buffer_post": "6b1bca939ec8fcea655d8029",
    "title": "Snake from 1965 is a new species",
    "format": "news",
@@ -10,14 +29,14 @@
     "reptiles"
    ],
    "sent": "2026-12-13T00:30:37Z",
-   "views": 195,
-   "likes": 2,
+   "views": 598,
+   "likes": 5,
    "comments": 0,
    "duration": 39.8,
-   "age_h_at_metrics": 0.4,
-   "views_per_hour": 195.0,
-   "like_rate": 0.01,
-   "note": "age < 1 h at metrics refresh; too early"
+   "age_h_at_metrics": 27.6,
+   "views_per_hour": 21.6,
+   "like_rate": 0.008,
+   "note": "<48 h of data"
   },
   {
    "buffer_post": "6b1bcaa03075f3a7d0263cba",
@@ -28,14 +47,14 @@
     "engineering"
    ],
    "sent": "2026-12-12T12:02:17Z",
-   "views": 594,
+   "views": 717,
    "likes": 9,
    "comments": 0,
    "duration": 24.2,
-   "age_h_at_metrics": 12.9,
-   "views_per_hour": 46.1,
-   "like_rate": 0.015,
-   "note": null
+   "age_h_at_metrics": 40.1,
+   "views_per_hour": 17.9,
+   "like_rate": 0.013,
+   "note": "<48 h of data"
   },
   {
    "buffer_post": "6b1bca9353133fb5cc3dac40",
@@ -47,12 +66,12 @@
     "yellowstone"
    ],
    "sent": "2026-12-12T00:04:50Z",
-   "views": 581,
-   "likes": 9,
+   "views": 674,
+   "likes": 10,
    "comments": 0,
    "duration": 25.0,
-   "age_h_at_metrics": 24.9,
-   "views_per_hour": 23.4,
+   "age_h_at_metrics": 52.1,
+   "views_per_hour": 12.9,
    "like_rate": 0.015,
    "note": null
   },
@@ -64,12 +83,12 @@
     "weather"
    ],
    "sent": "2026-12-11T02:47:03Z",
-   "views": 617,
+   "views": 619,
    "likes": 10,
    "comments": 0,
    "duration": 36.9,
-   "age_h_at_metrics": 46.1,
-   "views_per_hour": 13.4,
+   "age_h_at_metrics": 73.4,
+   "views_per_hour": 8.6,
    "like_rate": 0.016,
    "note": null
   },
@@ -82,12 +101,12 @@
     "astronomy"
    ],
    "sent": "2026-12-10T23:46:02Z",
-   "views": 611,
+   "views": 618,
    "likes": 6,
    "comments": 0,
    "duration": 35.4,
-   "age_h_at_metrics": 49.2,
-   "views_per_hour": 12.4,
+   "age_h_at_metrics": 76.4,
+   "views_per_hour": 8.6,
    "like_rate": 0.01,
    "note": null
   },
@@ -100,13 +119,13 @@
     "wildlife"
    ],
    "sent": "2026-12-10T20:46:02Z",
-   "views": 666,
+   "views": 688,
    "likes": 15,
    "comments": 0,
    "duration": 37.4,
-   "age_h_at_metrics": 52.2,
-   "views_per_hour": 12.8,
-   "like_rate": 0.023,
+   "age_h_at_metrics": 79.4,
+   "views_per_hour": 9.6,
+   "like_rate": 0.022,
    "note": null
   },
   {
@@ -118,12 +137,12 @@
     "nature"
    ],
    "sent": "2026-12-10T02:31:09Z",
-   "views": 562,
+   "views": 565,
    "likes": 8,
    "comments": 0,
    "duration": 37.1,
-   "age_h_at_metrics": 70.4,
-   "views_per_hour": 8.0,
+   "age_h_at_metrics": 97.6,
+   "views_per_hour": 7.8,
    "like_rate": 0.014,
    "note": null
   },
@@ -136,11 +155,11 @@
     "wildlife"
    ],
    "sent": "2026-12-09T23:30:39Z",
-   "views": 1538,
+   "views": 1543,
    "likes": 35,
    "comments": 0,
    "duration": 37.7,
-   "age_h_at_metrics": 73.4,
+   "age_h_at_metrics": 100.6,
    "views_per_hour": 21.4,
    "like_rate": 0.023,
    "note": null
@@ -154,12 +173,12 @@
     "astronomy"
    ],
    "sent": "2026-12-09T20:30:54Z",
-   "views": 514,
+   "views": 515,
    "likes": 10,
    "comments": 1,
    "duration": 30.8,
-   "age_h_at_metrics": 76.4,
-   "views_per_hour": 7.1,
+   "age_h_at_metrics": 103.6,
+   "views_per_hour": 7.2,
    "like_rate": 0.019,
    "note": null
   },
@@ -175,8 +194,8 @@
    "views": 21,
    "likes": 1,
    "comments": 1,
-   "duration": 41.3,
-   "age_h_at_metrics": 95.9,
+   "duration": null,
+   "age_h_at_metrics": 123.1,
    "views_per_hour": 0.3,
    "like_rate": 0.048,
    "note": null
@@ -194,8 +213,8 @@
    "views": 20,
    "likes": 1,
    "comments": 1,
-   "duration": 23.3,
-   "age_h_at_metrics": 98.9,
+   "duration": null,
+   "age_h_at_metrics": 126.1,
    "views_per_hour": 0.3,
    "like_rate": 0.05,
    "note": null
@@ -213,37 +232,37 @@
    "views": 8,
    "likes": 0,
    "comments": 1,
-   "duration": 34.1,
-   "age_h_at_metrics": 101.9,
+   "duration": null,
+   "age_h_at_metrics": 129.1,
    "views_per_hour": 0.1,
    "like_rate": 0.0,
    "note": null
   }
  ],
  "by_format": {
+  "ranking": {
+   "n": 2,
+   "median_views": 695.5,
+   "evidence": false
+  },
   "explainer": {
    "n": 1,
-   "median_views": 617,
+   "median_views": 619,
    "evidence": false
   },
   "curiosity": {
    "n": 1,
-   "median_views": 611,
+   "median_views": 618,
    "evidence": false
   },
   "news": {
-   "n": 4,
-   "median_views": 590.0,
+   "n": 5,
+   "median_views": 598,
    "evidence": true
-  },
-  "ranking": {
-   "n": 2,
-   "median_views": 587.5,
-   "evidence": false
   },
   "record": {
    "n": 1,
-   "median_views": 562,
+   "median_views": 565,
    "evidence": false
   },
   "top5": {
@@ -258,44 +277,54 @@
   }
  },
  "by_topic": {
-  "wildlife": {
-   "n": 3,
-   "median_views": 666,
-   "evidence": true
-  },
   "engineering": {
    "n": 1,
-   "median_views": 594,
+   "median_views": 717,
    "evidence": false
+  },
+  "wildlife": {
+   "n": 3,
+   "median_views": 688,
+   "evidence": true
   },
   "animals": {
    "n": 5,
-   "median_views": 581,
+   "median_views": 674,
    "evidence": true
   },
   "yellowstone": {
    "n": 1,
-   "median_views": 581,
+   "median_views": 674,
+   "evidence": false
+  },
+  "reptiles": {
+   "n": 1,
+   "median_views": 598,
    "evidence": false
   },
   "astronomy": {
    "n": 2,
-   "median_views": 562.5,
+   "median_views": 566.5,
    "evidence": false
   },
   "nature": {
    "n": 1,
-   "median_views": 562,
+   "median_views": 565,
    "evidence": false
   },
   "space": {
-   "n": 5,
-   "median_views": 514,
+   "n": 6,
+   "median_views": 495.0,
    "evidence": true
   },
-  "reptiles": {
+  "nasa": {
    "n": 1,
-   "median_views": 195,
+   "median_views": 475,
+   "evidence": false
+  },
+  "europa-clipper": {
+   "n": 1,
+   "median_views": 475,
    "evidence": false
   },
   "luxury": {
