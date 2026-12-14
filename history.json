@@ -426,6 +426,33 @@
    "status": "sent to Ben for manual upload with trending sound (test week)",
    "first_frame_ok": true,
    "title_words": 5
+  },
+  {
+   "date": "2026-12-13",
+   "run": "preview",
+   "slug": "This_Shrimps_Punch_Boils_Water",
+   "title": "This shrimp's punch boils water 🦐 #shorts",
+   "topic": "peacock mantis shrimp punch, cavitation",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "ocean"
+   ],
+   "hook": "This shrimp punches so fast, it makes the water boil.",
+   "hook_type": "bold claim",
+   "voice": "elevenlabs James",
+   "duration": 32.9,
+   "clips": [
+    "File:Peacock mantis shrimp (Odontodactylus scyllarus).webm",
+    "AI illustration x2 (ElevenLabs)"
+   ],
+   "buffer_post": null,
+   "status": "preview sent to Ben 2026-12-13, not posted yet; schedule it if Ben approves",
+   "scorecard": {
+    "idea": 18,
+    "hook_type": "bold claim",
+    "media_mix": "footage 4 shots (eyes, whole body, claws, body), AI illustration 4 shots"
+   }
   }
  ]
 }

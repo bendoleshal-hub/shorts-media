@@ -106,6 +106,8 @@ def render(spec_path, out_dir):
             else: print("voice: chatterbox")
     for i, s in enumerate(segs):
         path, m = sources.fetch(s["clip"]); credits[m["title"]] = m
+        for sh in s.get("shots", [])[1:]:  # extra shots under the same narration line
+            sp_, sm = sources.fetch(sh["clip"]); sh["path"] = sp_; sh["meta"] = sm; credits[sm["title"]] = sm
         if s.get("narration", "").strip():
             a = tts(s["narration"], os.path.join(work, f"vo_{i}.wav"), voice=spec.get("voice", "af_heart"), speed=spec.get("speed", 1.05))
             dur = max(len(a) / SR + (0.3 if i < len(segs) - 1 else 0.8) + (0.15 if i == 0 else 0), float(s.get("dur", 0)))
@@ -125,6 +127,31 @@ def render(spec_path, out_dir):
                 if b.get("focus_y") == "auto": b["focus_y"] = fy
                 print(f"auto-framed segment {b['idx']}: focus_x={b['focus_x']} focus_y={b['focus_y']}")
             vf = f"setpts=PTS/{sp},fps={FPS},tpad=stop_mode=clone:stop_duration={b['dur'] + 1:.2f},scale={int(W * float(b.get('punch', 1)))}:{int(H * float(b.get('punch', 1)))}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:(in_w-{W})*{b.get('focus_x', .5)}:(in_h-{H})*{b.get('focus_y', .5)},setsar=1,format=yuv420p"
+            if b.get("shots"):
+                # shots[0] uses the segment's own clip/start/punch/focus; later shots carry their own. Each shot gets
+                # its "dur"; the last one fills whatever is left of the line.
+                parts = []; left = b["dur"]
+                for k, sh in enumerate(b["shots"]):
+                    src = b if k == 0 else sh
+                    d_ = left if k == len(b["shots"]) - 1 else min(float(sh["dur"]), left - .3)
+                    left -= d_; po = os.path.join(work, f"base_{b['idx']}_{k}.mp4"); sh["_d"] = d_
+                    img = src["path"].lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
+                    pin = (["-loop", "1", "-framerate", str(FPS), "-t", str(d_ + .5), "-i", src["path"]] if img else
+                           ["-ss", str(float(sh.get("start", src.get("clip_start", 0)))), "-t", str(d_ * float(sh.get("speed", 1)) + .5), "-i", src["path"]])
+                    pu = float(sh.get("punch", 1)); fx = sh.get("focus_x", .5); fy = sh.get("focus_y", .5)
+                    zz = float(sh.get("zoom", .2 if img else .1)); nfr = max(1, int(d_ * FPS))
+                    vf_ = (f"setpts=PTS/{float(sh.get('speed', 1))},fps={FPS},tpad=stop_mode=clone:stop_duration={d_ + 1:.2f},"
+                           f"scale={int(W * pu * (1 + zz))}:{int(H * pu * (1 + zz))}:force_original_aspect_ratio=increase:flags=lanczos,"
+                           f"crop=w='{W}*(1+{zz}-{zz}*min(n/{nfr},1))':h='{H}*(1+{zz}-{zz}*min(n/{nfr},1))':"
+                           f"x='(in_w-out_w)*{fx}':y='(in_h-out_h)*{fy}',scale={W}:{H}:flags=bicubic,setsar=1,format=yuv420p")
+                    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *pin, "-an", "-vf", vf_, "-t", f"{d_:.3f}", "-r", str(FPS),
+                                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", po], check=True)
+                    parts.append(po)
+                pl = os.path.join(work, f"shots_{b['idx']}.txt")
+                open(pl, "w").write("".join(f"file '{x}'\n" for x in parts))
+                subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", pl, "-c", "copy", out], check=True)
+                b["zoom"] = 0  # motion already baked into each shot
+                L.write(f"file '{out}'\n"); continue
             is_img = b["path"].lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
             inp = (["-loop", "1", "-framerate", str(FPS), "-t", str(b["dur"] + .5), "-i", b["path"]] if is_img else
                    ["-ss", str(b["clip_start"]), "-t", str(b["dur"] * sp + .5), "-i", b["path"]])
@@ -207,6 +234,13 @@ def render(spec_path, out_dir):
             sz = 140 if len(clean) < 9 else int(140 * 9 / len(clean))
             text(d, clean, W / 2, 1380, sz, col, (gt - ws) / .12 * .9 + .1, 14)
         cred = b.get("credit") or credit_short(b["meta"])
+        if b.get("shots"):  # credit follows the shot on screen
+            acc = 0.0
+            for k, sh in enumerate(b["shots"]):
+                acc += sh.get("_d", 0)
+                if t < acc or k == len(b["shots"]) - 1:
+                    if k > 0: cred = sh.get("credit") or credit_short(sh["meta"])
+                    break
         d.text((40, H - 330), cred, font=font(26), fill=(235, 235, 235), stroke_width=3, stroke_fill=(0, 0, 0))
         if not ranking: d.rectangle([0, 0, W, 12], fill=INK); d.rectangle([0, 0, int(W * gt / T), 12], fill=YEL)
         enc.stdin.write(img.tobytes())

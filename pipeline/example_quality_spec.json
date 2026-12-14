@@ -1,0 +1,158 @@
+{
+ "slug": "This_Shrimps_Punch_Boils_Water",
+ "title": "This shrimp's punch boils water 🦐 #shorts",
+ "description": "The peacock mantis shrimp's club swings at about 50 mph underwater, fast enough to boil the water in front of it. Would you keep one in a tank? Yes or no.",
+ "hashtags": [
+  "#shorts",
+  "#mantisshrimp",
+  "#animals",
+  "#ocean",
+  "#science"
+ ],
+ "category": "15",
+ "sources": "UC Berkeley press release on Patek, Korff & Caldwell, Nature 428:819 (2004); Patek Lab, Duke University (cavitation, second impact); National Geographic (about 50 mph, under 3 ms, aquarium glass)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO",
+ "music_seed": 17,
+ "hook_text": [
+  "THIS SHRIMP'S PUNCH",
+  "BOILS WATER"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "BOIL",
+  "FIFTY",
+  "THREE",
+  "SECOND"
+ ],
+ "segments": [
+  {
+   "role": "hook",
+   "clip": "url:<ElevenLabs master_url of the illustration>",
+   "focus_x": 0.53,
+   "focus_y": 0.5,
+   "zoom": 0.15,
+   "ai_note": "Mantis shrimp strike and cavitation bubble",
+   "credit": "AI illustration",
+   "narration": "This shrimp punches so fast, it makes the water boil."
+  },
+  {
+   "clip": "File:Peacock mantis shrimp (Odontodactylus scyllarus).webm",
+   "start": 0.5,
+   "shots": [
+    {
+     "start": 0.5,
+     "punch": 1.6,
+     "focus_x": 0.49,
+     "focus_y": 0.0,
+     "dur": 3.6
+    },
+    {
+     "clip": "File:Peacock mantis shrimp (Odontodactylus scyllarus).webm",
+     "start": 3.0,
+     "punch": 1.0,
+     "focus_x": 0.32,
+     "focus_y": 0.5
+    }
+   ],
+   "stamps": [
+    {
+     "text": "~50 MPH",
+     "at": 3.9,
+     "size": 150,
+     "color": "yellow",
+     "y": 640
+    }
+   ],
+   "narration": "It's the peacock mantis shrimp, and its club swings at about fifty miles an hour, underwater."
+  },
+  {
+   "clip": "File:Peacock mantis shrimp (Odontodactylus scyllarus).webm",
+   "start": 6.5,
+   "punch": 1.4,
+   "focus_x": 0.37,
+   "focus_y": 1.0,
+   "stamps": [
+    {
+     "text": "< 0.003 SECONDS",
+     "at": 2.2,
+     "size": 120,
+     "color": "yellow",
+     "y": 640
+    }
+   ],
+   "narration": "The whole strike is over in less than three thousandths of a second."
+  },
+  {
+   "clip": "url:<ElevenLabs master_url of the illustration>",
+   "shots": [
+    {
+     "punch": 1.5,
+     "focus_x": 0.6,
+     "focus_y": 0.5,
+     "dur": 4.9,
+     "zoom": 0.25
+    },
+    {
+     "clip": "File:Peacock mantis shrimp (Odontodactylus scyllarus).webm",
+     "start": 8.0,
+     "punch": 1.2,
+     "focus_x": 0.4,
+     "focus_y": 0.3
+    }
+   ],
+   "stamps": [
+    {
+     "text": "HITS TWICE",
+     "at": 7.4,
+     "size": 150,
+     "color": "yellow",
+     "y": 640
+    }
+   ],
+   "credit": "AI illustration",
+   "narration": "At that speed, the water in front of the club rips into tiny bubbles. When they collapse, they flash with light and hit the prey a second time."
+  },
+  {
+   "clip": "url:<ElevenLabs master_url of the illustration>",
+   "shots": [
+    {
+     "punch": 1.4,
+     "focus_x": 0.91,
+     "focus_y": 0.6,
+     "dur": 3.0
+    },
+    {
+     "clip": "url:<ElevenLabs master_url of the illustration>",
+     "punch": 1.2,
+     "focus_x": 0.57,
+     "focus_y": 0.5,
+     "credit": "AI illustration"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "CRACKS SHELLS",
+     "at": 1.0,
+     "size": 110,
+     "color": "white",
+     "y": 600
+    },
+    {
+     "text": "AND GLASS",
+     "at": 4.1,
+     "size": 130,
+     "color": "yellow",
+     "y": 760
+    }
+   ],
+   "narration": "It smashes snail shells and crab shells, and some have even cracked aquarium glass. Would you keep one in a tank?",
+   "credit": "AI illustration",
+   "ai_note": "Mantis shrimp cracking aquarium glass"
+  }
+ ],
+ "scorecard": {
+  "idea": 18,
+  "hook_type": "bold claim",
+  "media_mix": "footage 4 shots (eyes, whole body, claws, body), AI illustration 4 shots"
+ }
+}

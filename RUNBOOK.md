@@ -86,6 +86,10 @@ Priority of media:
 **Context overlays** (stamps): every number gets a stamp ("130 YEARS", "25% OF BODY WEIGHT"); add one comparison
 that makes it concrete ("= 40 BURGERS A DAY" only if the math is verified); a where/when badge for news.
 
+Several shots under one voice line: give the segment `"shots": [{...first shot: start/punch/focus/dur...},
+{"clip": ..., "start": ..., "punch": ..., "focus_x": ..., "focus_y": ...}]` (last shot fills the rest; credits switch
+per shot). Full worked example: `pipeline/example_quality_spec.json` (mantis shrimp, 2026-12-13).
+
 **Gate 5: Script & voice.** Writing standard + ElevenLabs (section below). Read the full script aloud in your head at
 2.5 words/s; cut anything that doesn't add surprise.
 
