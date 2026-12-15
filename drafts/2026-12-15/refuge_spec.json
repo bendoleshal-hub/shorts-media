@@ -1,0 +1,570 @@
+{
+ "slug": "Rockets_Launch_From_A_Wildlife_Refuge",
+ "title": "Rockets launch from a wildlife refuge 🦅 #shorts",
+ "description": "Follow for one wild fact a day.\nNASA's Kennedy Space Center shares its land with the Merritt Island National Wildlife Refuge, home to bald eagles and nesting sea turtles. Launch or eagle? Comment one word.",
+ "hashtags": [
+  "#shorts",
+  "#nasa",
+  "#baldeagle",
+  "#wildlife",
+  "#space"
+ ],
+ "category": "15",
+ "sources": "NASA, 'Celebrate Earth Day With Five Fun Facts About Kennedy' (Apr 20, 2023: shares its boundaries with the Merritt Island National Wildlife Refuge, 140,000 acres of land, water and marshes; approximately 20 nesting pairs of bald eagles in the most recent survey; exterior lights designed to be sea turtle friendly); NASA image article 'Alligators, Rockets Sharing Kennedy Space Center' (Mar 18, 2020: more than 330 native and migratory bird species); Wikipedia, Merritt Island National Wildlife Refuge (140,000 acres overlaid with Kennedy Space Center)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 61,
+ "hook_text": [
+  "ROCKETS LAUNCH FROM",
+  "A WILDLIFE REFUGE"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "REFUGE",
+  "EAGLES",
+  "TURTLES",
+  "THIRTY"
+ ],
+ "segments": [
+  {
+   "narration": "NASA launches rockets from inside a wildlife refuge.",
+   "vo_file": "/tmp/claude-0/work/vo/l18.mp3",
+   "words": [
+    [
+     "NASA",
+     0,
+     0.48
+    ],
+    [
+     "launches",
+     0.64,
+     0.88
+    ],
+    [
+     "rockets",
+     1.04,
+     1.52
+    ],
+    [
+     "from",
+     1.64,
+     1.76
+    ],
+    [
+     "inside",
+     1.84,
+     2.32
+    ],
+    [
+     "a",
+     2.4,
+     2.48
+    ],
+    [
+     "wildlife",
+     2.64,
+     3.2
+    ],
+    [
+     "refuge.",
+     3.28,
+     4.08
+    ]
+   ],
+   "role": "hook",
+   "clip": "file:/tmp/claude-0/work/img3.png",
+   "credit": "AI illustration",
+   "ai_note": "Bald eagle perched in a Florida marsh as a rocket launches behind it",
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.12
+  },
+  {
+   "narration": "Kennedy Space Center shares its land with the Merritt Island refuge: a hundred and forty thousand acres of land, water and marsh.",
+   "vo_file": "/tmp/claude-0/work/vo/l19.mp3",
+   "words": [
+    [
+     "Kennedy",
+     0,
+     0.4
+    ],
+    [
+     "Space",
+     0.48,
+     0.72
+    ],
+    [
+     "Center",
+     0.8,
+     1.12
+    ],
+    [
+     "shares",
+     1.2,
+     1.44
+    ],
+    [
+     "its",
+     1.52,
+     1.68
+    ],
+    [
+     "land",
+     1.76,
+     2
+    ],
+    [
+     "with",
+     2.08,
+     2.16
+    ],
+    [
+     "the",
+     2.2,
+     2.24
+    ],
+    [
+     "Merritt",
+     2.32,
+     2.64
+    ],
+    [
+     "Island",
+     2.72,
+     3.04
+    ],
+    [
+     "refuge:",
+     3.12,
+     4.16
+    ],
+    [
+     "a",
+     4.24,
+     4.4
+    ],
+    [
+     "hundred",
+     4.44,
+     4.72
+    ],
+    [
+     "and",
+     4.8,
+     5.04
+    ],
+    [
+     "forty",
+     5.16,
+     5.44
+    ],
+    [
+     "thousand",
+     5.6,
+     6
+    ],
+    [
+     "acres",
+     6.16,
+     6.48
+    ],
+    [
+     "of",
+     6.56,
+     6.64
+    ],
+    [
+     "land,",
+     6.72,
+     7.36
+    ],
+    [
+     "water",
+     7.44,
+     7.76
+    ],
+    [
+     "and",
+     8,
+     8.08
+    ],
+    [
+     "marsh.",
+     8.16,
+     8.96
+    ]
+   ],
+   "clip": "nasa:Artemis I Launch 2022 CU tracking from Press Site_compressed",
+   "start": 66.0,
+   "shots": [
+    {
+     "start": 66.0,
+     "punch": 1.0,
+     "focus_x": 0.47,
+     "focus_y": 0.5,
+     "dur": 3.0
+    },
+    {
+     "clip": "nasa:KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993",
+     "start": 20.0,
+     "punch": 1.2,
+     "focus_x": 0.45,
+     "focus_y": 0.6,
+     "dur": 3.0
+    },
+    {
+     "clip": "nasa:KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993",
+     "start": 100.0,
+     "punch": 1.3,
+     "focus_x": 0.6,
+     "focus_y": 0.4
+    }
+   ],
+   "stamps": [
+    {
+     "text": "140,000 ACRES",
+     "at": 5.2,
+     "size": 140,
+     "color": "yellow",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "narration": "More than three hundred thirty kinds of birds live here or pass through, including about twenty nesting pairs of bald eagles.",
+   "vo_file": "/tmp/claude-0/work/vo/l20.mp3",
+   "words": [
+    [
+     "More",
+     0,
+     0.24
+    ],
+    [
+     "than",
+     0.36,
+     0.48
+    ],
+    [
+     "three",
+     0.56,
+     0.8
+    ],
+    [
+     "hundred",
+     0.88,
+     1.12
+    ],
+    [
+     "thirty",
+     1.36,
+     1.6
+    ],
+    [
+     "kinds",
+     1.76,
+     2
+    ],
+    [
+     "of",
+     2.08,
+     2.24
+    ],
+    [
+     "birds",
+     2.44,
+     2.64
+    ],
+    [
+     "live",
+     2.72,
+     2.8
+    ],
+    [
+     "here",
+     2.88,
+     3.2
+    ],
+    [
+     "or",
+     3.32,
+     3.44
+    ],
+    [
+     "pass",
+     3.6,
+     3.76
+    ],
+    [
+     "through,",
+     4.08,
+     4.48
+    ],
+    [
+     "including",
+     4.72,
+     4.96
+    ],
+    [
+     "about",
+     5.16,
+     5.36
+    ],
+    [
+     "twenty",
+     5.56,
+     5.76
+    ],
+    [
+     "nesting",
+     5.88,
+     6.16
+    ],
+    [
+     "pairs",
+     6.32,
+     6.48
+    ],
+    [
+     "of",
+     6.56,
+     6.64
+    ],
+    [
+     "bald",
+     6.72,
+     6.88
+    ],
+    [
+     "eagles.",
+     6.96,
+     7.76
+    ]
+   ],
+   "clip": "nasa:KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993",
+   "start": 40.0,
+   "shots": [
+    {
+     "start": 40.0,
+     "punch": 1.3,
+     "focus_x": 0.2,
+     "focus_y": 0.1,
+     "dur": 3.6
+    },
+    {
+     "clip": "nasa:KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993",
+     "start": 58.0,
+     "punch": 1.3,
+     "focus_x": 0.63,
+     "focus_y": 0.28
+    }
+   ],
+   "stamps": [
+    {
+     "text": "330+ BIRD SPECIES",
+     "at": 1.0,
+     "size": 110,
+     "color": "yellow",
+     "y": 640
+    },
+    {
+     "text": "~20 EAGLE PAIRS",
+     "at": 4.8,
+     "size": 120,
+     "color": "white",
+     "y": 800
+    }
+   ]
+  },
+  {
+   "narration": "Even the outdoor lights are designed so they don't disturb nesting sea turtles.",
+   "vo_file": "/tmp/claude-0/work/vo/l21.mp3",
+   "words": [
+    [
+     "Even",
+     0,
+     0.24
+    ],
+    [
+     "the",
+     0.32,
+     0.4
+    ],
+    [
+     "outdoor",
+     0.48,
+     0.8
+    ],
+    [
+     "lights",
+     0.88,
+     1.12
+    ],
+    [
+     "are",
+     1.16,
+     1.2
+    ],
+    [
+     "designed",
+     1.28,
+     1.76
+    ],
+    [
+     "so",
+     1.8,
+     1.84
+    ],
+    [
+     "they",
+     1.92,
+     2.08
+    ],
+    [
+     "don't",
+     2.16,
+     2.32
+    ],
+    [
+     "disturb",
+     2.44,
+     2.8
+    ],
+    [
+     "nesting",
+     2.96,
+     3.2
+    ],
+    [
+     "sea",
+     3.36,
+     3.44
+    ],
+    [
+     "turtles.",
+     3.52,
+     4.4
+    ]
+   ],
+   "clip": "nasa:KSC-20210226-MH-CSH01-0001-Rescued_Sea_Turtles_Arrival_at_LLF_Released_at_Playalinda_Beach-3269767",
+   "start": 124.0,
+   "shots": [
+    {
+     "start": 124.0,
+     "punch": 1.4,
+     "focus_x": 0.63,
+     "focus_y": 0.33,
+     "dur": 1.4
+    },
+    {
+     "clip": "nasa:KSC-20210226-MH-CSH01-0001-Rescued_Sea_Turtles_Arrival_at_LLF_Released_at_Playalinda_Beach-3269767",
+     "start": 139.5,
+     "punch": 1.3,
+     "focus_x": 0.63,
+     "focus_y": 0.07
+    }
+   ],
+   "stamps": [
+    {
+     "text": "TURTLE-SAFE LIGHTS",
+     "at": 1.2,
+     "size": 92,
+     "color": "yellow",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "narration": "So which would you rather see here: a launch or an eagle? One word.",
+   "vo_file": "/tmp/claude-0/work/vo/l22.mp3",
+   "words": [
+    [
+     "So",
+     0,
+     0.24
+    ],
+    [
+     "which",
+     0.48,
+     0.64
+    ],
+    [
+     "would",
+     0.72,
+     0.8
+    ],
+    [
+     "you",
+     0.88,
+     0.96
+    ],
+    [
+     "rather",
+     1.08,
+     1.2
+    ],
+    [
+     "see",
+     1.36,
+     1.52
+    ],
+    [
+     "here:",
+     1.6,
+     2.32
+    ],
+    [
+     "a",
+     2.36,
+     2.4
+    ],
+    [
+     "launch",
+     2.48,
+     2.96
+    ],
+    [
+     "or",
+     3.28,
+     3.36
+    ],
+    [
+     "an",
+     3.44,
+     3.52
+    ],
+    [
+     "eagle?",
+     3.6,
+     4.28
+    ],
+    [
+     "One",
+     4.56,
+     4.72
+    ],
+    [
+     "word.",
+     4.8,
+     5.28
+    ]
+   ],
+   "clip": "nasa:Artemis I Launch 2022 CU tracking from Press Site_compressed",
+   "start": 95.0,
+   "shots": [
+    {
+     "start": 95.0,
+     "punch": 1.0,
+     "focus_x": 0.47,
+     "focus_y": 0.5,
+     "dur": 2.6
+    },
+    {
+     "clip": "nasa:KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993",
+     "start": 66.0,
+     "punch": 1.3,
+     "focus_x": 0.66,
+     "focus_y": 0.28
+    }
+   ]
+  }
+ ]
+}

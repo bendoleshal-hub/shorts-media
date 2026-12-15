@@ -1,0 +1,551 @@
+{
+ "slug": "Whale_Sharks_Wore_Cameras",
+ "title": "Whale sharks wore cameras 🦈 #shorts",
+ "description": "Follow for one wild fact a day.\nScientists clipped camera tags onto whale sharks at Ningaloo Reef, Australia, and found 36 behaviors, 6 new to science. Would you swim with one? Yes or no.",
+ "hashtags": [
+  "#shorts",
+  "#whaleshark",
+  "#sharks",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "Australian Institute of Marine Science (AIMS), 'Cameras on whale sharks reveal they are the snackers of the sea' (21 July 2026: tags on dorsal fins at Ningaloo Reef; 36 behaviours, six new to science; serial snackers at all depths; largest fish in the sea); Murdoch University / The Conversation, 'We attached cameras to whale sharks...' (21 July 2026: tags clamped on while snorkelling, fell off after a pre-set 24 hours; feeding up to 70 metres deep; krill chases never witnessed before); Live Science (whale sharks grow up to 60 feet; study in Marine Biology, July 21, 2026); ScienceDaily repost, Dec 12, 2026",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 44,
+ "hook_text": [
+  "WHALE SHARKS",
+  "WORE CAMERAS"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "CAMERAS",
+  "THIRTY-SIX",
+  "SIX",
+  "KRILL",
+  "SNACKERS"
+ ],
+ "segments": [
+  {
+   "narration": "Scientists clipped cameras onto the biggest fish in the sea.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/whale_l06.mp3",
+   "words": [
+    [
+     "Scientists",
+     0,
+     0.72
+    ],
+    [
+     "clipped",
+     0.8,
+     1.12
+    ],
+    [
+     "cameras",
+     1.2,
+     1.76
+    ],
+    [
+     "onto",
+     1.88,
+     2
+    ],
+    [
+     "the",
+     2.12,
+     2.24
+    ],
+    [
+     "biggest",
+     2.32,
+     2.64
+    ],
+    [
+     "fish",
+     2.8,
+     3.04
+    ],
+    [
+     "in",
+     3.08,
+     3.12
+    ],
+    [
+     "the",
+     3.2,
+     3.28
+    ],
+    [
+     "sea.",
+     3.36,
+     3.92
+    ]
+   ],
+   "role": "hook",
+   "clip": "file:/home/claude/repo_main/drafts/2026-12-15/whale_img1.png",
+   "credit": "AI illustration",
+   "ai_note": "Whale shark with a camera tag on its dorsal fin (photorealistic AI image)",
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "stamps": [
+    {
+     "text": "UP TO 60 FT LONG",
+     "at": 2.0,
+     "size": 110,
+     "color": "yellow",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "narration": "At Ningaloo Reef in Australia, they snorkeled right next to whale sharks and clamped a camera tag onto each one's fin.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/whale_l07.mp3",
+   "words": [
+    [
+     "At",
+     0,
+     0.16
+    ],
+    [
+     "Ningaloo",
+     0.24,
+     0.64
+    ],
+    [
+     "Reef",
+     0.72,
+     0.96
+    ],
+    [
+     "in",
+     1,
+     1.04
+    ],
+    [
+     "Australia,",
+     1.4,
+     2
+    ],
+    [
+     "they",
+     2.08,
+     2.24
+    ],
+    [
+     "snorkeled",
+     2.28,
+     2.8
+    ],
+    [
+     "right",
+     2.92,
+     3.04
+    ],
+    [
+     "next",
+     3.12,
+     3.28
+    ],
+    [
+     "to",
+     3.36,
+     3.52
+    ],
+    [
+     "whale",
+     3.6,
+     3.84
+    ],
+    [
+     "sharks",
+     3.92,
+     4.48
+    ],
+    [
+     "and",
+     4.56,
+     4.64
+    ],
+    [
+     "clamped",
+     4.68,
+     4.96
+    ],
+    [
+     "a",
+     5,
+     5.04
+    ],
+    [
+     "camera",
+     5.12,
+     5.44
+    ],
+    [
+     "tag",
+     5.52,
+     5.76
+    ],
+    [
+     "onto",
+     5.84,
+     6.16
+    ],
+    [
+     "each",
+     6.28,
+     6.4
+    ],
+    [
+     "one's",
+     6.48,
+     6.72
+    ],
+    [
+     "fin.",
+     6.8,
+     7.44
+    ]
+   ],
+   "clip": "A",
+   "stamps": [
+    {
+     "text": "NINGALOO REEF, AUSTRALIA",
+     "at": 0.2,
+     "size": 80,
+     "color": "white",
+     "y": 560
+    }
+   ]
+  },
+  {
+   "narration": "After twenty-four hours, the tags popped off on their own.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/whale_l08.mp3",
+   "words": [
+    [
+     "After",
+     0,
+     0.32
+    ],
+    [
+     "twenty-four",
+     0.4,
+     0.8
+    ],
+    [
+     "hours,",
+     0.88,
+     1.6
+    ],
+    [
+     "the",
+     1.64,
+     1.68
+    ],
+    [
+     "tags",
+     1.76,
+     2.08
+    ],
+    [
+     "popped",
+     2.16,
+     2.4
+    ],
+    [
+     "off",
+     2.48,
+     2.64
+    ],
+    [
+     "on",
+     2.68,
+     2.72
+    ],
+    [
+     "their",
+     2.8,
+     2.96
+    ],
+    [
+     "own.",
+     3.12,
+     3.6
+    ]
+   ],
+   "clip": "B",
+   "stamps": [
+    {
+     "text": "24 HOURS",
+     "at": 0.5,
+     "size": 150,
+     "color": "yellow",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "narration": "The footage showed thirty-six different behaviors, and six of them were new to science.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/whale_l09.mp3",
+   "words": [
+    [
+     "The",
+     0,
+     0.16
+    ],
+    [
+     "footage",
+     0.24,
+     0.56
+    ],
+    [
+     "showed",
+     0.64,
+     1.04
+    ],
+    [
+     "thirty-six",
+     1.12,
+     1.76
+    ],
+    [
+     "different",
+     1.92,
+     2.16
+    ],
+    [
+     "behaviors,",
+     2.24,
+     3.2
+    ],
+    [
+     "and",
+     3.28,
+     3.44
+    ],
+    [
+     "six",
+     3.6,
+     3.76
+    ],
+    [
+     "of",
+     3.84,
+     3.92
+    ],
+    [
+     "them",
+     4,
+     4.16
+    ],
+    [
+     "were",
+     4.24,
+     4.32
+    ],
+    [
+     "new",
+     4.48,
+     4.64
+    ],
+    [
+     "to",
+     4.72,
+     4.8
+    ],
+    [
+     "science.",
+     4.88,
+     5.76
+    ]
+   ],
+   "clip": "C",
+   "stamps": [
+    {
+     "text": "36 BEHAVIORS",
+     "at": 1.2,
+     "size": 130,
+     "color": "yellow",
+     "y": 640
+    },
+    {
+     "text": "6 NEW TO SCIENCE",
+     "at": 3.4,
+     "size": 110,
+     "color": "white",
+     "y": 800
+    }
+   ]
+  },
+  {
+   "narration": "They fed as deep as two hundred thirty feet, chasing swarms of krill.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/whale_l10.mp3",
+   "words": [
+    [
+     "They",
+     0,
+     0.16
+    ],
+    [
+     "fed",
+     0.24,
+     0.4
+    ],
+    [
+     "as",
+     0.48,
+     0.56
+    ],
+    [
+     "deep",
+     0.64,
+     0.88
+    ],
+    [
+     "as",
+     1,
+     1.12
+    ],
+    [
+     "two",
+     1.2,
+     1.36
+    ],
+    [
+     "hundred",
+     1.44,
+     1.76
+    ],
+    [
+     "thirty",
+     1.92,
+     2.16
+    ],
+    [
+     "feet,",
+     2.4,
+     2.96
+    ],
+    [
+     "chasing",
+     3.04,
+     3.44
+    ],
+    [
+     "swarms",
+     3.52,
+     4.08
+    ],
+    [
+     "of",
+     4.16,
+     4.24
+    ],
+    [
+     "krill.",
+     4.32,
+     4.96
+    ]
+   ],
+   "clip": "D",
+   "stamps": [
+    {
+     "text": "230 FT DOWN",
+     "at": 1.2,
+     "size": 140,
+     "color": "yellow",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "narration": "It turns out these giants are serial snackers. Would you swim with one? Yes or no?",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/whale_l11.mp3",
+   "words": [
+    [
+     "It",
+     0,
+     0.16
+    ],
+    [
+     "turns",
+     0.28,
+     0.48
+    ],
+    [
+     "out",
+     0.56,
+     0.8
+    ],
+    [
+     "these",
+     0.96,
+     1.2
+    ],
+    [
+     "giants",
+     1.36,
+     1.84
+    ],
+    [
+     "are",
+     1.96,
+     2.08
+    ],
+    [
+     "serial",
+     2.16,
+     2.56
+    ],
+    [
+     "snackers.",
+     2.72,
+     3.68
+    ],
+    [
+     "Would",
+     3.92,
+     4.08
+    ],
+    [
+     "you",
+     4.16,
+     4.24
+    ],
+    [
+     "swim",
+     4.32,
+     4.48
+    ],
+    [
+     "with",
+     4.56,
+     4.64
+    ],
+    [
+     "one?",
+     4.72,
+     5.24
+    ],
+    [
+     "Yes",
+     5.52,
+     5.84
+    ],
+    [
+     "or",
+     6,
+     6.08
+    ],
+    [
+     "no?",
+     6.16,
+     6.72
+    ]
+   ],
+   "clip": "E"
+  }
+ ],
+ "draft_note": "Voice (ElevenLabs James) and AI image done 2026-12-15; footage not fetched because Wikimedia upload host returned HTTP 429 all day. Replace clip placeholders (WILD/SNOW for wombat: File:Wombat in the wild.webm, File:Wombat eating in the snow at Mount Buller Alpine Resort, Victoria, Australia.webm; A-E for whale: File:Swimming with a whale shark (Rhincodon typus) (no audio).webm, File:Whale shark (Rhincodon typus) near a boat.webm, File:Peshkaqeni balene.webm, File:Whale shark tank.webmhd.webm) with start/punch/focus after checking frames; facts verified 2026-12-15 (re-check before use)."
+}

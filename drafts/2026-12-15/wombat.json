@@ -1,0 +1,489 @@
+{
+ "slug": "Wombats_Poop_Cubes",
+ "title": "Wombats poop cubes 🟫 #shorts",
+ "description": "Follow for one wild fact a day.\nWombats make up to 100 cube-shaped poops a night, about an inch on each side, and stack them to mark their turf. Cute or gross? Comment one word.",
+ "hashtags": [
+  "#shorts",
+  "#wombat",
+  "#animals",
+  "#australia",
+  "#weirdfacts"
+ ],
+ "category": "15",
+ "sources": "PBS NOVA, 'Wombats poop in cubes. Scientists are figuring out how' (Nov 18, 2018: cubes about an inch on a side; intestines about 20 to 30 feet; shaped in the final feet of the intestine, where two regions of the wall are stretchier and two stiffer; Patricia Yang and David Hu, Georgia Tech; piles used to communicate, cubes stack instead of rolling); Smithsonian Magazine, 'Why Wombats Make Cube-Shaped Poos' (Nov 20, 2018: 80 to 100 cubes per night; mark territory); The Conversation, 'Why do wombats do cube-shaped poo?' (Louise Gentle: 80 to 100 cubes per night; flat sides stop them rolling off; not a square-shaped anus)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 31,
+ "hook_text": [
+  "WOMBATS POOP",
+  "CUBES"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "CUBES",
+  "HUNDRED",
+  "SQUARE",
+  "THIRTY"
+ ],
+ "segments": [
+  {
+   "narration": "Wombats poop cubes.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/wombat_l00.mp3",
+   "words": [
+    [
+     "Wombats",
+     0,
+     0.64
+    ],
+    [
+     "poop",
+     0.8,
+     1.04
+    ],
+    [
+     "cubes.",
+     1.2,
+     2
+    ]
+   ],
+   "role": "hook",
+   "clip": "file:/home/claude/repo_main/drafts/2026-12-15/wombat_img0.png",
+   "credit": "AI illustration",
+   "ai_note": "Cartoon wombat with a stack of cube-shaped droppings",
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.12
+  },
+  {
+   "narration": "Real cubes, about an inch on each side, and up to a hundred of them a night.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/wombat_l01.mp3",
+   "words": [
+    [
+     "Real",
+     0,
+     0.4
+    ],
+    [
+     "cubes,",
+     0.48,
+     1.2
+    ],
+    [
+     "about",
+     1.28,
+     1.52
+    ],
+    [
+     "an",
+     1.6,
+     1.68
+    ],
+    [
+     "inch",
+     1.76,
+     2
+    ],
+    [
+     "on",
+     2.08,
+     2.16
+    ],
+    [
+     "each",
+     2.24,
+     2.48
+    ],
+    [
+     "side,",
+     2.56,
+     3.28
+    ],
+    [
+     "and",
+     3.36,
+     3.44
+    ],
+    [
+     "up",
+     3.52,
+     3.68
+    ],
+    [
+     "to",
+     3.72,
+     3.76
+    ],
+    [
+     "a",
+     3.84,
+     4
+    ],
+    [
+     "hundred",
+     4.08,
+     4.4
+    ],
+    [
+     "of",
+     4.44,
+     4.48
+    ],
+    [
+     "them",
+     4.56,
+     4.64
+    ],
+    [
+     "a",
+     4.72,
+     4.8
+    ],
+    [
+     "night.",
+     4.88,
+     5.6
+    ]
+   ],
+   "clip": "WILD",
+   "stamps": [
+    {
+     "text": "~1 INCH",
+     "at": 1.4,
+     "size": 150,
+     "color": "yellow",
+     "y": 640
+    },
+    {
+     "text": "UP TO 100 A NIGHT",
+     "at": 3.4,
+     "size": 110,
+     "color": "white",
+     "y": 800
+    }
+   ]
+  },
+  {
+   "narration": "And no, their bottoms aren't square.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/wombat_l02.mp3",
+   "words": [
+    [
+     "And",
+     0,
+     0.24
+    ],
+    [
+     "no,",
+     0.32,
+     0.96
+    ],
+    [
+     "their",
+     1.04,
+     1.2
+    ],
+    [
+     "bottoms",
+     1.4,
+     1.76
+    ],
+    [
+     "aren't",
+     1.84,
+     2.08
+    ],
+    [
+     "square.",
+     2.32,
+     2.88
+    ]
+   ],
+   "clip": "SNOW"
+  },
+  {
+   "narration": "Their gut is up to thirty feet long, and near the end, stiff and stretchy bands in the wall squeeze the poop into corners.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/wombat_l03.mp3",
+   "words": [
+    [
+     "Their",
+     0,
+     0.24
+    ],
+    [
+     "gut",
+     0.32,
+     0.56
+    ],
+    [
+     "is",
+     0.64,
+     0.72
+    ],
+    [
+     "up",
+     0.8,
+     0.88
+    ],
+    [
+     "to",
+     1,
+     1.12
+    ],
+    [
+     "thirty",
+     1.2,
+     1.44
+    ],
+    [
+     "feet",
+     1.6,
+     1.84
+    ],
+    [
+     "long,",
+     1.92,
+     2.56
+    ],
+    [
+     "and",
+     2.64,
+     2.72
+    ],
+    [
+     "near",
+     2.8,
+     2.88
+    ],
+    [
+     "the",
+     2.92,
+     2.96
+    ],
+    [
+     "end,",
+     3.12,
+     3.68
+    ],
+    [
+     "stiff",
+     3.84,
+     4.24
+    ],
+    [
+     "and",
+     4.32,
+     4.4
+    ],
+    [
+     "stretchy",
+     4.56,
+     5.04
+    ],
+    [
+     "bands",
+     5.12,
+     5.44
+    ],
+    [
+     "in",
+     5.48,
+     5.52
+    ],
+    [
+     "the",
+     5.6,
+     5.68
+    ],
+    [
+     "wall",
+     5.76,
+     6.08
+    ],
+    [
+     "squeeze",
+     6.24,
+     6.72
+    ],
+    [
+     "the",
+     6.8,
+     6.88
+    ],
+    [
+     "poop",
+     6.96,
+     7.2
+    ],
+    [
+     "into",
+     7.32,
+     7.44
+    ],
+    [
+     "corners.",
+     7.6,
+     8.32
+    ]
+   ],
+   "clip": "WILD",
+   "stamps": [
+    {
+     "text": "UP TO 30 FT OF GUT",
+     "at": 0.6,
+     "size": 110,
+     "color": "yellow",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "narration": "Then they pile the cubes up to mark their turf, and the flat sides don't roll away.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/wombat_l04.mp3",
+   "words": [
+    [
+     "Then",
+     0,
+     0.24
+    ],
+    [
+     "they",
+     0.32,
+     0.4
+    ],
+    [
+     "pile",
+     0.48,
+     0.72
+    ],
+    [
+     "the",
+     0.8,
+     0.88
+    ],
+    [
+     "cubes",
+     0.92,
+     1.2
+    ],
+    [
+     "up",
+     1.28,
+     1.44
+    ],
+    [
+     "to",
+     1.52,
+     1.6
+    ],
+    [
+     "mark",
+     1.72,
+     1.84
+    ],
+    [
+     "their",
+     1.96,
+     2.08
+    ],
+    [
+     "turf,",
+     2.12,
+     2.72
+    ],
+    [
+     "and",
+     2.8,
+     2.88
+    ],
+    [
+     "the",
+     2.92,
+     2.96
+    ],
+    [
+     "flat",
+     3.04,
+     3.28
+    ],
+    [
+     "sides",
+     3.36,
+     3.68
+    ],
+    [
+     "don't",
+     3.76,
+     3.92
+    ],
+    [
+     "roll",
+     4,
+     4.08
+    ],
+    [
+     "away.",
+     4.16,
+     4.88
+    ]
+   ],
+   "clip": "file:/home/claude/repo_main/drafts/2026-12-15/wombat_img0.png",
+   "credit": "AI illustration",
+   "ai_note": "Cartoon wombat with a stack of cube-shaped droppings",
+   "stamps": [
+    {
+     "text": "NO ROLLING AWAY",
+     "at": 3.2,
+     "size": 120,
+     "color": "yellow",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "narration": "Cute or gross? Tell me in one word.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-15/wombat_l05.mp3",
+   "words": [
+    [
+     "Cute",
+     0,
+     0.4
+    ],
+    [
+     "or",
+     0.64,
+     0.8
+    ],
+    [
+     "gross?",
+     0.96,
+     1.72
+    ],
+    [
+     "Tell",
+     1.92,
+     2.08
+    ],
+    [
+     "me",
+     2.12,
+     2.16
+    ],
+    [
+     "in",
+     2.24,
+     2.4
+    ],
+    [
+     "one",
+     2.48,
+     2.56
+    ],
+    [
+     "word.",
+     2.64,
+     3.28
+    ]
+   ],
+   "clip": "SNOW"
+  }
+ ],
+ "draft_note": "Voice (ElevenLabs James) and AI image done 2026-12-15; footage not fetched because Wikimedia upload host returned HTTP 429 all day. Replace clip placeholders (WILD/SNOW for wombat: File:Wombat in the wild.webm, File:Wombat eating in the snow at Mount Buller Alpine Resort, Victoria, Australia.webm; A-E for whale: File:Swimming with a whale shark (Rhincodon typus) (no audio).webm, File:Whale shark (Rhincodon typus) near a boat.webm, File:Peshkaqeni balene.webm, File:Whale shark tank.webmhd.webm) with start/punch/focus after checking frames; facts verified 2026-12-15 (re-check before use)."
+}

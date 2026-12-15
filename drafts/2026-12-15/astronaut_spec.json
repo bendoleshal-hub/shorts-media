@@ -1,0 +1,584 @@
+{
+ "slug": "Astronauts_Grow_Taller_In_Space",
+ "title": "Astronauts grow taller in space 🧑‍🚀 #shorts",
+ "description": "Follow for one wild fact a day.\nIn space, astronauts can grow up to about 3% taller because their spines stretch out without gravity. Would you take the extra inches? Yes or no.",
+ "hashtags": [
+  "#shorts",
+  "#space",
+  "#astronaut",
+  "#nasa",
+  "#humanbody"
+ ],
+ "category": "28",
+ "sources": "NASA Human Research Program, 'What's Your Space Height?' (height increases approximately 3% over the first 3 to 4 days of weightlessness; almost all from the spinal column; Kate Rubins 171 cm on Earth, 174.4 cm in space; return to pre-flight height); Space.com / Scientific American, 'Strange But True: Astronauts Get Taller in Space' (up to 3 percent; a 6-foot person could gain as many as 2 inches; vertebrae expand and relax without gravity; height returns to normal after a few months)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 52,
+ "hook_text": [
+  "ASTRONAUTS GROW",
+  "TALLER IN SPACE"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "TALLER",
+  "THREE",
+  "SPINE",
+  "RUBINS"
+ ],
+ "segments": [
+  {
+   "narration": "Astronauts grow taller in space.",
+   "vo_file": "/tmp/claude-0/work/vo/l12.mp3",
+   "words": [
+    [
+     "Astronauts",
+     0,
+     0.72
+    ],
+    [
+     "grow",
+     0.84,
+     0.96
+    ],
+    [
+     "taller",
+     1.04,
+     1.52
+    ],
+    [
+     "in",
+     1.56,
+     1.6
+    ],
+    [
+     "space.",
+     1.68,
+     2.64
+    ]
+   ],
+   "role": "hook",
+   "clip": "file:/tmp/claude-0/work/img2.png",
+   "credit": "AI illustration",
+   "ai_note": "Astronaut with a glowing spine stretching in microgravity",
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.12
+  },
+  {
+   "narration": "Up to about three percent taller. For a six-foot person, that's around two inches.",
+   "vo_file": "/tmp/claude-0/work/vo/l13.mp3",
+   "words": [
+    [
+     "Up",
+     0,
+     0.16
+    ],
+    [
+     "to",
+     0.24,
+     0.32
+    ],
+    [
+     "about",
+     0.4,
+     0.72
+    ],
+    [
+     "three",
+     0.96,
+     1.12
+    ],
+    [
+     "percent",
+     1.2,
+     1.52
+    ],
+    [
+     "taller.",
+     1.6,
+     2.08
+    ],
+    [
+     "For",
+     2.56,
+     2.64
+    ],
+    [
+     "a",
+     2.72,
+     2.8
+    ],
+    [
+     "six-foot",
+     2.88,
+     3.28
+    ],
+    [
+     "person,",
+     3.48,
+     4
+    ],
+    [
+     "that's",
+     4.08,
+     4.24
+    ],
+    [
+     "around",
+     4.4,
+     4.56
+    ],
+    [
+     "two",
+     4.72,
+     4.8
+    ],
+    [
+     "inches.",
+     4.88,
+     5.68
+    ]
+   ],
+   "clip": "nasa:Tokyo2020 Highlights from the first ever space Olympics",
+   "start": 18.0,
+   "shots": [
+    {
+     "start": 18.0,
+     "punch": 1.3,
+     "focus_x": 0.57,
+     "focus_y": 0.5,
+     "dur": 2.8
+    },
+    {
+     "clip": "nasa:Tokyo2020 Highlights from the first ever space Olympics",
+     "start": 31.5,
+     "punch": 1.2,
+     "focus_x": 0.5,
+     "focus_y": 0.5
+    }
+   ],
+   "stamps": [
+    {
+     "text": "UP TO 3%",
+     "at": 0.9,
+     "size": 160,
+     "color": "yellow",
+     "y": 640
+    },
+    {
+     "text": "~2 INCHES",
+     "at": 3.4,
+     "size": 140,
+     "color": "white",
+     "y": 820
+    }
+   ]
+  },
+  {
+   "narration": "Without gravity squeezing it, the spine can stretch out and relax.",
+   "vo_file": "/tmp/claude-0/work/vo/l14.mp3",
+   "words": [
+    [
+     "Without",
+     0,
+     0.4
+    ],
+    [
+     "gravity",
+     0.48,
+     0.88
+    ],
+    [
+     "squeezing",
+     0.96,
+     1.52
+    ],
+    [
+     "it,",
+     1.64,
+     2
+    ],
+    [
+     "the",
+     2.08,
+     2.12
+    ],
+    [
+     "spine",
+     2.16,
+     2.56
+    ],
+    [
+     "can",
+     2.64,
+     2.8
+    ],
+    [
+     "stretch",
+     2.88,
+     3.28
+    ],
+    [
+     "out",
+     3.36,
+     3.68
+    ],
+    [
+     "and",
+     3.76,
+     3.84
+    ],
+    [
+     "relax.",
+     3.96,
+     4.88
+    ]
+   ],
+   "clip": "file:/tmp/claude-0/work/img2.png",
+   "credit": "AI illustration",
+   "ai_note": "Astronaut with a glowing spine stretching in microgravity",
+   "punch": 1.5,
+   "focus_x": 0.52,
+   "focus_y": 0.25,
+   "zoom": 0.2,
+   "shots": [
+    {
+     "punch": 1.5,
+     "focus_x": 0.52,
+     "focus_y": 0.25,
+     "dur": 2.6,
+     "zoom": 0.2
+    },
+    {
+     "clip": "nasa:Tokyo2020 Highlights from the first ever space Olympics",
+     "start": 32.5,
+     "punch": 1.2,
+     "focus_x": 0.5,
+     "focus_y": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "NASA says most of that growth happens in the first three or four days.",
+   "vo_file": "/tmp/claude-0/work/vo/l15.mp3",
+   "words": [
+    [
+     "NASA",
+     0,
+     0.4
+    ],
+    [
+     "says",
+     0.48,
+     0.72
+    ],
+    [
+     "most",
+     0.88,
+     1.12
+    ],
+    [
+     "of",
+     1.16,
+     1.2
+    ],
+    [
+     "that",
+     1.28,
+     1.44
+    ],
+    [
+     "growth",
+     1.52,
+     1.84
+    ],
+    [
+     "happens",
+     1.92,
+     2.32
+    ],
+    [
+     "in",
+     2.36,
+     2.4
+    ],
+    [
+     "the",
+     2.48,
+     2.56
+    ],
+    [
+     "first",
+     2.72,
+     2.88
+    ],
+    [
+     "three",
+     3.04,
+     3.28
+    ],
+    [
+     "or",
+     3.4,
+     3.52
+    ],
+    [
+     "four",
+     3.6,
+     3.68
+    ],
+    [
+     "days.",
+     3.76,
+     4.48
+    ]
+   ],
+   "clip": "nasa:Step_Inside_the_Station-4K-Clean",
+   "start": 288.0,
+   "punch": 1.0,
+   "focus_x": 0.75,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "FIRST 3-4 DAYS",
+     "at": 1.8,
+     "size": 130,
+     "color": "yellow",
+     "y": 640
+    }
+   ],
+   "shots": [
+    {
+     "start": 288.0,
+     "punch": 1.0,
+     "focus_x": 0.75,
+     "focus_y": 0.5,
+     "dur": 2.2
+    },
+    {
+     "clip": "nasa:Step_Inside_the_Station-4K-Clean",
+     "start": 280.0,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Astronaut Kate Rubins measured more than an inch taller in orbit.",
+   "vo_file": "/tmp/claude-0/work/vo/l16.mp3",
+   "words": [
+    [
+     "Astronaut",
+     0,
+     0.56
+    ],
+    [
+     "Kate",
+     0.64,
+     0.88
+    ],
+    [
+     "Rubins",
+     0.96,
+     1.52
+    ],
+    [
+     "measured",
+     1.56,
+     1.92
+    ],
+    [
+     "more",
+     2,
+     2.16
+    ],
+    [
+     "than",
+     2.24,
+     2.32
+    ],
+    [
+     "an",
+     2.4,
+     2.64
+    ],
+    [
+     "inch",
+     2.8,
+     2.96
+    ],
+    [
+     "taller",
+     3.04,
+     3.44
+    ],
+    [
+     "in",
+     3.52,
+     3.6
+    ],
+    [
+     "orbit.",
+     3.68,
+     4.32
+    ]
+   ],
+   "clip": "nasa:jsc2020m000243_Expedition_64_LiveShots_B-roll_Kate-Rubins_200924",
+   "start": 254.0,
+   "punch": 1.0,
+   "focus_x": 0.65,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "+3.4 CM (1.3 IN)",
+     "at": 2.4,
+     "size": 120,
+     "color": "yellow",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "narration": "But it doesn't last. Back on Earth, gravity squashes them right back down. Would you take the extra inches? Yes or no?",
+   "vo_file": "/tmp/claude-0/work/vo/l17.mp3",
+   "words": [
+    [
+     "But",
+     0,
+     0.24
+    ],
+    [
+     "it",
+     0.32,
+     0.48
+    ],
+    [
+     "doesn't",
+     0.6,
+     0.8
+    ],
+    [
+     "last.",
+     0.88,
+     1.64
+    ],
+    [
+     "Back",
+     1.92,
+     2.08
+    ],
+    [
+     "on",
+     2.16,
+     2.32
+    ],
+    [
+     "Earth,",
+     2.4,
+     2.96
+    ],
+    [
+     "gravity",
+     3.2,
+     3.44
+    ],
+    [
+     "squashes",
+     3.52,
+     4.08
+    ],
+    [
+     "them",
+     4.2,
+     4.32
+    ],
+    [
+     "right",
+     4.44,
+     4.56
+    ],
+    [
+     "back",
+     4.64,
+     4.8
+    ],
+    [
+     "down.",
+     4.88,
+     5.52
+    ],
+    [
+     "Would",
+     5.84,
+     6
+    ],
+    [
+     "you",
+     6.08,
+     6.16
+    ],
+    [
+     "take",
+     6.28,
+     6.4
+    ],
+    [
+     "the",
+     6.44,
+     6.48
+    ],
+    [
+     "extra",
+     6.56,
+     6.8
+    ],
+    [
+     "inches?",
+     6.88,
+     7.56
+    ],
+    [
+     "Yes",
+     7.84,
+     8.16
+    ],
+    [
+     "or",
+     8.4,
+     8.48
+    ],
+    [
+     "no?",
+     8.56,
+     9.12
+    ]
+   ],
+   "clip": "nasa:Tokyo2020 Highlights from the first ever space Olympics",
+   "start": 22.0,
+   "shots": [
+    {
+     "start": 22.0,
+     "punch": 1.3,
+     "focus_x": 0.6,
+     "focus_y": 0.5,
+     "dur": 3.0
+    },
+    {
+     "clip": "nasa:Step_Inside_the_Station-4K-Clean",
+     "start": 858.0,
+     "punch": 1.0,
+     "focus_x": 0.2,
+     "focus_y": 0.5,
+     "dur": 3.0
+    },
+    {
+     "clip": "nasa:Tokyo2020 Highlights from the first ever space Olympics",
+     "start": 34.5,
+     "punch": 1.2,
+     "focus_x": 0.45,
+     "focus_y": 0.5
+    }
+   ]
+  }
+ ]
+}

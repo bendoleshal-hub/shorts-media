@@ -487,7 +487,7 @@
    },
    "first_frame_ok": true,
    "buffer_post": "6b1fc299a14bf5a12612180b",
-   "scheduled": "2026-12-15T08:00:00-05:00",
+   "scheduled": "2026-12-16T08:15:00-05:00",
    "youtube_isAiGenerated": true,
    "scorecard": {
     "idea": 18,
@@ -500,7 +500,8 @@
     "title_ok": true,
     "credits_ok": true,
     "note": "raft shot (sleep line) is the weakest: otters small in a row; no free footage of otters holding hands. Gail Flickr clip rejected (otter too small)."
-   }
+   },
+   "status": " | FAILED 2026-12-15 08:00 ET with daily-limit error; rescheduled to 2026-12-16T08:15:00-05:00 (run 2026-12-15)."
   },
   {
    "date": "2026-12-14",
@@ -527,6 +528,150 @@
    "sound": "NO BATIDÃO - ZXKAI & slxughter",
    "buffer_post": null,
    "status": "sent to Ben for manual upload with trending sound (test week)"
+  },
+  {
+   "date": "2026-12-15",
+   "run": "morning",
+   "slug": "Rockets_Launch_From_A_Wildlife_Refuge",
+   "title": "Rockets launch from a wildlife refuge 🦅 #shorts",
+   "format": "curiosity",
+   "topics": [
+    "animals",
+    "birds",
+    "space",
+    "nasa"
+   ],
+   "topic": "Kennedy Space Center shares land with Merritt Island NWR: 140,000 acres, 330+ bird species, ~20 bald eagle nesting pairs, turtle-friendly lights",
+   "hook": "NASA launches rockets from inside a wildlife refuge.",
+   "hook_text": [
+    "ROCKETS LAUNCH FROM",
+    "A WILDLIFE REFUGE"
+   ],
+   "hook_type": "curiosity gap",
+   "title_words": 6,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 31.0,
+   "music_seed": 61,
+   "clips": [
+    "AI illustration: bald eagle with rocket launch behind (ElevenLabs gpt-image-2.5-sunburst)",
+    "nasa:Artemis I Launch 2022 CU tracking from Press Site_compressed (66-69, 95-97.6 s)",
+    "nasa:KSC-20260313-MH-JBS01-0001-Wildlife_Video_Bald_Eagles_BROLL-M19993 (20, 40, 58, 66, 100 s)",
+    "nasa:KSC-20210226-MH-CSH01-0001-Rescued_Sea_Turtles... (124, 139.5 s)"
+   ],
+   "media_mix": {
+    "footage": 8,
+    "illustration": 1,
+    "photo": 0
+   },
+   "first_frame_ok": true,
+   "buffer_post": "6b21be48807eb274112b6a7c",
+   "scheduled": "2026-12-17T08:45:00-05:00",
+   "youtube_isAiGenerated": true,
+   "scorecard": {
+    "idea": 17,
+    "frame0_hook": true,
+    "subjects_large": true,
+    "new_shot_every_4s": true,
+    "captions_ok": true,
+    "numbers_in_factsheet": true,
+    "length_ok": true,
+    "title_ok": true,
+    "credits_ok": true,
+    "note": "NASA-footage fallback (Wikimedia 429 all day). Launch shots are hazy night footage; eagle count is from NASA's 2023 survey (hedged 'about'). Hook text overlaps the eagle's head slightly."
+   },
+   "status": "scheduled (Buffer allowed only 1 YouTube post per day from Dec 16)"
+  },
+  {
+   "date": "2026-12-15",
+   "run": "morning",
+   "slug": "Astronauts_Grow_Taller_In_Space",
+   "title": "Astronauts grow taller in space 🧑‍🚀 #shorts",
+   "format": "fact",
+   "topics": [
+    "space",
+    "human-body",
+    "astronauts"
+   ],
+   "topic": "astronauts grow up to ~3% taller in microgravity (spine), most in first 3-4 days; Kate Rubins +3.4 cm; returns on Earth",
+   "hook": "Astronauts grow taller in space.",
+   "hook_text": [
+    "ASTRONAUTS GROW",
+    "TALLER IN SPACE"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 5,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 31.4,
+   "music_seed": 52,
+   "clips": [
+    "AI illustration: astronaut with glowing spine (ElevenLabs gpt-image-2.5-sunburst)",
+    "nasa:Tokyo2020 Highlights from the first ever space Olympics (18, 22, 31.5, 32.5, 34.5 s)",
+    "nasa:Step_Inside_the_Station-4K-Clean (280, 288, 858 s)",
+    "nasa:jsc2020m000243_Expedition_64_LiveShots_B-roll_Kate-Rubins_200924 (254 s)"
+   ],
+   "media_mix": {
+    "footage": 8,
+    "illustration": 3,
+    "photo": 0
+   },
+   "first_frame_ok": true,
+   "buffer_post": "6b21be3a807eb274112b6322",
+   "scheduled": "2026-12-18T08:45:00-05:00",
+   "youtube_isAiGenerated": true,
+   "scorecard": {
+    "idea": 17,
+    "frame0_hook": true,
+    "subjects_large": true,
+    "new_shot_every_4s": true,
+    "captions_ok": true,
+    "numbers_in_factsheet": true,
+    "length_ok": true,
+    "title_ok": true,
+    "credits_ok": true,
+    "note": "NASA-footage fallback; space topic (weakest) but body-fact angle. Step Inside the Station source is only 608p."
+   },
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-15",
+   "run": "draft",
+   "slug": "Wombats_Poop_Cubes",
+   "title": "Wombats poop cubes 🟫 #shorts",
+   "format": "fact",
+   "topics": [
+    "animals"
+   ],
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "buffer_post": null,
+   "status": "NOT RENDERED: Wikimedia Commons upload host returned HTTP 429 from 04:51 to 17:00 ET. Voice + AI image saved in drafts/2026-12-15/ (wombat.json); render when Commons works (re-verify facts)."
+  },
+  {
+   "date": "2026-12-15",
+   "run": "draft",
+   "slug": "Whale_Sharks_Wore_Cameras",
+   "title": "Whale sharks wore cameras 🦈 #shorts",
+   "format": "news",
+   "topics": [
+    "animals",
+    "ocean"
+   ],
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "buffer_post": null,
+   "status": "NOT RENDERED: Wikimedia Commons upload host returned HTTP 429 from 04:51 to 17:00 ET. Voice + AI image saved in drafts/2026-12-15/ (whale.json); render when Commons works (re-verify facts)."
+  },
+  {
+   "date": "2026-12-15",
+   "run": "manual-sound",
+   "slug": "Hummingbirds_Cant_Walk_SOUND",
+   "title": "Hummingbirds can't walk",
+   "format": "sound",
+   "topics": [
+    "animals",
+    "birds"
+   ],
+   "buffer_post": null,
+   "sound": null,
+   "status": "SKIPPED: no usable footage (Wikimedia 429; Internet Archive clip too dark). Facts verified (ABC birds: cannot walk, only perch or scoot sideways; 60-80 wingbeats/s; National Zoo: heart >1,200 bpm). Also, Buffer now reports a 1-post-per-day YouTube limit, so a manual upload would compete with the Buffer post."
   }
  ]
 }
