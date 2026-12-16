@@ -1,0 +1,132 @@
+{
+ "slug": "Dumbo_Octopus_Flaps_Its_Ears_SOUND",
+ "sound_pairing": true,
+ "title": "Dumbo octopus flaps its ears 🐙 #shorts",
+ "description": "Follow for one wild fact a day.\nThe dumbo octopus is named for the ear-like fins it flaps to swim, and one was filmed 6,957 meters (22,825 feet) down, the deepest octopus ever recorded. Cute or creepy? One word.",
+ "hashtags": [
+  "#shorts",
+  "#dumbooctopus",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "Natural History Museum, 'What is a Dumbo octopus?' (named for ear-like fins resembling the Disney elephant's; slowly flap their fins to swim, steering with their limbs); BOEM, 'Dumbo Octopus: A Whimsical Survivor of the Deep' (flaps fins to propel itself; underdeveloped or nonexistent beak lets them swallow prey whole); Guinness World Records, 'Deepest octopus' (6,957 m / 22,825 ft, Java Trench, Indian Ocean; Marine Biology, 26 May 2020)",
+ "hook_text": [
+  "THIS OCTOPUS",
+  "HAS EARS?"
+ ],
+ "hook_big_line": 1,
+ "segments": [
+  {
+   "role": "hook",
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-dumbo1",
+   "start": 29.0,
+   "punch": 1.1,
+   "focus_x": 0.53,
+   "focus_y": 0.5
+  },
+  {
+   "narration": "",
+   "dur": 3.5,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1903-dumbo",
+   "start": 14.0,
+   "punch": 1.3,
+   "focus_x": 0.7,
+   "focus_y": 0.0,
+   "stamps": [
+    {
+     "text": "THEY'RE FINS,",
+     "at": 0.1,
+     "size": 96,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "NAMED FOR DUMBO",
+     "at": 0.8,
+     "size": 92,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.5,
+   "clip": "ia:noaa-oe-video-video-playlist-arctic-dumbo",
+   "start": 25.0,
+   "punch": 1.3,
+   "focus_x": 0.63,
+   "focus_y": 0.1,
+   "stamps": [
+    {
+     "text": "IT FLAPS THEM",
+     "at": 0.1,
+     "size": 104,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "TO SWIM",
+     "at": 0.8,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.5,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1903-dumbo",
+   "start": 18.0,
+   "punch": 1.0,
+   "focus_x": 0.88,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "DEEPEST OCTOPUS",
+     "at": 0.1,
+     "size": 92,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "EVER: 6,957 M DOWN",
+     "at": 0.8,
+     "size": 92,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.5,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-dumbo1",
+   "start": 33.0,
+   "punch": 1.3,
+   "focus_x": 0.42,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "IT SWALLOWS PREY",
+     "at": 0.1,
+     "size": 104,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "WHOLE",
+     "at": 0.8,
+     "size": 150,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-15T05:00:00-05:00",
+ "updated": "2026-12-16T05:10:00-05:00",
  "posts": [
+  {
+   "buffer_post": "6b1d1cd26424bceeb20d30b6",
+   "title": "Ranking Most Satisfying Zero-G Moments 💧 #shorts",
+   "format": "ranking",
+   "topics": [
+    "space",
+    "microgravity",
+    "iss"
+   ],
+   "sent": "2026-12-15T18:07:32Z",
+   "views": 20,
+   "likes": 2,
+   "comments": 0,
+   "duration": 29.5,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "hook_type": null,
+   "age_h_at_metrics": 14.4,
+   "views_per_hour": 1.4,
+   "like_rate": 0.1,
+   "note": "<48 h of data"
+  },
   {
    "buffer_post": "6b1e73c44e5641fbccb64571",
    "title": "Ranking Craziest Silent-Movie Stunts 🎬 #shorts",
@@ -11,15 +32,15 @@
     "stunts"
    ],
    "sent": "2026-12-14T17:45:17Z",
-   "views": 324,
-   "likes": 3,
+   "views": 720,
+   "likes": 18,
    "comments": 0,
    "duration": 32.9,
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": "ranking header",
-   "age_h_at_metrics": 12.1,
-   "views_per_hour": 26.8,
-   "like_rate": 0.009,
+   "age_h_at_metrics": 38.8,
+   "views_per_hour": 18.6,
+   "like_rate": 0.025,
    "note": "<48 h of data"
   },
   {
@@ -31,15 +52,15 @@
     "birds"
    ],
    "sent": "2026-12-14T12:45:20Z",
-   "views": 554,
-   "likes": 7,
+   "views": 1213,
+   "likes": 14,
    "comments": 0,
    "duration": 32.1,
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": "bold claim",
-   "age_h_at_metrics": 17.1,
-   "views_per_hour": 32.4,
-   "like_rate": 0.013,
+   "age_h_at_metrics": 43.8,
+   "views_per_hour": 27.7,
+   "like_rate": 0.012,
    "note": "<48 h of data"
   },
   {
@@ -52,16 +73,16 @@
     "europa-clipper"
    ],
    "sent": "2026-12-13T12:30:35Z",
-   "views": 489,
+   "views": 490,
    "likes": 4,
    "comments": 0,
    "duration": 33.2,
    "voice": "bm_george",
    "hook_type": null,
-   "age_h_at_metrics": 41.3,
-   "views_per_hour": 11.8,
+   "age_h_at_metrics": 68.0,
+   "views_per_hour": 7.2,
    "like_rate": 0.008,
-   "note": "<48 h of data"
+   "note": ""
   },
   {
    "buffer_post": "6b1bca939ec8fcea655d8029",
@@ -72,16 +93,16 @@
     "reptiles"
    ],
    "sent": "2026-12-13T00:30:37Z",
-   "views": 615,
+   "views": 619,
    "likes": 5,
    "comments": 0,
    "duration": 39.8,
    "voice": "am_puck",
    "hook_type": null,
-   "age_h_at_metrics": 53.3,
-   "views_per_hour": 11.5,
+   "age_h_at_metrics": 80.0,
+   "views_per_hour": 8.6,
    "like_rate": 0.008,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b1bcaa03075f3a7d0263cba",
@@ -92,16 +113,16 @@
     "engineering"
    ],
    "sent": "2026-12-12T12:02:17Z",
-   "views": 734,
+   "views": 736,
    "likes": 9,
    "comments": 0,
    "duration": 24.2,
    "voice": "am_michael",
    "hook_type": null,
-   "age_h_at_metrics": 65.8,
-   "views_per_hour": 11.2,
+   "age_h_at_metrics": 92.5,
+   "views_per_hour": 10.2,
    "like_rate": 0.012,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b1bca9353133fb5cc3dac40",
@@ -113,16 +134,16 @@
     "yellowstone"
    ],
    "sent": "2026-12-12T00:04:50Z",
-   "views": 719,
-   "likes": 11,
+   "views": 728,
+   "likes": 12,
    "comments": 0,
    "duration": 25.0,
    "voice": "bm_george",
    "hook_type": null,
-   "age_h_at_metrics": 77.8,
-   "views_per_hour": 10.0,
-   "like_rate": 0.015,
-   "note": null
+   "age_h_at_metrics": 104.5,
+   "views_per_hour": 10.1,
+   "like_rate": 0.016,
+   "note": ""
   },
   {
    "buffer_post": "6b184f355c20a29e3c590c86",
@@ -138,10 +159,10 @@
    "duration": 36.9,
    "voice": "am_puck",
    "hook_type": null,
-   "age_h_at_metrics": 99.1,
+   "age_h_at_metrics": 125.8,
    "views_per_hour": 8.6,
    "like_rate": 0.016,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b184f345c20a29e3c590c5b",
@@ -158,10 +179,10 @@
    "duration": 35.4,
    "voice": "bm_george",
    "hook_type": null,
-   "age_h_at_metrics": 102.1,
+   "age_h_at_metrics": 128.8,
    "views_per_hour": 8.7,
    "like_rate": 0.01,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b1a7a25d9fea6d0382e5882",
@@ -178,10 +199,10 @@
    "duration": 37.4,
    "voice": "af_heart",
    "hook_type": null,
-   "age_h_at_metrics": 105.1,
+   "age_h_at_metrics": 131.8,
    "views_per_hour": 9.7,
    "like_rate": 0.022,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b184f34a80e1f4a25cd74f4",
@@ -198,10 +219,10 @@
    "duration": 37.1,
    "voice": "af_heart",
    "hook_type": null,
-   "age_h_at_metrics": 123.3,
+   "age_h_at_metrics": 150.0,
    "views_per_hour": 7.9,
    "like_rate": 0.014,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b184f347c0d254cb1220cf7",
@@ -212,16 +233,16 @@
     "wildlife"
    ],
    "sent": "2026-12-09T23:30:39Z",
-   "views": 1543,
+   "views": 1544,
    "likes": 35,
    "comments": 0,
    "duration": 37.7,
    "voice": "am_michael",
    "hook_type": null,
-   "age_h_at_metrics": 126.3,
+   "age_h_at_metrics": 153.0,
    "views_per_hour": 21.4,
    "like_rate": 0.023,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b184f2292559be29290e316",
@@ -238,10 +259,10 @@
    "duration": 30.8,
    "voice": "af_heart",
    "hook_type": null,
-   "age_h_at_metrics": 129.3,
+   "age_h_at_metrics": 156.0,
    "views_per_hour": 7.2,
    "like_rate": 0.019,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183b4bed829864971fa6c9",
@@ -258,10 +279,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 148.8,
+   "age_h_at_metrics": 175.5,
    "views_per_hour": 0.3,
    "like_rate": 0.048,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183b4bdb024893293aab10",
@@ -279,10 +300,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 151.8,
+   "age_h_at_metrics": 178.5,
    "views_per_hour": 0.3,
    "like_rate": 0.05,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b1831dea0446585642b7af7",
@@ -300,10 +321,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 154.8,
+   "age_h_at_metrics": 181.5,
    "views_per_hour": 0.1,
    "like_rate": 0.0,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d62",
@@ -317,10 +338,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 157.4,
+   "age_h_at_metrics": 184.1,
    "views_per_hour": 0.1,
    "like_rate": 0.1,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d64",
@@ -334,10 +355,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 157.6,
+   "age_h_at_metrics": 184.3,
    "views_per_hour": 0.0,
    "like_rate": 0.0,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d66",
@@ -351,10 +372,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 157.6,
+   "age_h_at_metrics": 184.3,
    "views_per_hour": 0.0,
    "like_rate": 0.0,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d70",
@@ -368,10 +389,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 158.1,
+   "age_h_at_metrics": 184.8,
    "views_per_hour": 0.1,
    "like_rate": 0.4,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d68",
@@ -385,10 +406,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 158.1,
+   "age_h_at_metrics": 184.8,
    "views_per_hour": 0.1,
    "like_rate": 0.333,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d5e",
@@ -402,10 +423,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 158.1,
+   "age_h_at_metrics": 184.8,
    "views_per_hour": 0.0,
    "like_rate": 2.0,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d6e",
@@ -419,10 +440,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 158.9,
+   "age_h_at_metrics": 185.6,
    "views_per_hour": 0.1,
    "like_rate": 0.4,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d60",
@@ -436,10 +457,10 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 158.9,
+   "age_h_at_metrics": 185.6,
    "views_per_hour": 16.3,
    "like_rate": 0.004,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d6c",
@@ -447,16 +468,16 @@
    "format": null,
    "topics": [],
    "sent": "2026-12-08T14:58:03Z",
-   "views": 1311,
+   "views": 1312,
    "likes": 7,
    "comments": 2,
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 158.9,
+   "age_h_at_metrics": 185.6,
    "views_per_hour": 18.2,
    "like_rate": 0.005,
-   "note": null
+   "note": ""
   },
   {
    "buffer_post": "6b183046d867040f185a4d6a",
@@ -470,16 +491,21 @@
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 159.3,
+   "age_h_at_metrics": 186.0,
    "views_per_hour": 5.9,
    "like_rate": 0.009,
-   "note": null
+   "note": ""
   }
  ],
  "by_format": {
+  "fact": {
+   "n": 1,
+   "median_views": 1213,
+   "evidence": false
+  },
   "ranking": {
-   "n": 3,
-   "median_views": 719,
+   "n": 4,
+   "median_views": 724.0,
    "evidence": true
   },
   "curiosity": {
@@ -494,17 +520,12 @@
   },
   "news": {
    "n": 5,
-   "median_views": 615,
+   "median_views": 619,
    "evidence": true
   },
   "record": {
    "n": 1,
    "median_views": 566,
-   "evidence": false
-  },
-  "fact": {
-   "n": 1,
-   "median_views": 554,
    "evidence": false
   },
   "top5": {
@@ -519,29 +540,49 @@
   }
  },
  "by_topic": {
+  "birds": {
+   "n": 1,
+   "median_views": 1213,
+   "evidence": false
+  },
   "engineering": {
    "n": 1,
-   "median_views": 734,
+   "median_views": 736,
    "evidence": false
   },
   "wildlife": {
    "n": 3,
-   "median_views": 719,
+   "median_views": 728,
    "evidence": true
   },
   "yellowstone": {
    "n": 1,
-   "median_views": 719,
+   "median_views": 728,
+   "evidence": false
+  },
+  "film": {
+   "n": 1,
+   "median_views": 720,
+   "evidence": false
+  },
+  "comedy": {
+   "n": 1,
+   "median_views": 720,
+   "evidence": false
+  },
+  "stunts": {
+   "n": 1,
+   "median_views": 720,
    "evidence": false
   },
   "animals": {
    "n": 6,
-   "median_views": 656.0,
+   "median_views": 712.5,
    "evidence": true
   },
   "reptiles": {
    "n": 1,
-   "median_views": 615,
+   "median_views": 619,
    "evidence": false
   },
   "astronomy": {
@@ -554,39 +595,19 @@
    "median_views": 566,
    "evidence": false
   },
-  "birds": {
-   "n": 1,
-   "median_views": 554,
-   "evidence": false
-  },
   "space": {
-   "n": 6,
-   "median_views": 502.0,
+   "n": 7,
+   "median_views": 490,
    "evidence": true
   },
   "nasa": {
    "n": 1,
-   "median_views": 489,
+   "median_views": 490,
    "evidence": false
   },
   "europa-clipper": {
    "n": 1,
-   "median_views": 489,
-   "evidence": false
-  },
-  "film": {
-   "n": 1,
-   "median_views": 324,
-   "evidence": false
-  },
-  "comedy": {
-   "n": 1,
-   "median_views": 324,
-   "evidence": false
-  },
-  "stunts": {
-   "n": 1,
-   "median_views": 324,
+   "median_views": 490,
    "evidence": false
   },
   "luxury": {
@@ -597,6 +618,16 @@
   "aviation": {
    "n": 1,
    "median_views": 21,
+   "evidence": false
+  },
+  "microgravity": {
+   "n": 1,
+   "median_views": 20,
+   "evidence": false
+  },
+  "iss": {
+   "n": 1,
+   "median_views": 20,
    "evidence": false
   },
   "weather": {
@@ -611,14 +642,13 @@
   }
  },
  "winners": [
-  "ranking format: median 719 views over 3 posts (Rocket tests 734, Yellowstone 719 at 66-78 h); best like rates 1.2-1.5%",
-  "topic:animals: median 656 over 6 posts; topic:wildlife median 719 (3 posts); the only breakout is still the LA mountain-lion bridge news (1,543, like rate 2.3%)",
-  "news with a jaw-dropping hook stays the ceiling; routine news ~490-700"
+  "fact format: Flamingos aren't born pink 1,213 views at 44 h (2nd-best Short ever, like rate 1.2%); only 1 fact post with data so far",
+  "ranking format: median 724 over 4 posts; Silent-movie stunts recovered to 720 views with the best like rate on the channel (2.5%, 18 likes)",
+  "topic:animals median 712.5 over 6 posts; wildlife 728 (3); the mountain-lion bridge news (1,544) is still the top post"
  ],
  "losers": [
-  "topic:space: median 502 over 6 posts, weakest real-feed topic (Europa Clipper 489 at 41 h, like rate 0.8%)",
-  "Silent-movie stunts ranking (film/comedy): 324 views at 12 h, below the ~550 that other posts reach by then; too early to retire (1 post)",
-  "compilation/top5 from the first manual day (8-21 views; weak evidence, posted before feed traction)"
+  "Zero-G ranking (space/microgravity, sent Dec 15 18:07Z): 20 views at 14 h, far below the usual ~550 by then; space median now 490 over 7 posts (weakest real-feed topic)",
+  "weather (n=3, median 20) and compilation/top5 from the first manual day"
  ],
  "notes": [
   "Buffer has not refreshed metrics for any Buffer-sent post since send time, so there is no usable per-format data yet.",
@@ -633,8 +663,9 @@
   "2026-12-13: Buffer metrics refreshed 2026-12-13 00:56 UTC. Nearly every Short sits at ~510-670 views (the first test audience); only the mountain-lion news Short broke out (1,538). Rankings (581, 594) perform like news/explainers. Fewer than 20 posts with 48 h of data: stay mostly in explore mode. Comments are rare: keep one-word comment prompts.",
   "2026-12-14: still explore mode (only 7 posts with >=48 h of data). fact format untested until Flamingos (07:45 ET Dec 14) gets data.",
   "2026-12-15: Buffer metrics refreshed 2026-12-15 05:50 UTC. 12 posts with known format now have >=48 h of data (threshold 20), so still mostly explore. Ranking is the first format bucket with evidence (n=3, median 719) and leads news (n=5, median 615). First fact Short (Flamingos) has 554 views at 17 h, in line with the ~600 test-audience plateau. Silent-movie ranking is slow (324 at 12 h).",
-  "2026-12-15 (later): Sea otter fact (due 08:00 ET Dec 15) FAILED with 'daily posting limit' even though only 1 Buffer post (silent-movie ranking, 17:45Z Dec 14) was in its 24 h window, so Ben's manual trending-sound uploads count toward the cap. Rescheduled to 08:15 ET Dec 16. Buffer then refused a 2nd post on Dec 16: 'maximum number of posts YouTube allows in a day (1)'. The channel's cap now appears to be 1 post per ET day. Schedule: Dec 16 otter, Dec 17 refuge, Dec 18 astronaut (one per day). Wikimedia Commons upload host returned HTTP 429 to this environment all day (04:51-17:00 ET); fallback videos used NASA footage."
+  "2026-12-15 (later): Sea otter fact (due 08:00 ET Dec 15) FAILED with 'daily posting limit' even though only 1 Buffer post (silent-movie ranking, 17:45Z Dec 14) was in its 24 h window, so Ben's manual trending-sound uploads count toward the cap. Rescheduled to 08:15 ET Dec 16. Buffer then refused a 2nd post on Dec 16: 'maximum number of posts YouTube allows in a day (1)'. The channel's cap now appears to be 1 post per ET day. Schedule: Dec 16 otter, Dec 17 refuge, Dec 18 astronaut (one per day). Wikimedia Commons upload host returned HTTP 429 to this environment all day (04:51-17:00 ET); fallback videos used NASA footage.",
+  "2026-12-16: Buffer metrics refreshed 2026-12-16 08:32 UTC. Flamingos fact climbed to 1,213 views (from 554 at 17 h); Silent-movie stunts to 720 (2.5% like rate). Zero-G ranking stalled at 20 views after 14 h. 13 posts with known format have >=48 h of data (threshold 20): still mostly explore. Buffer still enforces 1 YouTube post per ET day (refused a 2nd post on Dec 17). Wikimedia Commons API and upload host still return HTTP 429 to this environment; NOAA Ocean Exploration clips on Internet Archive are a strong public-domain alternative for animal/ocean Shorts."
  ],
- "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots. | 2026-12-10 morning: explore mode (0 posts with >=48h data and known format). Filled the 3 rolling-24h slots with Supermoon draft (curiosity/space), El Nino draft (explainer/weather) and 1 new render: Gorilla sisters living ladder (news/animals, new topic). | 2026-12-11 morning: exploit ~70% (animals topic, which leads): news Short on a new garter snake species found in a 1965 museum specimen + 'Ranking Wildest Yellowstone Animal Moments' (new ranking format, animals topic). Explore ~30%: 'Ranking Craziest Rocket Test Moments' (ranking format, space/engineering). No drafts or failed posts were waiting. | 2026-12-12 morning: rescheduled failed snake news (animals, exploit) to 19:30 ET Dec 12. 2 new renders: 'NASA's Jupiter Probe Just Looked Back at Earth' (news, timely Europa Clipper Earth flyby; exploit the timely-news format) and 'Ranking Most Satisfying Zero-G Moments' (ranking, space/microgravity; explore - rankings untested until Yellowstone/rocket metrics refresh). Kept to 1 new ranking (not 2) because compilation-like formats are the only proven losers and rankings have no data yet; 2 rankings are already in this 24h window. Revisit once ranking metrics exist. | 2026-12-13 morning: Dec 13 ET already held 2 scheduled posts (Europa Clipper news 07:30 ET, Zero-G ranking 12:30 ET), so the 2 new renders go to Dec 14: 07:45 ET 'Flamingos aren't born pink' (fact/animals; test-week weird-fact slot; ElevenLabs voice + 1 AI illustration) and 12:45 ET 'Ranking Craziest Silent-Movie Stunts' (ranking/film; explore: first funny/fail format from public-domain 1923/1928 films). Extra for Ben's trending-sound upload: 'Warm sand makes girl turtles' (NPS footage). Slots keep every rolling 24 h window at <= 3 posts even with Ben's manual upload after 12:30 ET Dec 13. | 2026-12-14 morning: Dec 14 ET already full (Flamingos fact 07:45, Silent-movie stunts ranking 12:45). Scheduled for Dec 15: slot 1 new weird fact 'Sea otters have rock pockets' (animals, exploit, ElevenLabs James) 08:00 ET; slot 2 the waiting verified Zero-G ranking draft 13:00 ET (drafts first; ranking is the best format so far, though space is the weakest topic). Rotation (animal news) moves to the next run. Extra: silent woodpecker-tongue sound video for Ben. Next: prefer animals for rankings. | 2026-12-15 morning: Dec 15 ET already full (otter fact 08:00, Zero-G ranking 13:00); no failed posts or waiting drafts. 2 new renders for Dec 16: slot 1 weird fact 'Wombats poop cubes' (animals, exploit; ElevenLabs James + 1 AI illustration) 08:15 ET; slot 2 rotation = animal news 'Whale sharks wore cameras' (Ningaloo camera-tag study, re-reported this week; animals/ocean, exploit) 13:15 ET. Extra (explore, silent trending-sound): 'Hummingbirds can't walk'. Next run: slot 2 = ranking with an animal topic (best format x best topic). | 2026-12-15 update: Commons blocked all day, so wombat/whale-shark drafts (voice done) wait in drafts/2026-12-15. Rendered NASA-footage fallbacks instead: 'Rockets launch from a wildlife refuge' (curiosity/animals) and 'Astronauts grow taller in space' (fact/space-body). YouTube cap is now 1/day: Dec 16 otter (rescheduled), Dec 17 refuge, Dec 18 astronaut. No trending-sound extra today. Next runs: queue is full through Dec 18; render at most 1 new video per day until Ben confirms the cap, and use the wombat/whale drafts first once Commons works.",
- "metrics_updated_at": "2026-12-15T05:50:03.790Z"
+ "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots. | 2026-12-10 morning: explore mode (0 posts with >=48h data and known format). Filled the 3 rolling-24h slots with Supermoon draft (curiosity/space), El Nino draft (explainer/weather) and 1 new render: Gorilla sisters living ladder (news/animals, new topic). | 2026-12-11 morning: exploit ~70% (animals topic, which leads): news Short on a new garter snake species found in a 1965 museum specimen + 'Ranking Wildest Yellowstone Animal Moments' (new ranking format, animals topic). Explore ~30%: 'Ranking Craziest Rocket Test Moments' (ranking format, space/engineering). No drafts or failed posts were waiting. | 2026-12-12 morning: rescheduled failed snake news (animals, exploit) to 19:30 ET Dec 12. 2 new renders: 'NASA's Jupiter Probe Just Looked Back at Earth' (news, timely Europa Clipper Earth flyby; exploit the timely-news format) and 'Ranking Most Satisfying Zero-G Moments' (ranking, space/microgravity; explore - rankings untested until Yellowstone/rocket metrics refresh). Kept to 1 new ranking (not 2) because compilation-like formats are the only proven losers and rankings have no data yet; 2 rankings are already in this 24h window. Revisit once ranking metrics exist. | 2026-12-13 morning: Dec 13 ET already held 2 scheduled posts (Europa Clipper news 07:30 ET, Zero-G ranking 12:30 ET), so the 2 new renders go to Dec 14: 07:45 ET 'Flamingos aren't born pink' (fact/animals; test-week weird-fact slot; ElevenLabs voice + 1 AI illustration) and 12:45 ET 'Ranking Craziest Silent-Movie Stunts' (ranking/film; explore: first funny/fail format from public-domain 1923/1928 films). Extra for Ben's trending-sound upload: 'Warm sand makes girl turtles' (NPS footage). Slots keep every rolling 24 h window at <= 3 posts even with Ben's manual upload after 12:30 ET Dec 13. | 2026-12-14 morning: Dec 14 ET already full (Flamingos fact 07:45, Silent-movie stunts ranking 12:45). Scheduled for Dec 15: slot 1 new weird fact 'Sea otters have rock pockets' (animals, exploit, ElevenLabs James) 08:00 ET; slot 2 the waiting verified Zero-G ranking draft 13:00 ET (drafts first; ranking is the best format so far, though space is the weakest topic). Rotation (animal news) moves to the next run. Extra: silent woodpecker-tongue sound video for Ben. Next: prefer animals for rankings. | 2026-12-15 morning: Dec 15 ET already full (otter fact 08:00, Zero-G ranking 13:00); no failed posts or waiting drafts. 2 new renders for Dec 16: slot 1 weird fact 'Wombats poop cubes' (animals, exploit; ElevenLabs James + 1 AI illustration) 08:15 ET; slot 2 rotation = animal news 'Whale sharks wore cameras' (Ningaloo camera-tag study, re-reported this week; animals/ocean, exploit) 13:15 ET. Extra (explore, silent trending-sound): 'Hummingbirds can't walk'. Next run: slot 2 = ranking with an animal topic (best format x best topic). | 2026-12-15 update: Commons blocked all day, so wombat/whale-shark drafts (voice done) wait in drafts/2026-12-15. Rendered NASA-footage fallbacks instead: 'Rockets launch from a wildlife refuge' (curiosity/animals) and 'Astronauts grow taller in space' (fact/space-body). YouTube cap is now 1/day: Dec 16 otter (rescheduled), Dec 17 refuge, Dec 18 astronaut. No trending-sound extra today. Next runs: queue is full through Dec 18; render at most 1 new video per day until Ben confirms the cap, and use the wombat/whale drafts first once Commons works. | 2026-12-16 morning: queue full through Dec 18 (otter Dec 16, refuge Dec 17, astronaut Dec 18), cap 1/day confirmed again. Exploit fact x animals (Flamingos is the 2nd-best Short): rendered 1 new weird fact 'This squid is see-through' (glass squid, NOAA deep-sea footage, ElevenLabs James), scheduled Dec 19 09:00 ET. Extra (silent, trending sound): 'Dumbo octopus flaps its ears'. Next: once cap lifts or queue frees, use wombat/whale drafts if Commons works; otherwise more NOAA deep-sea facts; slot 2 rotation (animal ranking) when 2/day is allowed again; avoid space topics for now.",
+ "metrics_updated_at": "2026-12-16T08:32:09Z"
 }

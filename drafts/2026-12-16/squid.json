@@ -1,0 +1,628 @@
+{
+ "slug": "This_Squid_Is_See_Through",
+ "title": "This squid is see-through 🦑 #shorts",
+ "description": "Follow for one wild fact a day.\nGlass squids are almost completely transparent, and lights under their eyes hide the only parts that aren't. Would you want to be see-through? Yes or no.",
+ "hashtags": [
+  "#shorts",
+  "#glasssquid",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "NOAA Ocean Exploration, 'Glass Squid' (EX2304 Seascape Alaska 3: Taonius borealis seen at a depth of 700 meters (2,300 feet); red digestive gland in the center; photophores below each eye); National Geographic (Ed Yong, 2016: glass squids largely transparent, eyes the only obviously opaque parts; two photophores under the eyes give off a dim light that cancels out the squid's silhouette); WHOI Ocean Twilight Zone, 'Glass Squid' (release ink into their mantle when threatened, changing color to black); Live Science (largest glass squid is the colossal squid, reaching 33 feet / 10 m)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 43,
+ "hook_text": [
+  "THIS SQUID IS",
+  "SEE-THROUGH"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "SEE-THROUGH",
+  "GLASS",
+  "RED",
+  "LIGHTS",
+  "INK",
+  "BLACK",
+  "COLOSSAL",
+  "THIRTY-THREE"
+ ],
+ "segments": [
+  {
+   "narration": "This squid is see-through.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/sq_l0.mp3",
+   "words": [
+    [
+     "This",
+     0,
+     0.24
+    ],
+    [
+     "squid",
+     0.32,
+     0.8
+    ],
+    [
+     "is",
+     0.92,
+     1.04
+    ],
+    [
+     "see-through.",
+     1.12,
+     2.08
+    ]
+   ],
+   "role": "hook",
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 33.0,
+   "punch": 1.15,
+   "focus_x": 0.51,
+   "focus_y": 0.3
+  },
+  {
+   "narration": "It's a glass squid, filmed twenty-three hundred feet down off Alaska.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/sq_l1.mp3",
+   "words": [
+    [
+     "It's",
+     0,
+     0.2
+    ],
+    [
+     "a",
+     0.24,
+     0.28
+    ],
+    [
+     "glass",
+     0.32,
+     0.72
+    ],
+    [
+     "squid,",
+     0.84,
+     1.6
+    ],
+    [
+     "filmed",
+     1.68,
+     2
+    ],
+    [
+     "twenty-three",
+     2.2,
+     2.56
+    ],
+    [
+     "hundred",
+     2.72,
+     2.96
+    ],
+    [
+     "feet",
+     3.12,
+     3.36
+    ],
+    [
+     "down",
+     3.44,
+     3.68
+    ],
+    [
+     "off",
+     3.76,
+     3.92
+    ],
+    [
+     "Alaska.",
+     4,
+     4.88
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 10.0,
+   "punch": 1.2,
+   "focus_x": 0.47,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "2,300 FT DOWN",
+     "at": 2.0,
+     "size": 130,
+     "color": "yellow",
+     "y": 620
+    }
+   ],
+   "shots": [
+    {
+     "start": 10.0,
+     "punch": 1.2,
+     "focus_x": 0.47,
+     "focus_y": 0.5,
+     "dur": 2.4
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+     "start": 13.5,
+     "punch": 1.2,
+     "focus_x": 0.47,
+     "focus_y": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "You can see right through it, all the way to its red digestive gland.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/sq_l2.mp3",
+   "words": [
+    [
+     "You",
+     0,
+     0.16
+    ],
+    [
+     "can",
+     0.24,
+     0.32
+    ],
+    [
+     "see",
+     0.4,
+     0.56
+    ],
+    [
+     "right",
+     0.64,
+     0.88
+    ],
+    [
+     "through",
+     0.96,
+     1.2
+    ],
+    [
+     "it,",
+     1.28,
+     1.84
+    ],
+    [
+     "all",
+     1.96,
+     2.08
+    ],
+    [
+     "the",
+     2.12,
+     2.16
+    ],
+    [
+     "way",
+     2.24,
+     2.4
+    ],
+    [
+     "to",
+     2.48,
+     2.52
+    ],
+    [
+     "its",
+     2.56,
+     2.72
+    ],
+    [
+     "red",
+     2.8,
+     3.04
+    ],
+    [
+     "digestive",
+     3.12,
+     3.76
+    ],
+    [
+     "gland.",
+     3.84,
+     4.48
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-glass-squid",
+   "start": 5.2,
+   "shots": [
+    {
+     "start": 5.2,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5,
+     "dur": 1.7
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+     "start": 16.5,
+     "punch": 1.25,
+     "focus_x": 0.49,
+     "focus_y": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Only its eyes aren't clear, so lights under each eye glow to hide their shadow.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/sq_l3.mp3",
+   "words": [
+    [
+     "Only",
+     0,
+     0.32
+    ],
+    [
+     "its",
+     0.48,
+     0.72
+    ],
+    [
+     "eyes",
+     0.8,
+     1.04
+    ],
+    [
+     "aren't",
+     1.12,
+     1.44
+    ],
+    [
+     "clear,",
+     1.68,
+     2.32
+    ],
+    [
+     "so",
+     2.4,
+     2.56
+    ],
+    [
+     "lights",
+     2.64,
+     2.96
+    ],
+    [
+     "under",
+     3.04,
+     3.28
+    ],
+    [
+     "each",
+     3.36,
+     3.52
+    ],
+    [
+     "eye",
+     3.68,
+     4
+    ],
+    [
+     "glow",
+     4.08,
+     4.48
+    ],
+    [
+     "to",
+     4.56,
+     4.64
+    ],
+    [
+     "hide",
+     4.72,
+     4.88
+    ],
+    [
+     "their",
+     5,
+     5.12
+    ],
+    [
+     "shadow.",
+     5.36,
+     5.84
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 40.0,
+   "punch": 1.2,
+   "focus_x": 0.52,
+   "focus_y": 0.2,
+   "stamps": [
+    {
+     "text": "BUILT-IN LIGHTS",
+     "at": 2.6,
+     "size": 120,
+     "color": "yellow",
+     "y": 620
+    }
+   ],
+   "shots": [
+    {
+     "start": 40.0,
+     "punch": 1.2,
+     "focus_x": 0.52,
+     "focus_y": 0.2,
+     "dur": 2.9
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+     "start": 45.5,
+     "punch": 1.4,
+     "focus_x": 0.53,
+     "focus_y": 0.15
+    }
+   ]
+  },
+  {
+   "narration": "And when it's threatened, it can squirt ink inside its own body and turn black.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/sq_l4.mp3",
+   "words": [
+    [
+     "And",
+     0,
+     0.16
+    ],
+    [
+     "when",
+     0.24,
+     0.32
+    ],
+    [
+     "it's",
+     0.36,
+     0.56
+    ],
+    [
+     "threatened,",
+     0.68,
+     1.28
+    ],
+    [
+     "it",
+     1.36,
+     1.44
+    ],
+    [
+     "can",
+     1.52,
+     1.6
+    ],
+    [
+     "squirt",
+     1.68,
+     2.08
+    ],
+    [
+     "ink",
+     2.16,
+     2.4
+    ],
+    [
+     "inside",
+     2.6,
+     2.8
+    ],
+    [
+     "its",
+     2.92,
+     3.04
+    ],
+    [
+     "own",
+     3.12,
+     3.28
+    ],
+    [
+     "body",
+     3.36,
+     3.84
+    ],
+    [
+     "and",
+     3.92,
+     4
+    ],
+    [
+     "turn",
+     4.12,
+     4.24
+    ],
+    [
+     "black.",
+     4.32,
+     5.12
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid",
+   "start": 0.5,
+   "shots": [
+    {
+     "start": 0.5,
+     "punch": 1.3,
+     "focus_x": 0.57,
+     "focus_y": 0.7,
+     "dur": 2.6
+    },
+    {
+     "clip": "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid",
+     "start": 3.6,
+     "punch": 1.3,
+     "focus_x": 0.43,
+     "focus_y": 0.0
+    }
+   ],
+   "stamps": [
+    {
+     "text": "INK INSIDE",
+     "at": 2.2,
+     "size": 140,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "narration": "Its biggest relative? The colossal squid, up to thirty-three feet long.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/sq_l5.mp3",
+   "words": [
+    [
+     "Its",
+     0,
+     0.24
+    ],
+    [
+     "biggest",
+     0.32,
+     0.64
+    ],
+    [
+     "relative?",
+     0.92,
+     1.44
+    ],
+    [
+     "The",
+     1.68,
+     1.76
+    ],
+    [
+     "colossal",
+     1.84,
+     2.4
+    ],
+    [
+     "squid,",
+     2.56,
+     3.36
+    ],
+    [
+     "up",
+     3.44,
+     3.6
+    ],
+    [
+     "to",
+     3.72,
+     3.84
+    ],
+    [
+     "thirty-three",
+     3.92,
+     4.56
+    ],
+    [
+     "feet",
+     4.72,
+     4.96
+    ],
+    [
+     "long.",
+     5.04,
+     5.76
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid",
+   "start": 7.0,
+   "punch": 1.3,
+   "focus_x": 0.3,
+   "focus_y": 0.7,
+   "stamps": [
+    {
+     "text": "COLOSSAL SQUID",
+     "at": 1.8,
+     "size": 110,
+     "color": "white",
+     "y": 560
+    },
+    {
+     "text": "UP TO 33 FT",
+     "at": 3.9,
+     "size": 150,
+     "color": "yellow",
+     "y": 700
+    }
+   ],
+   "shots": [
+    {
+     "start": 7.0,
+     "punch": 1.3,
+     "focus_x": 0.3,
+     "focus_y": 0.7,
+     "dur": 2.8
+    },
+    {
+     "clip": "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid",
+     "start": 10.5,
+     "punch": 1.3,
+     "focus_x": 0.27,
+     "focus_y": 0.7
+    }
+   ]
+  },
+  {
+   "narration": "Would you want to be see-through? Yes or no.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/sq_l6.mp3",
+   "words": [
+    [
+     "Would",
+     0,
+     0.24
+    ],
+    [
+     "you",
+     0.32,
+     0.4
+    ],
+    [
+     "want",
+     0.48,
+     0.56
+    ],
+    [
+     "to",
+     0.64,
+     0.72
+    ],
+    [
+     "be",
+     0.76,
+     0.8
+    ],
+    [
+     "see-through?",
+     1.04,
+     1.68
+    ],
+    [
+     "Yes",
+     2.24,
+     2.56
+    ],
+    [
+     "or",
+     2.72,
+     2.8
+    ],
+    [
+     "no.",
+     2.88,
+     3.36
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 50.0,
+   "punch": 1.2,
+   "focus_x": 0.53,
+   "focus_y": 0.2
+  }
+ ],
+ "scorecard": {
+  "idea": 17,
+  "hook_type": "bold claim",
+  "media_mix": "footage 7 shots (3 NOAA clips), illustration 0, photo 0"
+ }
+}

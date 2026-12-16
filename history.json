@@ -643,7 +643,7 @@
    ],
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "buffer_post": null,
-   "status": "NOT RENDERED: Wikimedia Commons upload host returned HTTP 429 from 04:51 to 17:00 ET. Voice + AI image saved in drafts/2026-12-15/ (wombat.json); render when Commons works (re-verify facts)."
+   "status": "NOT RENDERED: Wikimedia Commons upload host returned HTTP 429 from 04:51 to 17:00 ET. Voice + AI image saved in drafts/2026-12-15/ (wombat.json); render when Commons works (re-verify facts). | 2026-12-16: still NOT RENDERED, Commons API and upload host still HTTP 429 from this environment; NOAA/IA footage used instead."
   },
   {
    "date": "2026-12-15",
@@ -657,7 +657,7 @@
    ],
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "buffer_post": null,
-   "status": "NOT RENDERED: Wikimedia Commons upload host returned HTTP 429 from 04:51 to 17:00 ET. Voice + AI image saved in drafts/2026-12-15/ (whale.json); render when Commons works (re-verify facts)."
+   "status": "NOT RENDERED: Wikimedia Commons upload host returned HTTP 429 from 04:51 to 17:00 ET. Voice + AI image saved in drafts/2026-12-15/ (whale.json); render when Commons works (re-verify facts). | 2026-12-16: still NOT RENDERED, Commons API and upload host still HTTP 429 from this environment; NOAA/IA footage used instead."
   },
   {
    "date": "2026-12-15",
@@ -672,6 +672,72 @@
    "buffer_post": null,
    "sound": null,
    "status": "SKIPPED: no usable footage (Wikimedia 429; Internet Archive clip too dark). Facts verified (ABC birds: cannot walk, only perch or scoot sideways; 60-80 wingbeats/s; National Zoo: heart >1,200 bpm). Also, Buffer now reports a 1-post-per-day YouTube limit, so a manual upload would compete with the Buffer post."
+  },
+  {
+   "date": "2026-12-16",
+   "run": "morning",
+   "slug": "This_Squid_Is_See_Through",
+   "title": "This squid is see-through 🦑 #shorts",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "topic": "glass squid: transparent body, photophores under eyes, ink inside mantle, colossal squid relative",
+   "hook": "This squid is see-through.",
+   "hook_text": [
+    "THIS SQUID IS",
+    "SEE-THROUGH"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 4,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 31.9,
+   "clips": [
+    "ia:noaa-oe-video-video-playlist-ex2304-glass-squid (10-20, 33-35, 40-48, 50-53 s)",
+    "ia:noaa-oe-video-video-shorts-ex1708-glass-squid (5.2-6.9 s)",
+    "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid (0.5-13 s)"
+   ],
+   "music_seed": 43,
+   "first_frame_ok": true,
+   "scorecard": {
+    "idea": 17,
+    "hook_type": "bold claim",
+    "media_mix": "footage 10 shots from 3 NOAA clips, illustration 0 (ElevenLabs image busy), photo 0",
+    "gates": "check.py PASS; frames every 1.5 s checked; spectrogram clean"
+   },
+   "buffer_post": "6b22620b15afc7cfb0abf695",
+   "status": "scheduled 2026-12-19T09:00:00-05:00 (Buffer refused a 2nd post on Dec 17: cap still 1/day)"
+  },
+  {
+   "date": "2026-12-16",
+   "run": "manual-sound",
+   "slug": "Dumbo_Octopus_Flaps_Its_Ears_SOUND",
+   "title": "Dumbo octopus flaps its ears 🐙 #shorts",
+   "format": "sound",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "topic": "dumbo octopus ear-like fins, deepest octopus 6,957 m, swallows prey whole",
+   "hook": "THIS OCTOPUS / HAS EARS?",
+   "hook_text": [
+    "THIS OCTOPUS",
+    "HAS EARS?"
+   ],
+   "title_words": 5,
+   "duration": 17.0,
+   "clips": [
+    "ia:noaa-oe-video-video-shorts-ex1907-dumbo1 (29-32, 33-36.5 s)",
+    "ia:noaa-oe-video-video-shorts-ex1903-dumbo (14-17.5, 18-21.5 s)",
+    "ia:noaa-oe-video-video-playlist-arctic-dumbo (25-28.5 s)"
+   ],
+   "first_frame_ok": true,
+   "sound": "Numbers - TEMPOREX",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload with trending sound (test week)"
   }
  ]
 }
