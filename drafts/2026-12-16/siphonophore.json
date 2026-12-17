@@ -12,7 +12,7 @@
   "#animals"
  ],
  "category": "15",
- "sources": "Guinness World Records, 'Longest siphonophore' (Apolemia, Ningaloo Canyons Expedition off Western Australia, 16 March 2020: outer ring estimated around 47 m / 154 ft, total length up to 119 m; a permanent colony of zooids, none can survive separate from the colony; prey-capturing tentacles); Smithsonian Magazine (Apr 10, 2020: outer ring about 154 feet, longer than a blue whale, which typically reaches about 100 feet; bodies clone themselves thousands of times into specialized units; Schmidt Ocean Institute footage); CBC As It Happens (many small clones working together as one animal)",
+ "sources": "Guinness World Records, 'Longest siphonophore' (Apolemia, Ningaloo Canyons Expedition off Western Australia, 16 March 2020: outer ring estimated around 47 m / 154 ft, total length up to 119 m; a permanent colony of zooids, none can survive separate from the colony; prey-capturing tentacles); Smithsonian Magazine (Apr 10, 2020: outer ring about 154 feet, longer than a blue whale, which typically reaches about 100 feet; bodies clone themselves thousands of times into specialized units; Schmidt Ocean Institute footage); CBC As It Happens (many small clones working together as one animal); Smithsonian via Google Arts & Culture ('What is a Siphonophore?': an order in the phylum Cnidaria, the same phylum containing jellyfish; the Portuguese man o' war is a member of this order); WHOI Ocean Learning Hub ('jellyfish cousins'; over 175 species)",
  "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
  "music_seed": 61,
  "hook_text": [
@@ -78,7 +78,7 @@
     {
      "clip": "ia:noaa-oe-video-video-playlist-ex1702-dandelion",
      "start": 12.0,
-     "punch": 1.4,
+     "punch": 1.1,
      "focus_x": 0.33,
      "focus_y": 0.33
     }
@@ -167,7 +167,7 @@
     {
      "clip": "ia:noaa-oe-video-video-playlist-ex1702-dandelion",
      "start": 22.0,
-     "punch": 1.6,
+     "punch": 1.1,
      "focus_x": 0.34,
      "focus_y": 0.37
     }
@@ -392,7 +392,7 @@
    "shots": [
     {
      "start": 32.0,
-     "punch": 1.3,
+     "punch": 1.1,
      "focus_x": 0.32,
      "focus_y": 0.33,
      "dur": 2.0
@@ -411,5 +411,12 @@
   "idea": 18,
   "hook_type": "bold claim",
   "media_mix": "footage 9 shots from 2 NOAA clips"
+ },
+ "name_card": {
+  "name": "SIPHONOPHORE",
+  "lines": [
+   "A jellyfish cousin",
+   "Same group as the man o' war"
+  ]
  }
 }

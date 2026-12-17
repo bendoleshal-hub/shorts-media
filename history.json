@@ -707,7 +707,7 @@
     "gates": "check.py PASS; frames every 1.5 s checked; spectrogram clean"
    },
    "buffer_post": "6b22620b15afc7cfb0abf695",
-   "status": "scheduled 2026-12-19T09:00:00-05:00 (Buffer refused a 2nd post on Dec 17: cap still 1/day) | 2026-12-16 evening: re-cut to the new 20.7 s Deep Sea Weirdos format (context and colossal-squid lines dropped, series tag), Buffer asset replaced, still Dec 19 09:00 ET.",
+   "status": "scheduled 2026-12-19T09:00:00-05:00 (Buffer refused a 2nd post on Dec 17: cap still 1/day) | 2026-12-16 evening: re-cut to the new 20.7 s Deep Sea Weirdos format (context and colossal-squid lines dropped, series tag), Buffer asset replaced, still Dec 19 09:00 ET. | 2026-12-16 late: re-rendered with name card + quality gate (720p clips capped at 1.1x zoom, soft shots replaced); Buffer asset replaced, same slot.",
    "series": "DEEP SEA WEIRDOS #1"
   },
   {
@@ -774,7 +774,7 @@
     "gates": "check.py PASS; frame grid checked"
    },
    "buffer_post": "6b235d1ab22d0a9fb2456075",
-   "status": "scheduled 2026-12-17T08:45:00-05:00"
+   "status": "scheduled 2026-12-17T08:45:00-05:00 | 2026-12-16 late: re-rendered with name card + quality gate (720p clips capped at 1.1x zoom, soft shots replaced); Buffer asset replaced, same slot."
   },
   {
    "date": "2026-12-16",
@@ -810,7 +810,7 @@
     "gates": "check.py PASS; frame grid checked"
    },
    "buffer_post": "6b235d1bdf101201b0cf663e",
-   "status": "scheduled 2026-12-18T08:45:00-05:00"
+   "status": "scheduled 2026-12-18T08:45:00-05:00 | 2026-12-16 late: re-rendered with name card + quality gate (720p clips capped at 1.1x zoom, soft shots replaced); Buffer asset replaced, same slot."
   }
  ]
 }

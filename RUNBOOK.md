@@ -68,12 +68,28 @@ Buffer tags `fmt:fact` + `topic:deep-sea`. Category 15.
 **Visual format:**
 - Frame 0: the animal big (fills a third or more of the frame), sharp and moving. No blurry ultra-close-ups, no empty
   water, no title cards. On 720p sources keep `punch` <= 1.3.
-- A new shot every 1.5-2.5 s: give each line 2-3 `shots`. At least 2 clips, ideally 3, 8+ shots per video.
+- A new shot every 1.8-3 s: give each line 2 (max 3) `shots`. At least 2 clips, ideally 3, 8+ shots per video.
 - NOAA clips contain title cards, burned-in captions, interview "talking heads" and end cards. Check a frame at the
   start and end of EVERY shot and move `start` off any of them. A talking head or burned-in caption on screen means
   re-render.
 - Stamps: max ~18 characters, size 84-120; check they fit the width on the frame grid.
 - Gate 7 frame check: frames every ~1.2 s; all must show the animal large and clear.
+
+**Name card (Ben 2026-12-16: "include the name and background of the animal"):** every video has
+`"name_card": {"name": "SEA SPIDER", "lines": ["Not a true spider", "About 1,300 species"]}`. It pops in big right
+after the hook (during line 2) for ~3.8 s, then stays as a small name tag under the series badge for the rest of the
+video. Lines: 1-2 short background facts (what group it belongs to, how many species, where/how deep it lives, size),
+each from a page fetched today and listed in `sources`, max ~30 characters each. Background goes ON SCREEN, not into
+the narration: a spoken background line at 2-4 s is exactly where viewers left (Studio data).
+
+**Footage quality gate (Ben: "make sure the clips are high quality and easy to track"):**
+- `check.py` now FAILS any shot from a source under 720p, and any shot whose effective resolution (source height /
+  punch) is under 650 lines (e.g. 720p zoomed more than 1.1x). It WARNS under 900 lines. Prefer 1080p+ clips (most
+  NOAA "video-shorts-ex17xx/ex19xx" items are 1080p; many "video-playlist"/"okeanos-explorations" items are 720p, so use
+  those at `punch` <= 1.1). Aim for most of the screen time to come from 1080p sources.
+- Easy to track: keep the same animal centred through a line (2 shots per line, each >= 1.8 s; no shot where it
+  leaves the frame, is out of focus, motion-blurred, or is a tiny speck). Reject blurry ultra-close-ups even from
+  1080p sources. The frame check (every ~1.2 s) must show the animal sharp, centred and large in every frame.
 
 **Footage:** first `python3 pipeline/sources.py search ia "noaa <animal>"` (items `ia:noaa-oe-video-...`, public domain;
 the description gets "NOAA does not endorse this video." automatically). Then other NOAA/NPS items on the Internet

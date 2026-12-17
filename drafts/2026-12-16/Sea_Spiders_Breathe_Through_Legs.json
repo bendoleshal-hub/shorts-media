@@ -1,8 +1,82 @@
 {
  "slug": "Sea_Spiders_Breathe_Through_Legs",
- "title": "Sea spiders breathe through their legs 🕷️ #shorts",
- "description": "Follow for a new deep-sea weirdo every day.\nSea spiders take in oxygen through their legs, their guts run down every leg, and their gut does the pumping their weak heart can't. Would you hold one? Yes or no.\n\nFootage:\n- Sea spiders (Voyage to the Ridge 2022; Laulima O Ka Moana 2017; Seascape Alaska 5, 2023) - NOAA Ocean Exploration, Public domain (Internet Archive)\nFacts: Cell Press via ScienceDaily (Jul 10, 2017; Woods et al., Current Biology: sea spiders take in oxygen directly through their cuticles; hearts beat only weakly; move blood and oxygen by pumping their guts; gut sections go down to the end of every leg); National Geographic (Jul 10, 2017: oxygen diffuses through their thin, porous exoskeleton; guts extend to the bottom of their legs); Science News (Jan 11, 2017: digestive tract in the legs wouldn't fit in the tiny abdomen; in Antarctica, sea spiders grow to a leg span wider than a dinner plate)\nNOAA does not endorse this video.\nVoice: ElevenLabs (elevenlabs.io)\n\n#shorts #seaspider #deepsea #ocean #animals",
+ "title": "Sea spiders breathe through their legs \ud83d\udd77\ufe0f #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nSea spiders take in oxygen through their legs, their guts run down every leg, and their gut does the pumping their weak heart can't. Would you hold one? Yes or no.\n\nFootage:\n- Along Came A Pycnogonid - NOAA Ocean Exploration - United States. National Oceanic and Atmospheric Administration. Ocean Exploratio, Public domain (Internet Archive)\n- Sea Spider - NOAA Ocean Exploration - United States. National Oceanic and Atmospheric Administration. Ocean Exploratio, Public domain (Internet Archive)\n- Sea Spider: July 28, 2022 - NOAA Ocean Exploration - United States. National Oceanic and Atmospheric Administration. Ocean Exploratio, Public domain (Internet Archive)\nFacts: Cell Press via ScienceDaily (Jul 10, 2017; Woods et al., Current Biology: sea spiders take in oxygen directly through their cuticles; hearts beat only weakly; move blood and oxygen by pumping their guts; gut sections go down to the end of every leg); National Geographic (Jul 10, 2017: oxygen diffuses through their thin, porous exoskeleton; guts extend to the bottom of their legs); Science News (Jan 11, 2017: digestive tract in the legs wouldn't fit in the tiny abdomen; in Antarctica, sea spiders grow to a leg span wider than a dinner plate); Science News also: the roughly 1,300 sea spider species aren't true spiders but a closely related lineage of arthropods\nNOAA does not endorse this video.\nVoice: ElevenLabs (elevenlabs.io)\n\n#shorts #seaspider #deepsea #ocean #animals",
  "duration": 18.7,
  "file": "/tmp/claude-0/out/Sea_Spiders_Breathe_Through_Legs.mp4",
- "category": "15"
+ "category": "15",
+ "source_quality": [
+  {
+   "seg": 0,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive07-pycnogonid",
+   "start": 38.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 0,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive07-pycnogonid",
+   "start": 26.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 1,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1706-seaspider",
+   "start": 28.0,
+   "punch": 1.2,
+   "height": 1080
+  },
+  {
+   "seg": 1,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2205-sea-spider",
+   "start": 26.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 2,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive07-pycnogonid",
+   "start": 39.5,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 2,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive07-pycnogonid",
+   "start": 36.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 3,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2205-sea-spider",
+   "start": 26.5,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 3,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1706-seaspider",
+   "start": 28.5,
+   "punch": 1.2,
+   "height": 1080
+  },
+  {
+   "seg": 4,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive07-pycnogonid",
+   "start": 41.0,
+   "punch": 1.1,
+   "height": 720
+  }
+ ]
 }

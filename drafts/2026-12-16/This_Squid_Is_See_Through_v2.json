@@ -1,8 +1,82 @@
 {
  "slug": "This_Squid_Is_See_Through_v2",
- "title": "This squid is see-through 🦑 #shorts",
- "description": "Follow for a new deep-sea weirdo every day.\nGlass squids are almost completely transparent, and lights under their eyes hide the only parts that aren't. Would you want to be see-through? Yes or no.\n\nFootage:\n- Glass Squid (Seascape Alaska 3, 2023) and Cockatoo Squid (Gulf of Alaska, 2019) - NOAA Ocean Exploration, Public domain (Internet Archive)\nFacts: NOAA Ocean Exploration, 'Glass Squid' (EX2304 Seascape Alaska 3: Taonius borealis seen at a depth of 700 meters (2,300 feet); red digestive gland in the center; photophores below each eye); National Geographic (Ed Yong, 2016: glass squids largely transparent, eyes the only obviously opaque parts; two photophores under the eyes give off a dim light that cancels out the squid's silhouette); WHOI Ocean Twilight Zone, 'Glass Squid' (release ink into their mantle when threatened, changing color to black)\nNOAA does not endorse this video.\nVoice: ElevenLabs (elevenlabs.io)\n\n#shorts #glasssquid #deepsea #ocean #animals",
+ "title": "This squid is see-through \ud83e\udd91 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nGlass squids are almost completely transparent, and lights under their eyes hide the only parts that aren't. Would you want to be see-through? Yes or no.\n\nFootage:\n- Glass Squid - NOAA Ocean Exploration - United States. National Oceanic and Atmospheric Administration. Ocean Exploratio, Public domain (Internet Archive)\n- Cockatoo Squid - NOAA Ocean Exploration - United States. National Oceanic and Atmospheric Administration. Ocean Exploratio, Public domain (Internet Archive)\nFacts: NOAA Ocean Exploration, 'Glass Squid' (EX2304 Seascape Alaska 3: Taonius borealis seen at a depth of 700 meters (2,300 feet); red digestive gland in the center; photophores below each eye); National Geographic (Ed Yong, 2016: glass squids largely transparent, eyes the only obviously opaque parts; two photophores under the eyes give off a dim light that cancels out the squid's silhouette); WHOI Ocean Twilight Zone, 'Glass Squid' (release ink into their mantle when threatened, changing color to black)\nNOAA does not endorse this video.\nVoice: ElevenLabs (elevenlabs.io)\n\n#shorts #glasssquid #deepsea #ocean #animals",
  "duration": 20.7,
  "file": "/tmp/claude-0/out/This_Squid_Is_See_Through_v2.mp4",
- "category": "15"
+ "category": "15",
+ "source_quality": [
+  {
+   "seg": 0,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 33.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 1,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 16.5,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 1,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 23.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 2,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 40.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 2,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 45.5,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 2,
+   "shot": 2,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 27.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 3,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid",
+   "start": 0.5,
+   "punch": 1.3,
+   "height": 1080
+  },
+  {
+   "seg": 3,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid",
+   "start": 3.6,
+   "punch": 1.3,
+   "height": 1080
+  },
+  {
+   "seg": 4,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-playlist-ex2304-glass-squid",
+   "start": 50.0,
+   "punch": 1.1,
+   "height": 720
+  }
+ ]
 }

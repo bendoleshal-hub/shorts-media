@@ -1,8 +1,82 @@
 {
  "slug": "This_Isnt_One_Animal",
- "title": "This isn't one animal 🪼 #shorts",
- "description": "Follow for a new deep-sea weirdo every day.\nA siphonophore is a colony of thousands of clones working as one animal, and one filmed off Australia had an outer ring about 154 feet long. One animal or thousands? Comment one word.\n\nFootage:\n- Siphonophore (Musicians Seamounts 2017) and Dandelion Siphonophore (American Samoa 2017) - NOAA Ocean Exploration, Public domain (Internet Archive)\nFacts: Guinness World Records, 'Longest siphonophore' (Apolemia, Ningaloo Canyons Expedition off Western Australia, 16 March 2020: outer ring estimated around 47 m / 154 ft, total length up to 119 m; a permanent colony of zooids, none can survive separate from the colony; prey-capturing tentacles); Smithsonian Magazine (Apr 10, 2020: outer ring about 154 feet, longer than a blue whale, which typically reaches about 100 feet; bodies clone themselves thousands of times into specialized units; Schmidt Ocean Institute footage); CBC As It Happens (many small clones working together as one animal)\nNOAA does not endorse this video.\nVoice: ElevenLabs (elevenlabs.io)\n\n#shorts #siphonophore #deepsea #ocean #animals",
+ "title": "This isn't one animal \ud83e\udebc #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nA siphonophore is a colony of thousands of clones working as one animal, and one filmed off Australia had an outer ring about 154 feet long. One animal or thousands? Comment one word.\n\nFootage:\n- Siphonophore - NOAA Ocean Exploration - United States. National Oceanic and Atmospheric Administration. Ocean Exploratio, Public domain (Internet Archive)\n- Dandelion Siphonophore - NOAA Ocean Exploration - United States. National Oceanic and Atmospheric Administration. Ocean Exploratio, Public domain (Internet Archive)\nFacts: Guinness World Records, 'Longest siphonophore' (Apolemia, Ningaloo Canyons Expedition off Western Australia, 16 March 2020: outer ring estimated around 47 m / 154 ft, total length up to 119 m; a permanent colony of zooids, none can survive separate from the colony; prey-capturing tentacles); Smithsonian Magazine (Apr 10, 2020: outer ring about 154 feet, longer than a blue whale, which typically reaches about 100 feet; bodies clone themselves thousands of times into specialized units; Schmidt Ocean Institute footage); CBC As It Happens (many small clones working together as one animal); Smithsonian via Google Arts & Culture ('What is a Siphonophore?': an order in the phylum Cnidaria, the same phylum containing jellyfish; the Portuguese man o' war is a member of this order); WHOI Ocean Learning Hub ('jellyfish cousins'; over 175 species)\nNOAA does not endorse this video.\nVoice: ElevenLabs (elevenlabs.io)\n\n#shorts #siphonophore #deepsea #ocean #animals",
  "duration": 21.0,
  "file": "/tmp/claude-0/out/This_Isnt_One_Animal.mp4",
- "category": "15"
+ "category": "15",
+ "source_quality": [
+  {
+   "seg": 0,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 9.5,
+   "punch": 1.3,
+   "height": 1080
+  },
+  {
+   "seg": 0,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-video-playlist-ex1702-dandelion",
+   "start": 12.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 1,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 11.5,
+   "punch": 1.3,
+   "height": 1080
+  },
+  {
+   "seg": 1,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-video-playlist-ex1702-dandelion",
+   "start": 22.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 2,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 15.0,
+   "punch": 1.2,
+   "height": 1080
+  },
+  {
+   "seg": 2,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 19.0,
+   "punch": 1.2,
+   "height": 1080
+  },
+  {
+   "seg": 3,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 22.0,
+   "punch": 1.15,
+   "height": 1080
+  },
+  {
+   "seg": 4,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-playlist-ex1702-dandelion",
+   "start": 32.0,
+   "punch": 1.1,
+   "height": 720
+  },
+  {
+   "seg": 4,
+   "shot": 1,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 10.0,
+   "punch": 1.3,
+   "height": 1080
+  }
+ ]
 }

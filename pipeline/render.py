@@ -69,7 +69,7 @@ def render(spec_path, out_dir):
     work = os.path.join("/tmp/shorts_work", slug)
     import shutil; shutil.rmtree(work, ignore_errors=True); os.makedirs(work, exist_ok=True); os.makedirs(out_dir, exist_ok=True)
     HL = {w.upper() for w in spec.get("highlight", [])}
-    segs = spec["segments"]; beats = []; t = 0.0; credits = {}
+    segs = spec["segments"]; beats = []; t = 0.0; credits = {}; src_q = []
     # ElevenLabs voice (default, see RUNBOOK "Voice"): segments carry "vo_url" (or "vo_file") from
     # creative_generate_speech and optionally "words": [[text, start, end], ...]. Convert each to the cached
     # vo_<i>.wav that engine.tts() picks up, so no local TTS runs for those lines.
@@ -115,6 +115,11 @@ def render(spec_path, out_dir):
         else:  # silent segment (music + sfx only): explicit duration
             a = np.zeros(1); dur = float(s["dur"])
         beats.append(dict(s, clip_start=float(s.get("start", 0)), path=path, meta=m, start=t, dur=dur, audio=a, idx=i)); t += dur
+        for k, sh in enumerate(s.get("shots") or [dict(s)]):  # source quality log, checked by check.py
+            pth = path if k == 0 else sh["path"]
+            r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", pth], capture_output=True, text=True).stdout.strip().split(",")
+            src_q.append(dict(seg=i, shot=k, clip=sh.get("clip", s["clip"]), start=sh.get("start", s.get("start", 0)), punch=float(sh.get("punch", s.get("punch", 1))),
+                              height=int(r[1]) if len(r) == 2 and r[1].isdigit() else 0))
     T = t
     if T > 58: print(f"WARNING: {slug} runs {T:.1f}s; Shorts should stay under 60s")
     # base clips: speed, cover-crop to 9:16
@@ -244,6 +249,23 @@ def render(spec_path, out_dir):
                     break
         d.text((40, H - 330), cred, font=font(26), fill=(235, 235, 235), stroke_width=3, stroke_fill=(0, 0, 0))
         if not ranking: d.rectangle([0, 0, W, 12], fill=INK); d.rectangle([0, 0, int(W * gt / T), 12], fill=YEL)
+        nc = spec.get("name_card")
+        if nc and not ranking:  # who the animal is: big card after the hook, then a small persistent name tag
+            nat = float(nc.get("at", beats[1]["start"] if len(beats) > 1 else 2.5)); ndur = float(nc.get("dur", 3.8))
+            if nat <= gt < nat + ndur:
+                u = ease_back((gt - nat) / .35); fo = clamp((nat + ndur - gt) / .3)
+                if u > 0 and fo > 0:
+                    fn = font(int(92 * u)); fl = font(int(56 * u)); rows = nc.get("lines", [])
+                    wmax = max([d.textlength(nc["name"], font=fn)] + [d.textlength(r_, font=fl) for r_ in rows]) + 80
+                    y0 = 250; hgt = 124 + 68 * len(rows)
+                    d.rounded_rectangle([W / 2 - wmax / 2 + 8, y0 + 8, W / 2 + wmax / 2 + 8, y0 + hgt * u + 8], radius=30, fill=INK)
+                    d.rounded_rectangle([W / 2 - wmax / 2, y0, W / 2 + wmax / 2, y0 + hgt * u], radius=30, fill=(16, 24, 48), outline=(0, 190, 210), width=6)
+                    d.text((W / 2, y0 + 62 * u), nc["name"], font=fn, fill=YEL, anchor="mm")
+                    for j, r_ in enumerate(rows): d.text((W / 2, y0 + (132 + 68 * j) * u), r_, font=fl, fill=WHITE, anchor="mm")
+            elif gt >= nat + ndur:
+                ft2 = font(44); tw2 = d.textlength(nc["name"], font=ft2)
+                d.rounded_rectangle([W / 2 - tw2 / 2 - 24, 124, W / 2 + tw2 / 2 + 24, 184], radius=22, fill=(16, 24, 48), outline=(0, 190, 210), width=3)
+                d.text((W / 2, 154), nc["name"], font=ft2, fill=WHITE, anchor="mm")
         if spec.get("series_tag") and not ranking:  # channel identity badge, on screen the whole video
             ft = font(50); tag = spec["series_tag"]; tw = d.textlength(tag, font=ft)
             d.rounded_rectangle([W / 2 - tw / 2 - 30, 36, W / 2 + tw / 2 + 30, 114], radius=26, fill=(0, 190, 210), outline=INK, width=4)
@@ -303,7 +325,7 @@ def render(spec_path, out_dir):
     if any("Oceanic and Atmo" in (m["artist"] or "") or "NOAA" in (m.get("title") or "") for m in credits.values()): desc += "\nNOAA does not endorse this video."
     if any(sg.get("vo_url") or sg.get("vo_file") for sg in segs): desc += "\nVoice: ElevenLabs (elevenlabs.io)"
     desc += "\n\n" + " ".join(spec.get("hashtags", ["#shorts"]))
-    man = dict(slug=slug, title=spec["title"][:100], description=desc[:4900], duration=round(T, 1), file=out, category=spec.get("category", "28"))
+    man = dict(slug=slug, title=spec["title"][:100], description=desc[:4900], duration=round(T, 1), file=out, category=spec.get("category", "28"), source_quality=src_q)
     json.dump(man, open(os.path.join(out_dir, slug + ".json"), "w"), indent=1)
     print(json.dumps(dict(slug=slug, duration=man["duration"], file=out)))
     return man

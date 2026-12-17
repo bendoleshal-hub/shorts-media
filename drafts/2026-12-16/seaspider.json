@@ -12,7 +12,7 @@
   "#animals"
  ],
  "category": "15",
- "sources": "Cell Press via ScienceDaily (Jul 10, 2017; Woods et al., Current Biology: sea spiders take in oxygen directly through their cuticles; hearts beat only weakly; move blood and oxygen by pumping their guts; gut sections go down to the end of every leg); National Geographic (Jul 10, 2017: oxygen diffuses through their thin, porous exoskeleton; guts extend to the bottom of their legs); Science News (Jan 11, 2017: digestive tract in the legs wouldn't fit in the tiny abdomen; in Antarctica, sea spiders grow to a leg span wider than a dinner plate)",
+ "sources": "Cell Press via ScienceDaily (Jul 10, 2017; Woods et al., Current Biology: sea spiders take in oxygen directly through their cuticles; hearts beat only weakly; move blood and oxygen by pumping their guts; gut sections go down to the end of every leg); National Geographic (Jul 10, 2017: oxygen diffuses through their thin, porous exoskeleton; guts extend to the bottom of their legs); Science News (Jan 11, 2017: digestive tract in the legs wouldn't fit in the tiny abdomen; in Antarctica, sea spiders grow to a leg span wider than a dinner plate); Science News also: the roughly 1,300 sea spider species aren't true spiders but a closely related lineage of arthropods",
  "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
  "music_seed": 52,
  "hook_text": [
@@ -173,7 +173,7 @@
     {
      "clip": "ia:noaa-oe-video-video-playlist-ex2205-sea-spider",
      "start": 26.0,
-     "punch": 1.2,
+     "punch": 1.1,
      "focus_x": 0.47,
      "focus_y": 0.9
     }
@@ -258,17 +258,17 @@
    "shots": [
     {
      "start": 39.5,
-     "punch": 1.25,
+     "punch": 1.1,
      "focus_x": 0.5,
      "focus_y": 0.25,
      "dur": 2.3
     },
     {
-     "clip": "ia:noaa-oe-video-video-shorts-ex1706-seaspider",
-     "start": 7.0,
-     "punch": 1.2,
-     "focus_x": 0.47,
-     "focus_y": 0.2
+     "clip": "ia:noaa-oe-video-okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive07-pycnogonid",
+     "start": 36.0,
+     "punch": 1.1,
+     "focus_x": 0.5,
+     "focus_y": 0.5
     }
    ],
    "stamps": [
@@ -332,21 +332,21 @@
     ]
    ],
    "clip": "ia:noaa-oe-video-video-playlist-ex2205-sea-spider",
-   "start": 46.5,
+   "start": 26.5,
    "shots": [
     {
-     "start": 46.5,
-     "punch": 1.2,
-     "focus_x": 0.58,
-     "focus_y": 0.8,
+     "start": 26.5,
+     "punch": 1.1,
+     "focus_x": 0.47,
+     "focus_y": 0.9,
      "dur": 1.9
     },
     {
      "clip": "ia:noaa-oe-video-video-shorts-ex1706-seaspider",
-     "start": 29.5,
-     "punch": 1.0,
-     "focus_x": 0.5,
-     "focus_y": 0.5
+     "start": 28.5,
+     "punch": 1.2,
+     "focus_x": 0.47,
+     "focus_y": 0.2
     }
    ],
    "stamps": [
@@ -401,7 +401,7 @@
    ],
    "clip": "ia:noaa-oe-video-okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive07-pycnogonid",
    "start": 41.0,
-   "punch": 1.15,
+   "punch": 1.1,
    "focus_x": 0.47,
    "focus_y": 0.4
   }
@@ -410,5 +410,12 @@
   "idea": 17,
   "hook_type": "bold claim",
   "media_mix": "footage 9 shots from 3 NOAA clips"
+ },
+ "name_card": {
+  "name": "SEA SPIDER",
+  "lines": [
+   "Not a true spider",
+   "About 1,300 species"
+  ]
  }
 }

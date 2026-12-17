@@ -50,6 +50,15 @@ def check(path, spec=None, manifest=None):
         if prev is not None and np.abs(f - prev).mean() < 0.8: frozen += 1
         prev = f
     if frozen >= 4: fails.append(f"{frozen} near-identical sampled frames: footage looks frozen")
+    if manifest and manifest.get("source_quality"):
+        # effective resolution = source lines shown on the 1920-line screen (source height / zoom). Upscaling a small
+        # crop is what makes footage look soft. >= 900 is crisp (1080p at <= 1.2x), < 650 is visibly soft (720p zoomed).
+        for q in manifest["source_quality"]:
+            if not q["height"]: continue
+            eff = q["height"] / max(q["punch"], 1.0)
+            if q["height"] < 720: fails.append(f"segment {q['seg']} shot {q['shot']}: source only {q['height']}p ({q['clip']})")
+            elif eff < 650: fails.append(f"segment {q['seg']} shot {q['shot']}: {q['height']}p source zoomed {q['punch']}x = {eff:.0f} lines (min 650)")
+            elif eff < 900: warns.append(f"segment {q['seg']} shot {q['shot']}: {eff:.0f} effective lines (prefer >= 900)")
     lv = loudness(path)
     pairing = bool(spec and spec.get("sound_pairing"))
     if not pairing and (lv is None or lv < -40): fails.append(f"audio near silent (mean {lv} dB)")
