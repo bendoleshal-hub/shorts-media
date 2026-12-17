@@ -1,0 +1,157 @@
+{
+ "slug": "Sea_Cucumbers_Breathe_Through_Butts_SOUND",
+ "sound_pairing": true,
+ "title": "This animal breathes through its butt 🫧 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nSea cucumbers breathe by pumping water through their back end into lung-like respiratory trees. Some pearlfish live inside them, and under attack some sea cucumbers expel their organs, then regrow them. Gross or genius? One word.",
+ "hashtags": [
+  "#shorts",
+  "#seacucumber",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "PBS NOVA, 'Sea Cucumber Butts' (Jan 2017: they breathe through their butts, flushing water over organs called respiratory trees; pearlfish make sea cucumber butts their home; expel and regenerate internal organs); National Geographic (Ed Yong, May 10, 2016: sea cucumbers breathe through their anuses into a lung-like respiratory tree; pearlfish dive in headfirst; can expel their respiratory trees at attackers and re-grow them); UT Marine Science Institute, 'Juggling Five Jobs from Behind' (respiratory trees, similar to human lungs, come together just inside the anus; they eviscerate themselves, expelling respiratory tree and digestive organs, and can regrow their internal organs)",
+ "hook_text": [
+  "IT BREATHES",
+  "THROUGH ITS BUTT"
+ ],
+ "hook_big_line": 1,
+ "segments": [
+  {
+   "role": "hook",
+   "narration": "",
+   "dur": 3.2,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1706-seacuke",
+   "start": 23.0,
+   "punch": 1.2,
+   "focus_x": 0.64,
+   "focus_y": 0.2
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1605-seacuke-0701",
+   "start": 17.0,
+   "punch": 1.2,
+   "focus_x": 0.45,
+   "focus_y": 0.1,
+   "stamps": [
+    {
+     "text": "IT PUMPS WATER",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "INTO ITS BACK END",
+     "at": 0.8,
+     "size": 92,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1706-seacuke",
+   "start": 29.0,
+   "punch": 1.2,
+   "focus_x": 0.43,
+   "focus_y": 0.8,
+   "stamps": [
+    {
+     "text": "TO LUNG-LIKE",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "'RESPIRATORY TREES'",
+     "at": 0.8,
+     "size": 84,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-22voyage-to-the-ridge-gallery-media-dive10-seacuke",
+   "start": 15.0,
+   "punch": 1.0,
+   "focus_x": 0.46,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "SOME FISH LIVE",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "IN THERE TOO",
+     "at": 0.8,
+     "size": 110,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1605-seacuke-0701",
+   "start": 25.0,
+   "punch": 1.2,
+   "focus_x": 0.39,
+   "focus_y": 0.2,
+   "stamps": [
+    {
+     "text": "UNDER ATTACK, SOME",
+     "at": 0.1,
+     "size": 86,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "SHOOT OUT ORGANS",
+     "at": 0.8,
+     "size": 92,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1706-seacuke",
+   "start": 17.0,
+   "punch": 1.2,
+   "focus_x": 0.54,
+   "focus_y": 0.0,
+   "stamps": [
+    {
+     "text": "...THEN",
+     "at": 0.1,
+     "size": 120,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "REGROW THEM",
+     "at": 0.8,
+     "size": 110,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  }
+ ]
+}

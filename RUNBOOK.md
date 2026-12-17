@@ -102,7 +102,7 @@ knots* (facts fetched 2026-12-16 from NHM/Smithsonian/NatGeo, re-verify; dive09 
 shark*, batfish / "pizza fish" walking on its fins*, sea pig*, cock-eyed squid (one big eye, one small)*, bigfin squid*,
 dumbo octopus* (used as the 2026-12-16 trending-sound extra; wait 30 days for Buffer), helmet jellyfish*, red
 jellyfish*, giant isopod, yeti crab, bone-eating worms, anglerfish*.
-Used: glass squid (#1), sea spider (#2), siphonophore (#3).
+Used: glass squid (#1), sea spider (#2), siphonophore (#3), chimaera "ghost shark" (#4, 2026-12-17). Sea cucumbers used as the 2026-12-17 trending-sound extra.
 
 **Formats in the lane:** the weird-fact Short is the default (1 per Buffer slot while the cap is 1/day). When 2/day
 returns, slot 2 = a ranking in the lane ("Ranking Weirdest Deep-Sea Creatures"); rankings were our best format

@@ -811,6 +811,71 @@
    },
    "buffer_post": "6b235d1bdf101201b0cf663e",
    "status": "scheduled 2026-12-18T08:45:00-05:00 | 2026-12-16 late: re-rendered with name card + quality gate (720p clips capped at 1.1x zoom, soft shots replaced); Buffer asset replaced, same slot."
+  },
+  {
+   "date": "2026-12-17",
+   "run": "morning",
+   "slug": "This_Ghost_Shark_Isnt_A_Shark",
+   "title": "This ghost shark isn't a shark 🦈 #shorts",
+   "series": "DEEP SEA WEIRDOS #4",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "topic": "chimaera / ghost shark: not a true shark, split ~400 million years ago, wing-like fins, ever-growing tooth plates, venomous spine",
+   "hook": "This ghost shark isn't actually a shark.",
+   "hook_text": [
+    "THIS 'SHARK'",
+    "ISN'T A SHARK"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 5,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 18.3,
+   "clips": [
+    "ia:noaa-oe-video-video-shorts-ex1907-chimaera (21, 24, 27, 31.5 s; 1080p; burned-in caption ~0-7 s, end card ~39 s)",
+    "ia:noaa-oe-video-okeanos-explorations-ex1903-dailyupdates-june21-media-chimaera (15, 18, 20, 24.5 s; 720p at punch 1.0; title card 0-6 s)"
+   ],
+   "first_frame_ok": true,
+   "scorecard": {
+    "idea": 17,
+    "hook_type": "bold claim",
+    "media_mix": "footage 8 shots from 2 NOAA clips",
+    "gates": "check.py PASS (3 WARN: 720p shots at 720 effective lines); frame grid every 1.2 s checked; spectrogram clean"
+   },
+   "buffer_post": "6b23af6b087dd1880710c26d",
+   "status": "scheduled 2026-12-20T09:15:00-05:00 (next slot under the 1/day cap; Dec 17-19 already queued)"
+  },
+  {
+   "date": "2026-12-17",
+   "run": "manual-sound",
+   "slug": "Sea_Cucumbers_Breathe_Through_Butts_SOUND",
+   "title": "This animal breathes through its butt 🫧 #shorts",
+   "format": "sound",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "topic": "sea cucumbers: breathe through the anus via respiratory trees, pearlfish live inside, expel and regrow organs",
+   "hook_text": [
+    "IT BREATHES",
+    "THROUGH ITS BUTT"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 6,
+   "duration": 18.2,
+   "clips": [
+    "ia:noaa-oe-video-video-shorts-ex1706-seacuke (17, 23, 29 s)",
+    "ia:noaa-oe-video-video-shorts-ex1605-seacuke-0701 (17, 25 s)",
+    "ia:noaa-oe-video-okeanos-explorations-22voyage-to-the-ridge-gallery-media-dive10-seacuke (15 s, 720p)"
+   ],
+   "sound": "Numbers - TEMPOREX (backups: Heartburn (Chaos Controlled + Reverb) - Ben Briggs & Lythero; Forget - Pogo)",
+   "first_frame_ok": true,
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload; ex1502-seapig rejected (black background failed the dark-frame check)"
   }
  ]
 }
