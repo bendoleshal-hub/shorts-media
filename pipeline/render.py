@@ -110,7 +110,8 @@ def render(spec_path, out_dir):
             sp_, sm = sources.fetch(sh["clip"]); sh["path"] = sp_; sh["meta"] = sm; credits[sm["title"]] = sm
         if s.get("narration", "").strip():
             a = tts(s["narration"], os.path.join(work, f"vo_{i}.wav"), voice=spec.get("voice", "af_heart"), speed=spec.get("speed", 1.05))
-            dur = max(len(a) / SR + (0.3 if i < len(segs) - 1 else 0.8) + (0.15 if i == 0 else 0), float(s.get("dur", 0)))
+            gap = float(spec.get("line_gap", 0.3))  # pause after each line; the fast format uses ~0.12
+            dur = max(len(a) / SR + (gap if i < len(segs) - 1 else 0.8) + (0.15 if i == 0 else 0), float(s.get("dur", 0)))
         else:  # silent segment (music + sfx only): explicit duration
             a = np.zeros(1); dur = float(s["dur"])
         beats.append(dict(s, clip_start=float(s.get("start", 0)), path=path, meta=m, start=t, dur=dur, audio=a, idx=i)); t += dur
@@ -243,6 +244,10 @@ def render(spec_path, out_dir):
                     break
         d.text((40, H - 330), cred, font=font(26), fill=(235, 235, 235), stroke_width=3, stroke_fill=(0, 0, 0))
         if not ranking: d.rectangle([0, 0, W, 12], fill=INK); d.rectangle([0, 0, int(W * gt / T), 12], fill=YEL)
+        if spec.get("series_tag") and not ranking:  # channel identity badge, on screen the whole video
+            ft = font(50); tag = spec["series_tag"]; tw = d.textlength(tag, font=ft)
+            d.rounded_rectangle([W / 2 - tw / 2 - 30, 36, W / 2 + tw / 2 + 30, 114], radius=26, fill=(0, 190, 210), outline=INK, width=4)
+            d.text((W / 2, 75), tag, font=ft, fill=INK, anchor="mm")
         enc.stdin.write(img.tobytes())
     enc.stdin.close(); assert enc.wait() == 0; dec.stdout.close(); dec.wait()
     # audio
@@ -290,11 +295,12 @@ def render(spec_path, out_dir):
     for sg in segs:  # AI-generated visuals are listed and labelled honestly
         if sg.get("ai_note"): lines.append(f"- {sg['ai_note']} (AI-generated illustration)")
     nasa = any("NASA" in (m["artist"] or "") for m in credits.values())
-    follow = "Follow for one wild fact a day."
+    follow = spec.get("follow_line", "Follow for a new deep-sea weirdo every day.")
     body = spec["description"].rstrip()
-    desc = (body if body.startswith(follow) else follow + "\n" + body) + "\n\nFootage:\n" + "\n".join(lines)
+    desc = (body if body.startswith("Follow for") else follow + "\n" + body) + "\n\nFootage:\n" + "\n".join(lines)
     if spec.get("sources"): desc += "\nFacts: " + spec["sources"]
     if nasa: desc += "\nNASA does not endorse this video."
+    if any("Oceanic and Atmo" in (m["artist"] or "") or "NOAA" in (m.get("title") or "") for m in credits.values()): desc += "\nNOAA does not endorse this video."
     if any(sg.get("vo_url") or sg.get("vo_file") for sg in segs): desc += "\nVoice: ElevenLabs (elevenlabs.io)"
     desc += "\n\n" + " ".join(spec.get("hashtags", ["#shorts"]))
     man = dict(slug=slug, title=spec["title"][:100], description=desc[:4900], duration=round(T, 1), file=out, category=spec.get("category", "28"))

@@ -579,7 +579,7 @@
     "credits_ok": true,
     "note": "NASA-footage fallback (Wikimedia 429 all day). Launch shots are hazy night footage; eagle count is from NASA's 2023 survey (hedged 'about'). Hook text overlaps the eagle's head slightly."
    },
-   "status": "scheduled (Buffer allowed only 1 YouTube post per day from Dec 16)"
+   "status": "scheduled (Buffer allowed only 1 YouTube post per day from Dec 16) | 2026-12-16 evening: moved to Buffer drafts (off-niche after the Deep Sea Weirdos refocus); slot given to a deep-sea Short."
   },
   {
    "date": "2026-12-15",
@@ -630,7 +630,7 @@
     "credits_ok": true,
     "note": "NASA-footage fallback; space topic (weakest) but body-fact angle. Step Inside the Station source is only 608p."
    },
-   "status": "scheduled"
+   "status": "scheduled | 2026-12-16 evening: moved to Buffer drafts (off-niche after the Deep Sea Weirdos refocus); slot given to a deep-sea Short."
   },
   {
    "date": "2026-12-15",
@@ -676,7 +676,7 @@
   {
    "date": "2026-12-16",
    "run": "morning",
-   "slug": "This_Squid_Is_See_Through",
+   "slug": "This_Squid_Is_See_Through_v2",
    "title": "This squid is see-through 🦑 #shorts",
    "format": "fact",
    "topics": [
@@ -693,11 +693,10 @@
    "hook_type": "bold claim",
    "title_words": 4,
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
-   "duration": 31.9,
+   "duration": 20.7,
    "clips": [
-    "ia:noaa-oe-video-video-playlist-ex2304-glass-squid (10-20, 33-35, 40-48, 50-53 s)",
-    "ia:noaa-oe-video-video-shorts-ex1708-glass-squid (5.2-6.9 s)",
-    "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid (0.5-13 s)"
+    "ia:noaa-oe-video-video-playlist-ex2304-glass-squid (16.5-18.8, 23-25, 27-29, 33-35, 40-47.5, 50-53 s)",
+    "ia:noaa-oe-video-explorations-19gulfofalaska-logs-july31-media-video-cockatoo-squid (0.5-6 s)"
    ],
    "music_seed": 43,
    "first_frame_ok": true,
@@ -708,7 +707,8 @@
     "gates": "check.py PASS; frames every 1.5 s checked; spectrogram clean"
    },
    "buffer_post": "6b22620b15afc7cfb0abf695",
-   "status": "scheduled 2026-12-19T09:00:00-05:00 (Buffer refused a 2nd post on Dec 17: cap still 1/day)"
+   "status": "scheduled 2026-12-19T09:00:00-05:00 (Buffer refused a 2nd post on Dec 17: cap still 1/day) | 2026-12-16 evening: re-cut to the new 20.7 s Deep Sea Weirdos format (context and colossal-squid lines dropped, series tag), Buffer asset replaced, still Dec 19 09:00 ET.",
+   "series": "DEEP SEA WEIRDOS #1"
   },
   {
    "date": "2026-12-16",
@@ -738,6 +738,79 @@
    "sound": "Numbers - TEMPOREX",
    "buffer_post": null,
    "status": "sent to Ben for manual upload with trending sound (test week)"
+  },
+  {
+   "date": "2026-12-16",
+   "run": "refocus",
+   "slug": "Sea_Spiders_Breathe_Through_Legs",
+   "title": "Sea spiders breathe through their legs 🕷️ #shorts",
+   "series": "DEEP SEA WEIRDOS #2",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "topic": "sea spiders: oxygen through legs, guts in legs, gut pumps blood, dinner-plate size in Antarctica",
+   "hook": "This sea spider breathes through its legs.",
+   "hook_text": [
+    "IT BREATHES",
+    "THROUGH ITS LEGS"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 6,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 18.7,
+   "clips": [
+    "ia:noaa-oe-video-okeanos-explorations-seascape-alaska-ex2306-gallery-media-dive07-pycnogonid (26, 38, 39.5, 41 s; avoid 24 s talking head, 28-32 s caption)",
+    "ia:noaa-oe-video-video-shorts-ex1706-seaspider (7, 28-31 s)",
+    "ia:noaa-oe-video-video-playlist-ex2205-sea-spider (26, 46.5 s)"
+   ],
+   "first_frame_ok": true,
+   "scorecard": {
+    "idea": 17,
+    "hook_type": "bold claim",
+    "media_mix": "footage 9 shots from 3 NOAA clips",
+    "gates": "check.py PASS; frame grid checked"
+   },
+   "buffer_post": "6b235d1ab22d0a9fb2456075",
+   "status": "scheduled 2026-12-17T08:45:00-05:00"
+  },
+  {
+   "date": "2026-12-16",
+   "run": "refocus",
+   "slug": "This_Isnt_One_Animal",
+   "title": "This isn't one animal 🪼 #shorts",
+   "series": "DEEP SEA WEIRDOS #3",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "topic": "siphonophore: colony of clones, record 154 ft outer ring, longer than a blue whale",
+   "hook": "This isn't one animal. It's thousands.",
+   "hook_text": [
+    "THIS ISN'T",
+    "ONE ANIMAL"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 4,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 21.0,
+   "clips": [
+    "ia:noaa-oe-video-video-shorts-ex1708-siphonophore (9.5-24 s; burned-in caption ~5-9 s)",
+    "ia:noaa-oe-video-video-playlist-ex1702-dandelion (12, 22, 32 s)"
+   ],
+   "first_frame_ok": true,
+   "scorecard": {
+    "idea": 18,
+    "hook_type": "bold claim",
+    "media_mix": "footage 9 shots from 2 NOAA clips",
+    "gates": "check.py PASS; frame grid checked"
+   },
+   "buffer_post": "6b235d1bdf101201b0cf663e",
+   "status": "scheduled 2026-12-18T08:45:00-05:00"
   }
  ]
 }

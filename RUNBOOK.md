@@ -38,6 +38,64 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 - Vary hooks, voices (see Voice rules), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
+## CHANNEL IDENTITY: "DEEP SEA WEIRDOS" (2026-12-16, Ben: "aim on one topic, shorten the scripts, more visually engaging, fun to watch". READ FIRST. Overrides every section below where they conflict)
+**Why this lane.** Studio data (Ben's screenshots 2026-12-16): people who get past second 3 watch 64-70% of a
+Short, but 45-64% swipe in the first second and every Short has a cliff at ~3-4 s, exactly where our scripts used to
+put a "context" line. Animals are the best topic (median ~710 views; Flamingos 1,213; mountain lions 1,544), space is
+the worst (median 490; Zero-G got 20). Deep-sea creatures are animals at their most "wait, what?", look like nothing
+else in the feed, and NOAA Ocean Exploration has hundreds of bright public-domain HD clips on the Internet Archive that
+download reliably (Wikimedia Commons has returned HTTP 429 for days). One lane also tells YouTube who to show us to,
+and gives a viewer a reason to follow (0 follows from 1.5K views so far).
+
+**Topic:** only deep-sea and weird ocean creatures (squids, octopuses, sea spiders, siphonophores, hagfish, anglerfish,
+chimaeras, deep-sea sharks, isopods, jellies, crabs, worms). No space, weather, film, vehicles or land animals in
+Buffer posts or the trending-sound extra. history.json `topics` must include "deep-sea".
+
+**Series identity (every video):** `"series_tag": "DEEP SEA WEIRDOS #<n>"` (n = previous highest + 1 in history.json;
+#1 glass squid, #2 sea spider, #3 siphonophore). Description first line (render default): "Follow for a new deep-sea
+weirdo every day." Title: the claim in 3-6 plain words + one emoji + #shorts ("This isn't one animal 🪼 #shorts").
+Buffer tags `fmt:fact` + `topic:deep-sea`. Category 15.
+
+**Script format (fixes the 3-second cliff):**
+- 15-22 s total, 4-5 lines, `"line_gap": 0.12`. Every line is a new surprise; if a line only explains, cut it.
+- Line 1 (0-3 s): the claim, spoken from frame 0 and in `hook_text`. Name the animal inside the claim
+  ("This sea spider breathes through its legs."), never in a separate setup line.
+- Line 2 must start before 3.5 s with a NEW shot and the next "wait, what?" fact. NEVER "It's a ___, found ___ deep
+  off ___" there. Depth/location only as a stamp, if at all.
+- Lines 3-4: escalate; numbers get a stamp. Last line: a one-word question ("Would you hold one? Yes or no.").
+- Same fact rules as always: every claim from a page fetched today; hedge; no invented facts.
+
+**Visual format:**
+- Frame 0: the animal big (fills a third or more of the frame), sharp and moving. No blurry ultra-close-ups, no empty
+  water, no title cards. On 720p sources keep `punch` <= 1.3.
+- A new shot every 1.5-2.5 s: give each line 2-3 `shots`. At least 2 clips, ideally 3, 8+ shots per video.
+- NOAA clips contain title cards, burned-in captions, interview "talking heads" and end cards. Check a frame at the
+  start and end of EVERY shot and move `start` off any of them. A talking head or burned-in caption on screen means
+  re-render.
+- Stamps: max ~18 characters, size 84-120; check they fit the width on the frame grid.
+- Gate 7 frame check: frames every ~1.2 s; all must show the animal large and clear.
+
+**Footage:** first `python3 pipeline/sources.py search ia "noaa <animal>"` (items `ia:noaa-oe-video-...`, public domain;
+the description gets "NOAA does not endorse this video." automatically). Then other NOAA/NPS items on the Internet
+Archive, then Commons. Merge duplicate credit lines into one ("- Sea spiders (expedition A; expedition B) - NOAA Ocean
+Exploration, Public domain (Internet Archive)").
+
+**Idea bank (check footage + facts before committing; NOAA IA footage seen 2026-12-16 marked *):** hagfish slime and
+knots* (facts fetched 2026-12-16 from NHM/Smithsonian/NatGeo, re-verify; dive09 clip 720p good, dive01 is 360p; avoid
+"Eel Attacking Hagfish", which is NIOZ footage), chimaera "ghost shark"*, Greenland shark (lifespan)*, bluntnose sixgill
+shark*, batfish / "pizza fish" walking on its fins*, sea pig*, cock-eyed squid (one big eye, one small)*, bigfin squid*,
+dumbo octopus* (used as the 2026-12-16 trending-sound extra; wait 30 days for Buffer), helmet jellyfish*, red
+jellyfish*, giant isopod, yeti crab, bone-eating worms, anglerfish*.
+Used: glass squid (#1), sea spider (#2), siphonophore (#3).
+
+**Formats in the lane:** the weird-fact Short is the default (1 per Buffer slot while the cap is 1/day). When 2/day
+returns, slot 2 = a ranking in the lane ("Ranking Weirdest Deep-Sea Creatures"); rankings were our best format
+(median 724). The daily trending-sound extra stays, in the same lane.
+
+**Honest expectations (tell Ben, don't oversell):** with 1 post per day and ~600-1,500 views per Short, a million
+views by Christmas is not reachable through volume. It needs one Short to break out, which only happens when "stayed
+to watch" gets near 65-70%. Judge the format on stayed-to-watch per Short (ask Ben for Studio screenshots), not views.
+
 ## Quality system (2026-12-13; read this first, it overrides older guidance where they conflict)
 Goal: Shorts that can reach millions. What we know (research 2026-12-13, see "Research notes" below): YouTube shows a
 new Short to a small test audience and widens it only if that audience **chooses to watch instead of swiping**; then
@@ -246,7 +304,7 @@ in the YouTube app and adds the day's top trending sound there (Buffer can't att
 
 ## Test week 2026-12-13 → 2026-12-19 (re-evaluate on 2026-12-20; ElevenLabs voice on test from 2026-12-13)
 Goal: double weekly views. Ben is verifying the channel (may lift the daily cap). Each day:
-- Buffer slot 1: a **weird-fact** Short (Growth plan rules). Buffer slot 2: rotate **funny/fail ranking**, **animal news**, **ranking**.
+- Buffer slot 1: a **Deep Sea Weirdos** fact Short (see CHANNEL IDENTITY). Slot 2 (only if the cap allows 2/day): a deep-sea ranking. Funny/fail, space and news formats are retired.
 - Extra: the **trending-sound** video above.
 - In history.json record for every video: `format`, `duration`, `hook_text`, `title_words` (count), `topics`,
   `sound` (extra only), `first_frame_ok: true` (from check.py). That lets the re-evaluation compare formats, lengths,

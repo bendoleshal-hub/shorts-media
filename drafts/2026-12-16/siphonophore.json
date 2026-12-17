@@ -1,0 +1,415 @@
+{
+ "slug": "This_Isnt_One_Animal",
+ "series_tag": "DEEP SEA WEIRDOS #3",
+ "line_gap": 0.12,
+ "title": "This isn't one animal 🪼 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nA siphonophore is a colony of thousands of clones working as one animal, and one filmed off Australia had an outer ring about 154 feet long. One animal or thousands? Comment one word.",
+ "hashtags": [
+  "#shorts",
+  "#siphonophore",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "Guinness World Records, 'Longest siphonophore' (Apolemia, Ningaloo Canyons Expedition off Western Australia, 16 March 2020: outer ring estimated around 47 m / 154 ft, total length up to 119 m; a permanent colony of zooids, none can survive separate from the colony; prey-capturing tentacles); Smithsonian Magazine (Apr 10, 2020: outer ring about 154 feet, longer than a blue whale, which typically reaches about 100 feet; bodies clone themselves thousands of times into specialized units; Schmidt Ocean Institute footage); CBC As It Happens (many small clones working together as one animal)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 61,
+ "hook_text": [
+  "THIS ISN'T",
+  "ONE ANIMAL"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "THOUSANDS",
+  "CLONE",
+  "ALONE",
+  "BLUE",
+  "WHALE",
+  "FIFTY-FOUR"
+ ],
+ "segments": [
+  {
+   "narration": "This isn't one animal. It's thousands.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/si_l0.mp3",
+   "words": [
+    [
+     "This",
+     0,
+     0.24
+    ],
+    [
+     "isn't",
+     0.32,
+     0.56
+    ],
+    [
+     "one",
+     0.8,
+     0.96
+    ],
+    [
+     "animal.",
+     1.12,
+     1.8
+    ],
+    [
+     "It's",
+     2,
+     2.24
+    ],
+    [
+     "thousands.",
+     2.4,
+     3.52
+    ]
+   ],
+   "role": "hook",
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 9.5,
+   "shots": [
+    {
+     "start": 9.5,
+     "punch": 1.3,
+     "focus_x": 0.53,
+     "focus_y": 0.5,
+     "dur": 1.9
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1702-dandelion",
+     "start": 12.0,
+     "punch": 1.4,
+     "focus_x": 0.33,
+     "focus_y": 0.33
+    }
+   ]
+  },
+  {
+   "narration": "Each clone has one job, like catching food, and none can survive alone.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/si_l1.mp3",
+   "words": [
+    [
+     "Each",
+     0,
+     0.24
+    ],
+    [
+     "clone",
+     0.32,
+     0.64
+    ],
+    [
+     "has",
+     0.72,
+     0.96
+    ],
+    [
+     "one",
+     1.04,
+     1.28
+    ],
+    [
+     "job,",
+     1.36,
+     2.08
+    ],
+    [
+     "like",
+     2.24,
+     2.4
+    ],
+    [
+     "catching",
+     2.52,
+     2.8
+    ],
+    [
+     "food,",
+     2.88,
+     3.6
+    ],
+    [
+     "and",
+     3.68,
+     3.84
+    ],
+    [
+     "none",
+     4,
+     4.32
+    ],
+    [
+     "can",
+     4.4,
+     4.48
+    ],
+    [
+     "survive",
+     4.56,
+     4.96
+    ],
+    [
+     "alone.",
+     5.2,
+     5.76
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 11.5,
+   "shots": [
+    {
+     "start": 11.5,
+     "punch": 1.3,
+     "focus_x": 0.53,
+     "focus_y": 0.5,
+     "dur": 2.8
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1702-dandelion",
+     "start": 22.0,
+     "punch": 1.6,
+     "focus_x": 0.34,
+     "focus_y": 0.37
+    }
+   ],
+   "stamps": [
+    {
+     "text": "THOUSANDS OF CLONES",
+     "at": 0.3,
+     "size": 84,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "narration": "One filmed off Australia had an outer ring about a hundred and fifty-four feet long.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/si_l2.mp3",
+   "words": [
+    [
+     "One",
+     0,
+     0.32
+    ],
+    [
+     "filmed",
+     0.4,
+     0.64
+    ],
+    [
+     "off",
+     0.72,
+     0.8
+    ],
+    [
+     "Australia",
+     1.12,
+     1.44
+    ],
+    [
+     "had",
+     1.6,
+     1.76
+    ],
+    [
+     "an",
+     1.84,
+     1.92
+    ],
+    [
+     "outer",
+     2,
+     2.32
+    ],
+    [
+     "ring",
+     2.48,
+     2.64
+    ],
+    [
+     "about",
+     2.8,
+     2.96
+    ],
+    [
+     "a",
+     3.04,
+     3.12
+    ],
+    [
+     "hundred",
+     3.2,
+     3.52
+    ],
+    [
+     "and",
+     3.64,
+     3.76
+    ],
+    [
+     "fifty-four",
+     3.8,
+     4.4
+    ],
+    [
+     "feet",
+     4.56,
+     4.8
+    ],
+    [
+     "long.",
+     4.88,
+     5.6
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 15.0,
+   "shots": [
+    {
+     "start": 15.0,
+     "punch": 1.2,
+     "focus_x": 0.43,
+     "focus_y": 0.5,
+     "dur": 2.7
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+     "start": 19.0,
+     "punch": 1.2,
+     "focus_x": 0.5,
+     "focus_y": 0.5
+    }
+   ],
+   "stamps": [
+    {
+     "text": "RECORD RING:",
+     "at": 2.0,
+     "size": 96,
+     "color": "white",
+     "y": 560
+    },
+    {
+     "text": "~154 FT",
+     "at": 3.8,
+     "size": 160,
+     "color": "yellow",
+     "y": 720
+    }
+   ]
+  },
+  {
+   "narration": "That's longer than a blue whale.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/si_l3.mp3",
+   "words": [
+    [
+     "That's",
+     0,
+     0.32
+    ],
+    [
+     "longer",
+     0.4,
+     0.72
+    ],
+    [
+     "than",
+     0.76,
+     0.8
+    ],
+    [
+     "a",
+     0.88,
+     0.96
+    ],
+    [
+     "blue",
+     1.04,
+     1.28
+    ],
+    [
+     "whale.",
+     1.44,
+     2.24
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+   "start": 22.0,
+   "punch": 1.15,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "> A BLUE WHALE",
+     "at": 0.9,
+     "size": 120,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "narration": "One animal, or thousands? Comment one word.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-16/si_l4.mp3",
+   "words": [
+    [
+     "One",
+     0,
+     0.24
+    ],
+    [
+     "animal,",
+     0.32,
+     0.92
+    ],
+    [
+     "or",
+     1.12,
+     1.36
+    ],
+    [
+     "thousands?",
+     1.6,
+     2.48
+    ],
+    [
+     "Comment",
+     2.72,
+     3.12
+    ],
+    [
+     "one",
+     3.28,
+     3.44
+    ],
+    [
+     "word.",
+     3.52,
+     4.16
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-playlist-ex1702-dandelion",
+   "start": 32.0,
+   "shots": [
+    {
+     "start": 32.0,
+     "punch": 1.3,
+     "focus_x": 0.32,
+     "focus_y": 0.33,
+     "dur": 2.0
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1708-siphonophore",
+     "start": 10.0,
+     "punch": 1.3,
+     "focus_x": 0.53,
+     "focus_y": 0.5
+    }
+   ]
+  }
+ ],
+ "scorecard": {
+  "idea": 18,
+  "hook_type": "bold claim",
+  "media_mix": "footage 9 shots from 2 NOAA clips"
+ }
+}

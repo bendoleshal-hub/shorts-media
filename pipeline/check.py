@@ -65,7 +65,7 @@ def check(path, spec=None, manifest=None):
         if len(t) > 100: fails.append("title over 100 chars")
         words = [w for w in re.sub(r"#\w+", "", t).split() if re.search(r"\w", w)]
         if len(words) > 6: warns.append(f"title has {len(words)} words (Growth plan: <= 6)")
-        if not manifest.get("description", "").startswith("Follow for one wild fact a day"): warns.append("description lacks the follow line")
+        if not manifest.get("description", "").startswith("Follow for"): warns.append("description lacks the follow line")
     return fails, warns, dur
 
 if __name__ == "__main__":
