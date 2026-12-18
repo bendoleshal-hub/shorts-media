@@ -1,0 +1,168 @@
+{
+ "slug": "This_Fish_Has_A_Fishing_Rod_SOUND",
+ "sound_pairing": true,
+ "title": "This fish has a fishing rod 🎣 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nGoosefish (a kind of anglerfish) dangle a lure on a modified fin spine to bait prey. Their needle-like teeth point inward, some have been found with seabirds in their stomachs, and they amble along the seafloor on their fins. Cool or cursed? One word.",
+ "hashtags": [
+  "#shorts",
+  "#anglerfish",
+  "#goosefish",
+  "#deepsea",
+  "#ocean"
+ ],
+ "category": "15",
+ "sources": "Smithsonian Ocean, 'Anglerfish' (Sept 2024: goosefish use their lure like a fishing line, amble on pectoral fins, known to eat seabirds); Maine DMR, 'Goosefish' (first spine is a modified fishing lure; needle-like teeth that point inward); Phys.org/NOAA (2013: dovekie remains found in 14 goosefish stomachs); NOAA Ocean Exploration (Schaefer's anglerfish, a goosefish, has modified fins that act much like feet to 'walk' on the seafloor)",
+ "segments": [
+  {
+   "narration": "",
+   "dur": 3.2,
+   "clip": "ia:noaa-oe-video-schaefers-anglerfish",
+   "start": 34.5,
+   "punch": 1.0,
+   "focus_x": 0.72,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "THIS FISH HAS",
+     "at": -1.0,
+     "size": 110,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "A FISHING ROD",
+     "at": -1.0,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "narration": "",
+   "dur": 2.6,
+   "clip": "ia:noaa-oe-video-schaefers-anglerfish",
+   "start": 20.0,
+   "punch": 1.0,
+   "focus_x": 0.58,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "IT'S A LURE",
+     "at": 0.1,
+     "size": 110,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "TO BAIT ITS PREY",
+     "at": 0.8,
+     "size": 96,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov2-media-dive02-goosefish",
+   "start": 44.0,
+   "punch": 1.0,
+   "focus_x": 0.85,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "NEEDLE TEETH",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "POINT INWARD",
+     "at": 0.8,
+     "size": 110,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1711-goosefish1",
+   "start": 15.0,
+   "punch": 1.15,
+   "focus_x": 0.66,
+   "focus_y": 0.45,
+   "stamps": [
+    {
+     "text": "SOME EVEN EAT",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "SEABIRDS",
+     "at": 0.8,
+     "size": 130,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 3.0,
+   "clip": "ia:noaa-oe-video-schaefers-anglerfish",
+   "start": 15.4,
+   "punch": 1.0,
+   "focus_x": 0.35,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "AND IT WALKS",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "ON ITS FINS",
+     "at": 0.8,
+     "size": 110,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 2.8,
+   "clip": "ia:noaa-oe-video-video-shorts-ex1711-goosefish1",
+   "start": 20.2,
+   "punch": 1.15,
+   "focus_x": 0.75,
+   "focus_y": 0.45,
+   "stamps": [
+    {
+     "text": "COOL",
+     "at": 0.1,
+     "size": 130,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "OR CURSED?",
+     "at": 0.8,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  }
+ ]
+}

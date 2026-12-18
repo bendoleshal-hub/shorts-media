@@ -876,6 +876,72 @@
    "first_frame_ok": true,
    "buffer_post": null,
    "status": "sent to Ben for manual upload; ex1502-seapig rejected (black background failed the dark-frame check)"
+  },
+  {
+   "date": "2026-12-18",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 6,
+   "first_frame_ok": true,
+   "run": "morning",
+   "slug": "It_Didnt_Eat_For_Five_Years",
+   "title": "It didn't eat for 5 years 😳 #shorts",
+   "series": "DEEP SEA WEIRDOS #5",
+   "format": "fact",
+   "topic": "giant isopod: Toba Aquarium individual refused food 1,868 days, roly-poly relative, gorges until it can barely move",
+   "hook": "This animal went five years without eating.",
+   "hook_text": [
+    "IT DIDN'T EAT",
+    "FOR 5 YEARS"
+   ],
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 21.3,
+   "clips": [
+    "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod (19.4, 24, 27.2, 35.6, 37.5, 41.8, 44, 46.4 s; 720p; cut at ~30.5 s, burned-in text after ~50 s)",
+    "ia:noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov18-media-dive11-isopod (14.8 s; 720p)"
+   ],
+   "scorecard": {
+    "idea": 18,
+    "hook_type": "bold claim",
+    "media_mix": "footage 9 shots from 2 NOAA clips",
+    "gates": "check.py PASS (WARN: 720p sources at 655-720 effective lines); frame grid every 1.2 s checked; spectrogram clean"
+   },
+   "buffer_post": "6b25007e1e51c07e7f3b1e3d",
+   "status": "scheduled 2026-12-21T09:30:00-05:00 (next slot under the 1/day cap)"
+  },
+  {
+   "date": "2026-12-18",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 6,
+   "first_frame_ok": true,
+   "run": "manual-sound",
+   "slug": "This_Fish_Has_A_Fishing_Rod_SOUND",
+   "title": "This fish has a fishing rod 🎣 #shorts",
+   "format": "sound",
+   "topic": "goosefish / anglerfish: lure on modified fin spine, inward needle teeth, eats seabirds, walks on fins",
+   "hook_text": [
+    "THIS FISH HAS",
+    "A FISHING ROD"
+   ],
+   "duration": 17.6,
+   "clips": [
+    "ia:noaa-oe-video-schaefers-anglerfish (15.4, 20, 34.5 s; 720p)",
+    "ia:noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov2-media-dive02-goosefish (44 s; 720p)",
+    "ia:noaa-oe-video-video-shorts-ex1711-goosefish1 (15, 20.2 s; 1080p)"
+   ],
+   "sound": "Heartburn (Chaos Controlled + Reverb) - Ben Briggs & Lythero (backups: Numbers - TEMPOREX; Forget - Pogo)",
+   "sound_source": "clipmusic.ai YouTube Shorts chart, Dec 11-18 2026, updated Dec 18",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload; hook text is drawn as stamps (at -1.0) below the fish so it doesn't cover the lure"
   }
  ]
 }

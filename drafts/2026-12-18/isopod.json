@@ -1,0 +1,460 @@
+{
+ "slug": "It_Didnt_Eat_For_Five_Years",
+ "series_tag": "DEEP SEA WEIRDOS #5",
+ "line_gap": 0.12,
+ "title": "It didn't eat for 5 years 😳 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nA giant isopod at Japan's Toba Aquarium refused food for 1,868 days in a row before it died in 2014. In the wild, giant isopods gorge on big meals until they can barely move. (Footage shows wild giant isopods.) Cute or creepy? One word.",
+ "hashtags": [
+  "#shorts",
+  "#giantisopod",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "NPR, Krulwich Wonders (Feb 22, 2014: 'Giant Isopod No. 1' at Toba Aquarium ate nothing for 1,868 consecutive days, pushed food away, almost a foot long, found dead Feb 14, 2014); Natural History Museum, London, 'Giant isopods' (relatives of woodlice; 14 legs; reportedly survived five years without food); Aquarium of the Pacific, 'Giant Isopod' (related to the pillbug or roly-poly; gorge to the point of compromising their locomotive ability; 170-2,140 m / 550-7,020 ft deep)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 23,
+ "hook_text": [
+  "IT DIDN'T EAT",
+  "FOR 5 YEARS"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "FIVE",
+  "YEARS",
+  "FOOD",
+  "PUSHED",
+  "GIANT",
+  "ROLY-POLY",
+  "FOOT",
+  "STUFF",
+  "CUTE",
+  "CREEPY"
+ ],
+ "segments": [
+  {
+   "narration": "This animal went five years without eating.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-18/gi_l0.mp3",
+   "words": [
+    [
+     "This",
+     0.0,
+     0.24
+    ],
+    [
+     "animal",
+     0.32,
+     0.72
+    ],
+    [
+     "went",
+     0.8,
+     1.04
+    ],
+    [
+     "five",
+     1.28,
+     1.6
+    ],
+    [
+     "years",
+     1.84,
+     2.24
+    ],
+    [
+     "without",
+     2.44,
+     2.64
+    ],
+    [
+     "eating.",
+     2.72,
+     3.36
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+   "start": 44.0,
+   "punch": 1.1,
+   "focus_x": 0.68,
+   "focus_y": 0.5,
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+     "start": 44.0,
+     "punch": 1.1,
+     "focus_x": 0.68,
+     "focus_y": 0.5,
+     "dur": 1.8
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+     "start": 19.4,
+     "punch": 1.0,
+     "focus_x": 0.56,
+     "focus_y": 0.5
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "narration": "Its keepers kept offering food. It just pushed it away.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-18/gi_l1.mp3",
+   "words": [
+    [
+     "Its",
+     0.0,
+     0.24
+    ],
+    [
+     "keepers",
+     0.32,
+     0.72
+    ],
+    [
+     "kept",
+     0.8,
+     1.04
+    ],
+    [
+     "offering",
+     1.12,
+     1.52
+    ],
+    [
+     "food.",
+     1.68,
+     2.32
+    ],
+    [
+     "It",
+     2.56,
+     2.64
+    ],
+    [
+     "just",
+     2.72,
+     2.88
+    ],
+    [
+     "pushed",
+     2.96,
+     3.2
+    ],
+    [
+     "it",
+     3.24,
+     3.28
+    ],
+    [
+     "away.",
+     3.36,
+     4.08
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+   "start": 35.6,
+   "punch": 1.0,
+   "focus_x": 0.85,
+   "focus_y": 0.5,
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+     "start": 35.6,
+     "punch": 1.0,
+     "focus_x": 0.85,
+     "focus_y": 0.5,
+     "dur": 2.4
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+     "start": 24.0,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5
+    }
+   ],
+   "stamps": [
+    {
+     "text": "1,868 DAYS",
+     "at": 2.6,
+     "size": 120,
+     "color": "yellow",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "narration": "It's a giant cousin of the roly-poly, and it was almost a foot long.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-18/gi_l2.mp3",
+   "words": [
+    [
+     "It's",
+     0.0,
+     0.2
+    ],
+    [
+     "a",
+     0.24,
+     0.32
+    ],
+    [
+     "giant",
+     0.4,
+     0.8
+    ],
+    [
+     "cousin",
+     0.88,
+     1.28
+    ],
+    [
+     "of",
+     1.32,
+     1.36
+    ],
+    [
+     "the",
+     1.44,
+     1.52
+    ],
+    [
+     "roly-poly,",
+     1.6,
+     2.72
+    ],
+    [
+     "and",
+     2.76,
+     2.8
+    ],
+    [
+     "it",
+     2.88,
+     2.92
+    ],
+    [
+     "was",
+     2.96,
+     3.2
+    ],
+    [
+     "almost",
+     3.28,
+     3.6
+    ],
+    [
+     "a",
+     3.68,
+     3.84
+    ],
+    [
+     "foot",
+     4.0,
+     4.24
+    ],
+    [
+     "long.",
+     4.4,
+     5.2
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+   "start": 41.8,
+   "punch": 1.0,
+   "focus_x": 0.74,
+   "focus_y": 0.5,
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+     "start": 41.8,
+     "punch": 1.0,
+     "focus_x": 0.74,
+     "focus_y": 0.5,
+     "dur": 2.7
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+     "start": 27.2,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5
+    }
+   ],
+   "stamps": [
+    {
+     "text": "ALMOST 1 FOOT",
+     "at": 3.3,
+     "size": 110,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "narration": "But when wild ones find a big meal, they stuff themselves until they can barely move.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-18/gi_l3.mp3",
+   "words": [
+    [
+     "But",
+     0.0,
+     0.16
+    ],
+    [
+     "when",
+     0.24,
+     0.32
+    ],
+    [
+     "wild",
+     0.48,
+     0.72
+    ],
+    [
+     "ones",
+     0.8,
+     1.04
+    ],
+    [
+     "find",
+     1.12,
+     1.28
+    ],
+    [
+     "a",
+     1.4,
+     1.52
+    ],
+    [
+     "big",
+     1.64,
+     1.76
+    ],
+    [
+     "meal,",
+     1.84,
+     2.48
+    ],
+    [
+     "they",
+     2.6,
+     2.72
+    ],
+    [
+     "stuff",
+     2.88,
+     3.2
+    ],
+    [
+     "themselves",
+     3.24,
+     3.76
+    ],
+    [
+     "until",
+     3.84,
+     4.08
+    ],
+    [
+     "they",
+     4.16,
+     4.24
+    ],
+    [
+     "can",
+     4.36,
+     4.48
+    ],
+    [
+     "barely",
+     4.56,
+     4.88
+    ],
+    [
+     "move.",
+     5.12,
+     5.92
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov18-media-dive11-isopod",
+   "start": 14.8,
+   "punch": 1.1,
+   "focus_x": 0.54,
+   "focus_y": 0.8,
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-okeanos-explorations-ex1907-dailyupdates-nov18-media-dive11-isopod",
+     "start": 14.8,
+     "punch": 1.1,
+     "focus_x": 0.54,
+     "focus_y": 0.8,
+     "dur": 2.6
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+     "start": 46.4,
+     "punch": 1.0,
+     "focus_x": 0.74,
+     "focus_y": 0.5
+    }
+   ],
+   "stamps": [
+    {
+     "text": "TOO FULL TO MOVE",
+     "at": 4.5,
+     "size": 96,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "narration": "Cute or creepy? One word.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-18/gi_l4.mp3",
+   "words": [
+    [
+     "Cute",
+     0.0,
+     0.48
+    ],
+    [
+     "or",
+     0.72,
+     0.96
+    ],
+    [
+     "creepy?",
+     1.2,
+     2.0
+    ],
+    [
+     "One",
+     2.24,
+     2.4
+    ],
+    [
+     "word.",
+     2.48,
+     3.12
+    ]
+   ],
+   "clip": "ia:noaa-oe-video-video-playlist-ex1711-giant-isopod",
+   "start": 37.5,
+   "punch": 1.0,
+   "focus_x": 0.9,
+   "focus_y": 0.5
+  }
+ ],
+ "scorecard": {
+  "idea": 18,
+  "hook_type": "bold claim",
+  "media_mix": "footage 9 shots from 2 NOAA clips"
+ },
+ "name_card": {
+  "name": "GIANT ISOPOD",
+  "lines": [
+   "Related to pill bugs",
+   "550 to 7,000 ft deep"
+  ]
+ }
+}
