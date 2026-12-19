@@ -145,18 +145,20 @@ def render(spec_path, out_dir):
                     pin = (["-loop", "1", "-framerate", str(FPS), "-t", str(d_ + .5), "-i", src["path"]] if img else
                            ["-ss", str(float(sh.get("start", src.get("clip_start", 0)))), "-t", str(d_ * float(sh.get("speed", 1)) + .5), "-i", src["path"]])
                     pu = float(sh.get("punch", 1)); fx = sh.get("focus_x", .5); fy = sh.get("focus_y", .5)
-                    zz = float(sh.get("zoom", .2 if img else .1)); nfr = max(1, int(d_ * FPS))
+                    zz = float(sh.get("zoom", .2 if img else .1))
+                    # ffmpeg's crop evaluates w/h only once, so a zoom written there never moves. Crop at the base framing here;
+                    # the overlay pass applies the push-in per shot (sh["_z"]).
                     vf_ = (f"setpts=PTS/{float(sh.get('speed', 1))},fps={FPS},tpad=stop_mode=clone:stop_duration={d_ + 1:.2f},"
-                           f"scale={int(W * pu * (1 + zz))}:{int(H * pu * (1 + zz))}:force_original_aspect_ratio=increase:flags=lanczos,"
-                           f"crop=w='{W}*(1+{zz}-{zz}*min(n/{nfr},1))':h='{H}*(1+{zz}-{zz}*min(n/{nfr},1))':"
-                           f"x='(in_w-out_w)*{fx}':y='(in_h-out_h)*{fy}',scale={W}:{H}:flags=bicubic,setsar=1,format=yuv420p")
+                           f"scale={int(W * pu)}:{int(H * pu)}:force_original_aspect_ratio=increase:flags=lanczos,"
+                           f"crop={W}:{H}:(in_w-{W})*{fx}:(in_h-{H})*{fy},setsar=1,format=yuv420p")
+                    sh["_z"] = zz
                     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *pin, "-an", "-vf", vf_, "-t", f"{d_:.3f}", "-r", str(FPS),
                                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", po], check=True)
                     parts.append(po)
                 pl = os.path.join(work, f"shots_{b['idx']}.txt")
                 open(pl, "w").write("".join(f"file '{x}'\n" for x in parts))
                 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", pl, "-c", "copy", out], check=True)
-                b["zoom"] = 0  # motion already baked into each shot
+                b["zoom"] = 0  # shots carry their own push-in, applied in the overlay pass
                 L.write(f"file '{out}'\n"); continue
             is_img = b["path"].lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
             inp = (["-loop", "1", "-framerate", str(FPS), "-t", str(b["dur"] + .5), "-i", b["path"]] if is_img else
@@ -193,6 +195,12 @@ def render(spec_path, out_dir):
         b = next(x for x in beats[::-1] if gt >= x["start"]); t = gt - b["start"]
         arr = np.frombuffer(raw, np.uint8).reshape(H, W, 3)
         z = 1 + float(b.get("zoom", .12)) * clamp(t / b["dur"], 0, 1)
+        if b.get("shots"):
+            ts_ = 0.0
+            for sh in b["shots"]:
+                if t < ts_ + sh["_d"] or sh is b["shots"][-1]:
+                    z = 1 + sh["_z"] * clamp((t - ts_) / sh["_d"], 0, 1); break
+                ts_ += sh["_d"]
         if z > 1.002:
             cw, ch = int(W / z), int(H / z); x0, y0 = (W - cw) // 2, (H - ch) // 2
             arr = np.asarray(Image.fromarray(arr).crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.BILINEAR))
@@ -266,7 +274,7 @@ def render(spec_path, out_dir):
                 ft2 = font(44); tw2 = d.textlength(nc["name"], font=ft2)
                 d.rounded_rectangle([W / 2 - tw2 / 2 - 24, 124, W / 2 + tw2 / 2 + 24, 184], radius=22, fill=(16, 24, 48), outline=(0, 190, 210), width=3)
                 d.text((W / 2, 154), nc["name"], font=ft2, fill=WHITE, anchor="mm")
-        if spec.get("series_tag") and not ranking:  # channel identity badge, on screen the whole video
+        if spec.get("series_tag") and not ranking and role != "hook":  # channel identity badge, on screen the whole video
             ft = font(50); tag = spec["series_tag"]; tw = d.textlength(tag, font=ft)
             d.rounded_rectangle([W / 2 - tw / 2 - 30, 36, W / 2 + tw / 2 + 30, 114], radius=26, fill=(0, 190, 210), outline=INK, width=4)
             d.text((W / 2, 75), tag, font=ft, fill=INK, anchor="mm")
@@ -333,7 +341,8 @@ def render(spec_path, out_dir):
 def credit_short(m):
     import html as _h
     a = _h.unescape(m.get("artist") or "")
-    for org in ("NASA", "USGS", "NOAA", "ESA", "National Park Service", "NPS", "U.S. Space Force", "U.S. Navy", "U.S. Air Force", "FEMA"):
+    if "Oceanic and Atmo" in a: a = "NOAA Ocean Exploration"
+    for org in ("NASA", "USGS", "NOAA Ocean Exploration", "NOAA", "ESA", "National Park Service", "NPS", "U.S. Space Force", "U.S. Navy", "U.S. Air Force", "FEMA"):
         if org in a: a = org; break
     lic = m.get("license", "")
     return f"{a[:40]} / {lic}" if a else lic

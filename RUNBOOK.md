@@ -38,6 +38,25 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 - Vary hooks, voices (see Voice rules), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
+## OPENING RULES (2026-12-19, Ben asked why nothing has gone viral, then "so fix it". Overrides everything below where they conflict)
+Diagnosis: 42.5 % stayed to watch; most Shorts stall at ~500-750 views (the first test audience). The first 2 seconds are the job.
+1. **The claim must be VISIBLE.** The hook states something the viewer can see happening in that same shot ("This fish flies
+   underwater" over flapping fins), not a label, a category or a negation ("isn't actually a shark"). Pick footage first, then
+   write the hook from what it shows. If no clip shows the claim, pick another animal.
+2. **Motion in the first second.** Open mid-action (turning, flapping, striking, fleeing). Never open on a still animal unless
+   nothing else exists; then use three shots in the hook line, ~1.1 s each, `zoom` .18.
+3. **Two or three shots in the hook line**, each bright and instantly readable as a creature. No dark/abstract shape first.
+4. **No clutter during the hook:** the renderer hides the series badge until line 2. Keep it that way.
+5. **Opening strip check (required):** `ffmpeg -t 3.2 -i out.mp4 -vf "fps=3.2,scale=240:-1,tile=10x1" -frames:v 1 open.jpg`, Read it.
+   FAIL if neighbouring frames look identical, anything is blurry, or the animal leaves the frame. Also check the WHOLE
+   video every 1.2 s for NOAA title/end cards (one slipped through in siphonophore at ~17 s).
+6. Score 3 hooks per video on: visible? surprising? understood by a 13-year-old with no context? Keep the best.
+- Renderer bug fixed 2026-12-19: the push-in on `shots` never moved (ffmpeg crop size is evaluated once), so still animals
+  looked frozen. It is now applied in the overlay pass; per-shot `zoom` (default .1) works.
+- Posting cap evidence fits 1 Buffer post per ROLLING 24 h: space every slot >= 24 h 15 min after the previous one.
+- **Decision rule:** judge the deep-sea lane after 10 posts on stayed-to-watch; if it isn't beating 55 % (Flamingos), propose a
+  new lane to Ben. Do not change lanes before that.
+
 ## CHANNEL IDENTITY: "DEEP SEA WEIRDOS" (2026-12-16, Ben: "aim on one topic, shorten the scripts, more visually engaging, fun to watch". READ FIRST. Overrides every section below where they conflict)
 **Why this lane.** Studio data (Ben's screenshots 2026-12-16): people who get past second 3 watch 64-70% of a
 Short, but 45-64% swipe in the first second and every Short has a cliff at ~3-4 s, exactly where our scripts used to
