@@ -1,0 +1,200 @@
+{
+ "slug": "This_Fish_Slimes_Sharks_SOUND",
+ "sound_pairing": true,
+ "title": "This fish slimes sharks 🤢 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nWhen something bites a hagfish, slime fills the attacker's mouth and gills in less than half a second, and even sharks have been filmed backing off. Then the hagfish ties itself in a knot to wipe the slime off. (The shark shown is a bluntnose sixgill, filmed separately.) Gross or genius? One word.",
+ "hashtags": [
+  "#shorts",
+  "#hagfish",
+  "#slime",
+  "#deepsea",
+  "#ocean"
+ ],
+ "category": "15",
+ "sources": "National Geographic (Ed Yong, Oct 27, 2011: filmed predators including sharks; in less than half a second the predator's mouth and gills are filled with slime; lacks backbone and jaws); National Geographic (Mar 10, 2017: four cups of slime in a fraction of a second; only animals with a cranium but no spinal column); Natural History Museum, London, 'Hagfishes' (slides a knot from head to tail to wipe off the slime; can survive several months without a meal); KQED Deep Look (Jan 24, 2023: boneless, jawless; ties itself in knots to slide slime off); Smithsonian Magazine (Oct 17, 2012: can go months without food)",
+ "segments": [
+  {
+   "narration": "",
+   "dur": 2.8,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 34.0,
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "punch": 1.0,
+   "focus_x": 0.383,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "THIS FISH",
+     "at": -1.0,
+     "size": 110,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "SLIMES SHARKS",
+     "at": -1.0,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "narration": "",
+   "dur": 2.7,
+   "clip": "ia:noaa-oe-video-video-shorts-ex2206-shark",
+   "start": 43.9,
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "punch": 1.0,
+   "focus_x": 0.208,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "IT CLOGS THE GILLS",
+     "at": 0.1,
+     "size": 92,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "IN HALF A SECOND",
+     "at": 0.8,
+     "size": 100,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 2.7,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 28.2,
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "4 CUPS OF SLIME",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 430
+    },
+    {
+     "text": "IN A SPLIT SECOND",
+     "at": 0.8,
+     "size": 96,
+     "color": "yellow",
+     "y": 580
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 2.8,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 13.0,
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "punch": 1.0,
+   "focus_x": 0.646,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "THEN IT TIES A KNOT",
+     "at": 0.1,
+     "size": 88,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "TO WIPE IT OFF",
+     "at": 0.8,
+     "size": 110,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 2.6,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 21.6,
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "IT HAS NO JAW",
+     "at": 0.1,
+     "size": 110,
+     "color": "white",
+     "y": 430
+    },
+    {
+     "text": "AND NO SPINE",
+     "at": 0.8,
+     "size": 120,
+     "color": "yellow",
+     "y": 580
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 2.5,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 15.9,
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "punch": 1.0,
+   "focus_x": 0.675,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "IT CAN GO MONTHS",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 430
+    },
+    {
+     "text": "WITHOUT FOOD",
+     "at": 0.8,
+     "size": 115,
+     "color": "yellow",
+     "y": 580
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "dur": 2.4,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 30.2,
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "punch": 1.0,
+   "focus_x": 0.471,
+   "focus_y": 0.5,
+   "stamps": [
+    {
+     "text": "GROSS",
+     "at": 0.1,
+     "size": 130,
+     "color": "white",
+     "y": 430
+    },
+    {
+     "text": "OR GENIUS?",
+     "at": 0.8,
+     "size": 120,
+     "color": "yellow",
+     "y": 580
+    }
+   ]
+  }
+ ]
+}

@@ -774,7 +774,7 @@
     "gates": "check.py PASS; frame grid checked"
    },
    "buffer_post": "6b235d1ab22d0a9fb2456075",
-   "status": "scheduled 2026-12-17T08:45:00-05:00 | 2026-12-16 late: re-rendered with name card + quality gate (720p clips capped at 1.1x zoom, soft shots replaced); Buffer asset replaced, same slot."
+   "status": "scheduled 2026-12-17T08:45:00-05:00 | 2026-12-16 late: re-rendered with name card + quality gate (720p clips capped at 1.1x zoom, soft shots replaced); Buffer asset replaced, same slot. | sent 2026-12-17T08:45 ET; 1 view at ~25 h."
   },
   {
    "date": "2026-12-16",
@@ -810,7 +810,7 @@
     "gates": "check.py PASS; frame grid checked"
    },
    "buffer_post": "6b235d1bdf101201b0cf663e",
-   "status": "scheduled 2026-12-18T08:45:00-05:00 | 2026-12-16 late: re-rendered with name card + quality gate (720p clips capped at 1.1x zoom, soft shots replaced); Buffer asset replaced, same slot."
+   "status": "scheduled 2026-12-18T08:45:00-05:00 | 2026-12-16 late: re-rendered with name card + quality gate (720p clips capped at 1.1x zoom, soft shots replaced); Buffer asset replaced, same slot. | 2026-12-18 FAILED (daily posting limit, <24 h after previous post); rescheduled 2026-12-19 to 2026-12-22T09:45:00-05:00."
   },
   {
    "date": "2026-12-17",
@@ -942,6 +942,41 @@
    "sound_source": "clipmusic.ai YouTube Shorts chart, Dec 11-18 2026, updated Dec 18",
    "buffer_post": null,
    "status": "sent to Ben for manual upload; hook text is drawn as stamps (at -1.0) below the fish so it doesn't cover the lure"
+  },
+  {
+   "date": "2026-12-19",
+   "run": "manual-sound",
+   "slug": "This_Fish_Slimes_Sharks_SOUND",
+   "title": "This fish slimes sharks 🤢 #shorts",
+   "format": "sound",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "topic": "hagfish: slime clogs gills of sharks, four cups in a split second, knots itself clean, no jaw or spine, months without food",
+   "hook_text": [
+    "THIS FISH",
+    "SLIMES SHARKS"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 4,
+   "duration": 18.5,
+   "clips": [
+    "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish (13, 15.9, 21.6, 28.2, 30.2, 34 s; 720p; caption 0-4 s, end card ~47 s)",
+    "ia:noaa-oe-video-video-shorts-ex2206-shark (43.9 s; 1080p)"
+   ],
+   "first_frame_ok": true,
+   "scorecard": {
+    "idea": 18,
+    "hook_type": "bold claim",
+    "media_mix": "footage 7 shots from 2 NOAA clips",
+    "gates": "check.py PASS (WARN: 720p at 720 effective lines); frame grid every 1.2 s checked"
+   },
+   "sound": "Forget - Pogo (backups: Numbers - TEMPOREX; Heartburn (Chaos Controlled + Reverb) - Ben Briggs & Lythero)",
+   "sound_source": "clipmusic.ai YouTube Shorts chart, Dec 12-19 2026, updated Dec 19 04:45 UTC",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload"
   }
  ]
 }

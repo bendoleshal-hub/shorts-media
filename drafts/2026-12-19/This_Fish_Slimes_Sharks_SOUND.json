@@ -1,0 +1,66 @@
+{
+ "slug": "This_Fish_Slimes_Sharks_SOUND",
+ "title": "This fish slimes sharks 🤢 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nWhen something bites a hagfish, slime fills the attacker's mouth and gills in less than half a second, and even sharks have been filmed backing off. Then the hagfish ties itself in a knot to wipe the slime off. (The shark shown is a bluntnose sixgill, filmed separately.) Gross or genius? One word.\n\nFootage:\n- Hagfish (West Coast Exploration 2023) and Bluntnose Sixgill Shark (Voyage to the Ridge 2022) - NOAA Ocean Exploration, Public domain (Internet Archive)\nFacts: National Geographic (Ed Yong, Oct 27, 2011: filmed predators including sharks; in less than half a second the predator's mouth and gills are filled with slime; lacks backbone and jaws); National Geographic (Mar 10, 2017: four cups of slime in a fraction of a second; only animals with a cranium but no spinal column); Natural History Museum, London, 'Hagfishes' (slides a knot from head to tail to wipe off the slime; can survive several months without a meal); KQED Deep Look (Jan 24, 2023: boneless, jawless; ties itself in knots to slide slime off); Smithsonian Magazine (Oct 17, 2012: can go months without food)\nNOAA does not endorse this video.\n\n#shorts #hagfish #slime #deepsea #ocean",
+ "duration": 18.5,
+ "file": "/tmp/out/This_Fish_Slimes_Sharks_SOUND.mp4",
+ "category": "15",
+ "source_quality": [
+  {
+   "seg": 0,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 34.0,
+   "punch": 1.0,
+   "height": 720
+  },
+  {
+   "seg": 1,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-video-shorts-ex2206-shark",
+   "start": 43.9,
+   "punch": 1.0,
+   "height": 1080
+  },
+  {
+   "seg": 2,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 28.2,
+   "punch": 1.0,
+   "height": 720
+  },
+  {
+   "seg": 3,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 13.0,
+   "punch": 1.0,
+   "height": 720
+  },
+  {
+   "seg": 4,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 21.6,
+   "punch": 1.0,
+   "height": 720
+  },
+  {
+   "seg": 5,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 15.9,
+   "punch": 1.0,
+   "height": 720
+  },
+  {
+   "seg": 6,
+   "shot": 0,
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive09-hagfish",
+   "start": 30.2,
+   "punch": 1.0,
+   "height": 720
+  }
+ ]
+}
