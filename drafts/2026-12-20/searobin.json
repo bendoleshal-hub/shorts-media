@@ -1,0 +1,475 @@
+{
+ "slug": "This_Fish_Has_Legs",
+ "series_tag": "DEEP SEA WEIRDOS #6",
+ "line_gap": 0.12,
+ "title": "This fish has legs 🦵 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nThe armored searobin walks along the seafloor on stiff fin rays that work like legs. Its branched whiskers have taste buds, and spiny bony plates cover its whole body. Fish or dragon? One word.",
+ "hashtags": [
+  "#shorts",
+  "#searobin",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "NOAA Ocean Exploration, 2017 American Samoa daily update, Feb 17 (uses thickened, stiff fin rays to walk along the bottom; branched barbels have taste buds and are used to sense food; horn-like projections on each side of the snout; four rows of bony plates, each with a spine); NOAA National Marine Sanctuaries, 'Armored searobin in National Marine Sanctuary of American Samoa'; FishBase, family Peristediidae (46 species; body entirely encased in heavy spine-bearing plates; lower two pectoral rays free and enlarged; deep water in the tropics of all oceans); Wikipedia, Peristediinae (about 45 species; typically deeper than 180 m / 590 ft)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 23,
+ "hook_text": [
+  "THIS FISH",
+  "HAS LEGS"
+ ],
+ "hook_big_line": 1,
+ "highlight": [
+  "LEGS",
+  "FIN",
+  "WALKS",
+  "TASTE",
+  "BUDS",
+  "SPIKY",
+  "ARMOR",
+  "TWO",
+  "HORNS",
+  "DRAGON"
+ ],
+ "segments": [
+  {
+   "clip": "ia:noaa-oe-video-video-playlist-ex1702-searobin",
+   "start": 18.6,
+   "punch": 1.0,
+   "focus_x": 0.573,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "narration": "This fish has legs.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-20/sr_l0.mp3",
+   "words": [
+    [
+     "This",
+     0,
+     0.32
+    ],
+    [
+     "fish",
+     0.4,
+     0.72
+    ],
+    [
+     "has",
+     0.8,
+     1.04
+    ],
+    [
+     "legs.",
+     1.12,
+     1.92
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1702-searobin",
+     "start": 18.6,
+     "punch": 1.0,
+     "focus_x": 0.573,
+     "focus_y": 0.5,
+     "zoom": 0.12,
+     "dur": 1.15
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+     "start": 11.4,
+     "punch": 1.0,
+     "focus_x": 0.558,
+     "focus_y": 0.5,
+     "zoom": 0.12
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+   "start": 25.0,
+   "punch": 1.1,
+   "focus_x": 0.556,
+   "focus_y": 0,
+   "zoom": 0.1,
+   "narration": "They're actually stiff bits of fin, and it walks around on them.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-20/sr_l1.mp3",
+   "words": [
+    [
+     "They're",
+     0,
+     0.24
+    ],
+    [
+     "actually",
+     0.32,
+     0.64
+    ],
+    [
+     "stiff",
+     0.8,
+     1.12
+    ],
+    [
+     "bits",
+     1.2,
+     1.44
+    ],
+    [
+     "of",
+     1.52,
+     1.6
+    ],
+    [
+     "fin,",
+     1.76,
+     2.4
+    ],
+    [
+     "and",
+     2.48,
+     2.56
+    ],
+    [
+     "it",
+     2.64,
+     2.72
+    ],
+    [
+     "walks",
+     2.84,
+     3.04
+    ],
+    [
+     "around",
+     3.24,
+     3.44
+    ],
+    [
+     "on",
+     3.52,
+     3.6
+    ],
+    [
+     "them.",
+     3.72,
+     4.16
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+     "start": 25.0,
+     "punch": 1.1,
+     "focus_x": 0.556,
+     "focus_y": 0,
+     "zoom": 0.1,
+     "dur": 2.1
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1502-searobin",
+     "start": 39.0,
+     "punch": 1.0,
+     "focus_x": 0.646,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+   "start": 16.6,
+   "punch": 1.15,
+   "focus_x": 0.362,
+   "focus_y": 1,
+   "zoom": 0.1,
+   "narration": "Its beard has taste buds, to find food on the seafloor.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-20/sr_l2.mp3",
+   "words": [
+    [
+     "Its",
+     0,
+     0.24
+    ],
+    [
+     "beard",
+     0.32,
+     0.64
+    ],
+    [
+     "has",
+     0.72,
+     0.96
+    ],
+    [
+     "taste",
+     1,
+     1.28
+    ],
+    [
+     "buds,",
+     1.36,
+     2.08
+    ],
+    [
+     "to",
+     2.16,
+     2.24
+    ],
+    [
+     "find",
+     2.36,
+     2.48
+    ],
+    [
+     "food",
+     2.56,
+     2.8
+    ],
+    [
+     "on",
+     2.88,
+     2.96
+    ],
+    [
+     "the",
+     3,
+     3.04
+    ],
+    [
+     "seafloor.",
+     3.12,
+     3.84
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+     "start": 16.6,
+     "punch": 1.15,
+     "focus_x": 0.362,
+     "focus_y": 1,
+     "zoom": 0.1,
+     "dur": 2.0
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1502-searobin",
+     "start": 8.2,
+     "punch": 1.0,
+     "focus_x": 0.822,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ],
+   "stamps": [
+    {
+     "text": "TASTE BUDS",
+     "at": 1.0,
+     "size": 110,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+   "start": 8.2,
+   "punch": 1.1,
+   "focus_x": 0.388,
+   "focus_y": 0,
+   "zoom": 0.1,
+   "narration": "Its whole body is wrapped in spiky armor.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-20/sr_l3.mp3",
+   "words": [
+    [
+     "Its",
+     0,
+     0.24
+    ],
+    [
+     "whole",
+     0.32,
+     0.56
+    ],
+    [
+     "body",
+     0.72,
+     1.12
+    ],
+    [
+     "is",
+     1.2,
+     1.36
+    ],
+    [
+     "wrapped",
+     1.44,
+     1.76
+    ],
+    [
+     "in",
+     1.84,
+     1.92
+    ],
+    [
+     "spiky",
+     2.08,
+     2.56
+    ],
+    [
+     "armor.",
+     2.72,
+     3.36
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+     "start": 8.2,
+     "punch": 1.1,
+     "focus_x": 0.388,
+     "focus_y": 0,
+     "zoom": 0.1,
+     "dur": 1.8
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+     "start": 29.4,
+     "punch": 1.1,
+     "focus_x": 0.837,
+     "focus_y": 0,
+     "zoom": 0.1
+    }
+   ],
+   "stamps": [
+    {
+     "text": "SPIKY ARMOR",
+     "at": 2.0,
+     "size": 110,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-playlist-ex1702-searobin",
+   "start": 20.2,
+   "punch": 1.0,
+   "focus_x": 0.792,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "And its nose has two horns.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-20/sr_l4.mp3",
+   "words": [
+    [
+     "And",
+     0,
+     0.16
+    ],
+    [
+     "its",
+     0.28,
+     0.4
+    ],
+    [
+     "nose",
+     0.48,
+     0.88
+    ],
+    [
+     "has",
+     0.96,
+     1.28
+    ],
+    [
+     "two",
+     1.4,
+     1.52
+    ],
+    [
+     "horns.",
+     1.6,
+     2.5
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-ex1702-searobin",
+     "start": 20.2,
+     "punch": 1.0,
+     "focus_x": 0.792,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ],
+   "stamps": [
+    {
+     "text": "2 HORNS",
+     "at": 1.4,
+     "size": 130,
+     "color": "yellow",
+     "y": 1060
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+   "start": 13.0,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "narration": "Fish or dragon? One word.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-20/sr_l5.mp3",
+   "words": [
+    [
+     "Fish",
+     0,
+     0.48
+    ],
+    [
+     "or",
+     0.72,
+     0.88
+    ],
+    [
+     "dragon?",
+     1.04,
+     1.6
+    ],
+    [
+     "One",
+     2.08,
+     2.24
+    ],
+    [
+     "word.",
+     2.32,
+     2.96
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1907-searobin",
+     "start": 13.0,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5,
+     "zoom": 0.12
+    }
+   ]
+  }
+ ],
+ "scorecard": {
+  "idea": 18,
+  "hook_type": "bold claim",
+  "media_mix": "footage 10 shots from 3 NOAA clips"
+ },
+ "name_card": {
+  "name": "ARMORED SEAROBIN",
+  "lines": [
+   "About 45 species",
+   "Usually below 590 ft"
+  ]
+ }
+}

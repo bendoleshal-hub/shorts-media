@@ -977,6 +977,77 @@
    "sound_source": "clipmusic.ai YouTube Shorts chart, Dec 12-19 2026, updated Dec 19 04:45 UTC",
    "buffer_post": null,
    "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-20",
+   "run": "morning",
+   "slug": "This_Fish_Has_Legs",
+   "title": "This fish has legs 🦵 #shorts",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "series_tag": "DEEP SEA WEIRDOS #6",
+   "topic": "armored searobin: walks on stiff fin rays, barbels with taste buds, spiny bony plates, two horns on snout",
+   "hook": "This fish has legs.",
+   "hook_text": [
+    "THIS FISH",
+    "HAS LEGS"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 4,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 18.3,
+   "clips": [
+    "ia:noaa-oe-video-video-shorts-ex1907-searobin (11.4, 13, 16.6, 8.2, 25, 29.4 s; 1080p; caption 1-3 s, dissolves ~10.7 and ~23 s, end card ~33 s)",
+    "ia:noaa-oe-video-video-playlist-ex1702-searobin (18.6, 20.2 s; 720p; title 0-5 s, URL text after ~35 s)",
+    "ia:noaa-oe-video-video-shorts-ex1502-searobin (8.2, 39 s; 720p; captions 1-6 s, end card ~49 s)"
+   ],
+   "first_frame_ok": true,
+   "scorecard": {
+    "idea": 18,
+    "hook_type": "bold claim",
+    "media_mix": "footage 10 shots from 3 NOAA clips",
+    "gates": "check.py PASS (WARN: 720p shots at 720 effective lines); opening strip and frame grid every 1.2 s checked; spectrogram clean"
+   },
+   "buffer_post": "6b27a48dc7a6e541bd2679c8",
+   "status": "scheduled 2026-12-23T10:00:00-05:00 (next slot under the 1/day cap)"
+  },
+  {
+   "date": "2026-12-20",
+   "run": "manual-sound",
+   "slug": "This_Ghost_Has_Eight_Arms_SOUND",
+   "title": "This ghost has eight arms 👻 #shorts",
+   "format": "sound",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "topic": "Casper octopus: no pigment, found 4,290 m down in 2016, never collected, still no scientific name",
+   "hook_text": [
+    "THIS GHOST",
+    "HAS 8 ARMS"
+   ],
+   "hook_type": "bold claim",
+   "title_words": 5,
+   "duration": 17.8,
+   "clips": [
+    "ia:noaa-oe-video-video-playlist-best-casper (4.6, 11.4, 16.6, 21.6, 26.8, 31.15, 37.5 s; 1080p; logo 0-3 s, URL text after ~36 s at centre bottom)"
+   ],
+   "first_frame_ok": true,
+   "scorecard": {
+    "idea": 17,
+    "hook_type": "bold claim",
+    "media_mix": "footage 7 shots from 1 NOAA clip (no other free Casper footage found)",
+    "gates": "check.py PASS; frame grid every 1.2 s checked"
+   },
+   "sound": "Forget - Pogo (backups: Numbers - TEMPOREX; Heartburn (Chaos Controlled + Reverb) - Ben Briggs & Lythero)",
+   "sound_source": "clipmusic.ai YouTube Shorts chart, Dec 13-20 2026, updated Dec 20 07:08 UTC (#1, up 5)",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload"
   }
  ]
 }
