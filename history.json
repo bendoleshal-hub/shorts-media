@@ -1048,6 +1048,77 @@
    "sound_source": "clipmusic.ai YouTube Shorts chart, Dec 13-20 2026, updated Dec 20 07:08 UTC (#1, up 5)",
    "buffer_post": null,
    "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-21",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "hook_type": "bold claim",
+   "first_frame_ok": true,
+   "run": "morning",
+   "slug": "This_Squid_Has_Sticky_Whips",
+   "title": "This squid has sticky whips 🦑 #shorts",
+   "format": "fact",
+   "series_tag": "DEEP SEA WEIRDOS #7",
+   "topic": "whiplash squid: sticky microscopic suckers, hangs head down, red is invisible at depth, flaps fins instead of jetting",
+   "hook": "This squid fishes with sticky whips.",
+   "hook_text": [
+    "THIS SQUID HAS",
+    "STICKY WHIPS"
+   ],
+   "title_words": 5,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 23.6,
+   "music_seed": 31,
+   "clips": [
+    "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid (9.6, 15.4, 19, 30.2, 33.5, 38.5, 53 s; 1080p; caption 1-5 s, dissolve ~28.5 s, end card ~56 s)",
+    "ia:noaa-oe-video-video-shorts-ex1903-squid (12.6, 21.6, 28.3, 34.6, 42.6 s; 720p; caption 1-3 s, dissolves ~16.8 and ~39 s, end card ~50 s)"
+   ],
+   "scorecard": {
+    "idea": 17,
+    "hook_type": "bold claim",
+    "media_mix": "footage 12 shots from 2 NOAA clips",
+    "gates": "check.py PASS (WARN: 720p shots at 720 effective lines); opening strip and frame grid every 1.2 s checked; spectrogram clean"
+   },
+   "buffer_post": "6b28f82f3d42667f066a6124",
+   "status": "scheduled 2026-12-24T10:15:00-05:00 (next slot under the 1/day cap)"
+  },
+  {
+   "date": "2026-12-21",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "hook_type": "bold claim",
+   "first_frame_ok": true,
+   "run": "manual-sound",
+   "slug": "This_Jellyfish_Hides_From_The_Sun_SOUND",
+   "title": "This jellyfish hides from the sun 🧛 #shorts",
+   "format": "sound",
+   "topic": "helmet jellyfish: light damages its pigment, goes deep when the sun is up, red belly hides glowing food, glows blue-green, may live ~30 years",
+   "hook_text": [
+    "THIS JELLYFISH IS",
+    "BASICALLY A VAMPIRE"
+   ],
+   "title_words": 6,
+   "duration": 16.8,
+   "clips": [
+    "ia:noaa-oe-video-video-shorts-ex1907-d4-jelly (5.4, 8.4, 10.55, 12.65, 16.35, 18.7, 20.75 s; 1080p; caption 0.5-3.6 s, dissolves ~15 and ~23 s, end card ~27 s)"
+   ],
+   "scorecard": {
+    "idea": 17,
+    "hook_type": "bold claim",
+    "media_mix": "footage 7 shots from 1 NOAA clip (the other helmet-jelly clips are 720p with a tiny subject)",
+    "gates": "check.py PASS; frame grid checked"
+   },
+   "sound": "Forget - Pogo (backups: Numbers - TEMPOREX; Heartburn (Chaos Controlled + Reverb) - Ben Briggs & Lythero)",
+   "sound_source": "clipmusic.ai YouTube Shorts chart, Dec 13-20 2026, updated Dec 20 18:27 UTC (#1, up 3)",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload"
   }
  ]
 }

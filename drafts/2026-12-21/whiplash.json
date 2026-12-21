@@ -1,0 +1,506 @@
+{
+ "slug": "This_Squid_Has_Sticky_Whips",
+ "series_tag": "DEEP SEA WEIRDOS #7",
+ "line_gap": 0.12,
+ "title": "This squid has sticky whips 🦑 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nThe whiplash squid hangs head down in the deep and lets its two sticky tentacles catch dinner, like living flypaper. Its bright red skin is close to invisible down there, because red light never reaches the deep ocean. Beautiful or creepy? One word.",
+ "hashtags": [
+  "#shorts",
+  "#squid",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "NOAA Ocean Exploration, 'Whiplash Squid: July 3, 2019' (1,310 m / 4,300 ft; feeds by extending its two long tentacles as it drifts) and 2021 Dive 03 squid video (microscopic, very sticky suckers); NOAA Ocean Exploration, 'Why are so many deep-sea animals red in color?' and 'How does depth affect the color of marine animals?' (red light effectively never reaches the deep ocean; red animals are essentially invisible); Discover Magazine (Dec 16, 2025: hover head down, tentacles held apart almost like fly paper); Wikipedia, Whip-lash squid (about 20 known species; seem to lack rapid jet propulsion and rely on large fins)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 31,
+ "hook_text": [
+  "THIS SQUID HAS",
+  "STICKY WHIPS"
+ ],
+ "hook_big_line": 1,
+ "name_card": {
+  "name": "WHIPLASH SQUID",
+  "lines": [
+   "Filmed over 3,000 ft down",
+   "About 20 known species"
+  ]
+ },
+ "highlight": [
+  "WHIPS",
+  "STICKY",
+  "MICROSCOPIC",
+  "FLYPAPER",
+  "HEAD",
+  "DOWN",
+  "STUCK",
+  "RED",
+  "INVISIBLE",
+  "FLAPS",
+  "CREEPY"
+ ],
+ "segments": [
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+   "start": 19.0,
+   "punch": 1.0,
+   "focus_x": 0.339,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "This squid fishes with sticky whips.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-21/ws_l0.mp3",
+   "words": [
+    [
+     "This",
+     0,
+     0.24
+    ],
+    [
+     "squid",
+     0.32,
+     0.64
+    ],
+    [
+     "fishes",
+     0.8,
+     1.2
+    ],
+    [
+     "with",
+     1.28,
+     1.44
+    ],
+    [
+     "sticky",
+     1.6,
+     1.92
+    ],
+    [
+     "whips.",
+     2,
+     2.72
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+     "start": 19.0,
+     "punch": 1.0,
+     "focus_x": 0.339,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 1.3
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+     "start": 33.5,
+     "punch": 1.0,
+     "focus_x": 0.281,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1903-squid",
+   "start": 42.6,
+   "punch": 1.0,
+   "focus_x": 0.383,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "They're covered in microscopic suckers, like living flypaper.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-21/ws_l1.mp3",
+   "words": [
+    [
+     "They're",
+     0,
+     0.24
+    ],
+    [
+     "covered",
+     0.44,
+     0.64
+    ],
+    [
+     "in",
+     0.72,
+     0.8
+    ],
+    [
+     "microscopic",
+     0.88,
+     1.68
+    ],
+    [
+     "suckers,",
+     1.84,
+     2.72
+    ],
+    [
+     "like",
+     2.84,
+     2.96
+    ],
+    [
+     "living",
+     3.12,
+     3.44
+    ],
+    [
+     "flypaper.",
+     3.52,
+     4.56
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1903-squid",
+     "start": 42.6,
+     "punch": 1.0,
+     "focus_x": 0.383,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 2.2
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+     "start": 9.6,
+     "punch": 1.0,
+     "focus_x": 0.427,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1903-squid",
+   "start": 34.6,
+   "punch": 1.0,
+   "focus_x": 0.295,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "It just hangs there, head down, until dinner gets stuck.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-21/ws_l2.mp3",
+   "words": [
+    [
+     "It",
+     0,
+     0.16
+    ],
+    [
+     "just",
+     0.28,
+     0.4
+    ],
+    [
+     "hangs",
+     0.56,
+     0.88
+    ],
+    [
+     "there,",
+     0.96,
+     1.6
+    ],
+    [
+     "head",
+     1.76,
+     1.92
+    ],
+    [
+     "down,",
+     2.12,
+     2.64
+    ],
+    [
+     "until",
+     2.8,
+     2.96
+    ],
+    [
+     "dinner",
+     3.04,
+     3.28
+    ],
+    [
+     "gets",
+     3.36,
+     3.6
+    ],
+    [
+     "stuck.",
+     3.68,
+     4.32
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1903-squid",
+     "start": 34.6,
+     "punch": 1.0,
+     "focus_x": 0.295,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 2.2
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1903-squid",
+     "start": 28.3,
+     "punch": 1.0,
+     "focus_x": 0.193,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+   "start": 38.5,
+   "punch": 1.0,
+   "focus_x": 0.288,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "And that bright red? In the deep sea, it's basically invisible.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-21/ws_l3.mp3",
+   "words": [
+    [
+     "And",
+     0,
+     0.16
+    ],
+    [
+     "that",
+     0.24,
+     0.32
+    ],
+    [
+     "bright",
+     0.4,
+     0.64
+    ],
+    [
+     "red?",
+     0.72,
+     1.36
+    ],
+    [
+     "In",
+     1.6,
+     1.68
+    ],
+    [
+     "the",
+     1.72,
+     1.76
+    ],
+    [
+     "deep",
+     1.84,
+     2.08
+    ],
+    [
+     "sea,",
+     2.16,
+     2.72
+    ],
+    [
+     "it's",
+     2.8,
+     3.04
+    ],
+    [
+     "basically",
+     3.16,
+     3.52
+    ],
+    [
+     "invisible.",
+     3.84,
+     4.48
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+     "start": 38.5,
+     "punch": 1.0,
+     "focus_x": 0.288,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 2.2
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1903-squid",
+     "start": 12.6,
+     "punch": 1.0,
+     "focus_x": 0.471,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NO RED LIGHT HERE",
+     "at": 1.6,
+     "size": 90,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1903-squid",
+   "start": 21.6,
+   "punch": 1.0,
+   "focus_x": 0.383,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "It doesn't seem to do fast jet escapes, either. It just flaps away.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-21/ws_l4.mp3",
+   "words": [
+    [
+     "It",
+     0,
+     0.16
+    ],
+    [
+     "doesn't",
+     0.28,
+     0.48
+    ],
+    [
+     "seem",
+     0.56,
+     0.72
+    ],
+    [
+     "to",
+     0.8,
+     0.88
+    ],
+    [
+     "do",
+     1,
+     1.12
+    ],
+    [
+     "fast",
+     1.28,
+     1.44
+    ],
+    [
+     "jet",
+     1.6,
+     1.76
+    ],
+    [
+     "escapes,",
+     1.88,
+     2.373
+    ],
+    [
+     "either.",
+     2.507,
+     2.88
+    ],
+    [
+     "It",
+     3.12,
+     3.28
+    ],
+    [
+     "just",
+     3.36,
+     3.68
+    ],
+    [
+     "flaps",
+     3.76,
+     4.08
+    ],
+    [
+     "away.",
+     4.16,
+     4.8
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1903-squid",
+     "start": 21.6,
+     "punch": 1.0,
+     "focus_x": 0.383,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 2.3
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+     "start": 15.4,
+     "punch": 1.1,
+     "focus_x": 0.402,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+   "start": 30.2,
+   "punch": 1.0,
+   "focus_x": 0.456,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "Beautiful or creepy? One word.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-21/ws_l5.mp3",
+   "words": [
+    [
+     "Beautiful",
+     0,
+     0.56
+    ],
+    [
+     "or",
+     0.88,
+     1.04
+    ],
+    [
+     "creepy?",
+     1.2,
+     2
+    ],
+    [
+     "One",
+     2.24,
+     2.4
+    ],
+    [
+     "word.",
+     2.48,
+     3.12
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+     "start": 30.2,
+     "punch": 1.0,
+     "focus_x": 0.456,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 1.6
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-ex1905-whiplash-squid",
+     "start": 53.0,
+     "punch": 1.0,
+     "focus_x": 0.324,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ]
+  }
+ ]
+}

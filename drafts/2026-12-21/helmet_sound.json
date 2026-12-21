@@ -1,0 +1,214 @@
+{
+ "slug": "This_Jellyfish_Hides_From_The_Sun_SOUND",
+ "sound_pairing": true,
+ "title": "This jellyfish hides from the sun 🧛 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nThe helmet jellyfish avoids sunlight like a vampire: light can damage the red pigment in its body. That red belly also hides the glow of the animals it eats. Vampire or alien? One word.",
+ "hashtags": [
+  "#shorts",
+  "#jellyfish",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "Woods Hole Oceanographic Institution, 'Helmet jellyfish' (red pigment is photo-sensitive, avoids sunlight, retreats to the twilight zone when the sun comes out, pigment disguises bioluminescent prey in its belly, bluish-green lights); NOAA Ocean Exploration, June 25, 2019 jelly log (light can degrade its porphyrin pigments; the red color most likely hides luminescent prey in its stomach); Animal Diversity Web, Periphylla periphylla (may live about 30 years)",
+ "segments": [
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-d4-jelly",
+   "start": 8.4,
+   "punch": 1.45,
+   "focus_x": 0.347,
+   "focus_y": 0,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "THIS JELLYFISH IS",
+     "at": -1.0,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "BASICALLY A VAMPIRE",
+     "at": -1.0,
+     "size": 84,
+     "color": "yellow",
+     "y": 1400
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-d4-jelly",
+   "start": 16.35,
+   "punch": 1.2,
+   "focus_x": 0.364,
+   "focus_y": 0.35,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "SUNLIGHT CAN",
+     "at": 0.1,
+     "size": 105,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "DAMAGE IT",
+     "at": 0.6,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-d4-jelly",
+   "start": 10.55,
+   "punch": 1.5,
+   "focus_x": 0.266,
+   "focus_y": 0.2,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "SO WHEN THE SUN'S UP",
+     "at": 0.1,
+     "size": 80,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "IT GOES DEEP",
+     "at": 0.6,
+     "size": 115,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-d4-jelly",
+   "start": 18.7,
+   "punch": 1.2,
+   "focus_x": 0.201,
+   "focus_y": 0.1,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "ITS RED BELLY",
+     "at": 0.1,
+     "size": 105,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "HIDES GLOWING FOOD",
+     "at": 0.6,
+     "size": 86,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-d4-jelly",
+   "start": 5.4,
+   "punch": 1.4,
+   "focus_x": 0.384,
+   "focus_y": 0,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "AND YES, IT GLOWS",
+     "at": 0.1,
+     "size": 92,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "BLUE-GREEN",
+     "at": 0.6,
+     "size": 125,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-d4-jelly",
+   "start": 20.75,
+   "punch": 1.2,
+   "focus_x": 0.093,
+   "focus_y": 0.85,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "IT MAY LIVE",
+     "at": 0.1,
+     "size": 105,
+     "color": "white",
+     "y": 330
+    },
+    {
+     "text": "ABOUT 30 YEARS",
+     "at": 0.6,
+     "size": 105,
+     "color": "yellow",
+     "y": 480
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-ex1907-d4-jelly",
+   "start": 12.65,
+   "punch": 1.4,
+   "focus_x": 0.448,
+   "focus_y": 1.0,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "VAMPIRE OR ALIEN?",
+     "at": 0.1,
+     "size": 92,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "ONE WORD",
+     "at": 0.6,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  }
+ ]
+}
