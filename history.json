@@ -1212,8 +1212,8 @@
    "title_words": 5,
    "duration": 27.1,
    "voice": "everygen:liam (speed 1.14) + voice_fx viral",
-   "buffer_post": null,
-   "status": "made with Ben live in session; approved ('These are great'); not scheduled yet (Buffer slot Dec 26 ~10:45 ET offered)",
+   "buffer_post": "6b2a9ebb0b611823096acf17",
+   "status": "draft for review, proposed slot 2026-12-26T10:45:00-05:00 (Buffer draft, not scheduled)",
    "clips": [
     "dvids:1008379 (Indy 500 2026 B-roll, excerpts 18-42, 42-51, 54-63, 289-298, 313-329 s)",
     "dvids:885399 (Coca-Cola 600 B-roll, 190-208 s)",
