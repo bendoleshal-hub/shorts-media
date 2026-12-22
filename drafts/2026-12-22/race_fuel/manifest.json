@@ -1,0 +1,56 @@
+{
+ "title": "Race cars can't use normal gas 🏁 #shorts",
+ "everygen_project": "cmxyti7w92zmeqo28ys5sz681 (Why Race Cars Can't Use Normal Gas, revision 23)",
+ "final_render": "https://media.everygen.ai/canvas-renderer/7fabb313a93032ace8428f47c12507dc3bbba9c88577b989f8f6c7012bac1b13/e646adab-350c-46b2-88f8-97e318ecad62/401af497c98c71d0b58a2b8e3b1ace7f077ad71277185f850760366aa1348a42.mp4",
+ "voice": "Everygen liam {speed 1.14, stability 34, similarity_boost 80, style 24}; edit_media trim pauses + voice_fx viral",
+ "music": "original: engine.make_music(T=27.6, seed=4), volume 11 -> dip 2 at ~21-22 s -> swell 16 from 24.2 s",
+ "captions": "arial-bounce, maxDuration 0.8, yPercent 62; colors gold #E8DC10 numbers/key terms, red #E25858 danger, cyan #00D4E8 hero",
+ "timeline": [
+  [
+   "0-2.73",
+   "DVIDS 1008379 IndyCars wheel to wheel (pit lane) + car passing",
+   "Race cars can't run on the gas from your local station."
+  ],
+  [
+   "2.73-5.11",
+   "anim A energy bars",
+   "not because race fuel has more energy"
+  ],
+  [
+   "5.11-8.08",
+   "anim B two cylinders -> race cylinder 12:1+",
+   "squeeze their fuel way harder"
+  ],
+  [
+   "8.08-11.13",
+   "anim C early ignition",
+   "normal gas can ignite too early"
+  ],
+  [
+   "11.13-13.54",
+   "anim D knock + damage",
+   "knock ... wreck an engine"
+  ],
+  [
+   "13.54-15.39",
+   "anim E race fuel controlled burn",
+   "built to resist it"
+  ],
+  [
+   "15.39-20.32",
+   "anim F octane gauge 87-94 -> 118",
+   "octane numbers"
+  ],
+  [
+   "20.32-22.39",
+   "anim G identical batches",
+   "every batch exactly the same"
+  ],
+  [
+   "22.39-27.08",
+   "DVIDS 1008379 IndyCar field + Shell sign, red car close-up",
+   "Since 2023 ... renewable fuel"
+  ]
+ ],
+ "check_py": "PASS (v3, brighter animation backgrounds)"
+}

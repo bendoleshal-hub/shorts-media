@@ -331,6 +331,9 @@ def render(spec_path, out_dir):
     if spec.get("sources"): desc += "\nFacts: " + spec["sources"]
     if nasa: desc += "\nNASA does not endorse this video."
     if any("Oceanic and Atmo" in (m["artist"] or "") or "NOAA" in (m.get("title") or "") for m in credits.values()): desc += "\nNOAA does not endorse this video."
+    if any(m.get("source") == "DVIDS" for m in credits.values()):
+        desc += "\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+        desc += "\nTeam names, sponsor logos and car liveries in the footage belong to their owners; no affiliation or endorsement is implied."
     if any(sg.get("vo_url") or sg.get("vo_file") for sg in segs): desc += "\nVoice: ElevenLabs (elevenlabs.io)"
     desc += "\n\n" + " ".join(spec.get("hashtags", ["#shorts"]))
     man = dict(slug=slug, title=spec["title"][:100], description=desc[:4900], duration=round(T, 1), file=out, category=spec.get("category", "28"), source_quality=src_q)

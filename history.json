@@ -1192,6 +1192,36 @@
    "clips": [
     "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid (19, 21.1, 23.3, 25.4, 32, 29.6, 27.45, 20 s; 720p; caption 1-4.5 s, end card ~52 s)"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "run": "manual-session",
+   "slug": "Why_Race_Cars_Cant_Use_Normal_Gas",
+   "title": "Race cars can't use normal gas 🏁 #shorts",
+   "format": "explainer",
+   "anim": true,
+   "topics": [
+    "racing",
+    "auto",
+    "indycar",
+    "fuel"
+   ],
+   "hook_text": [
+    "(captions) Race cars can't run on the gas from your local station"
+   ],
+   "title_words": 5,
+   "duration": 27.1,
+   "voice": "everygen:liam (speed 1.14) + voice_fx viral",
+   "buffer_post": null,
+   "status": "made with Ben live in session; approved ('These are great'); not scheduled yet (Buffer slot Dec 26 ~10:45 ET offered)",
+   "clips": [
+    "dvids:1008379 (Indy 500 2026 B-roll, excerpts 18-42, 42-51, 54-63, 289-298, 313-329 s)",
+    "dvids:885399 (Coca-Cola 600 B-roll, 190-208 s)",
+    "dvids:1008503 (196-204 s)",
+    "original animation drafts/2026-12-22/race_fuel/engine.html"
+   ],
+   "first_frame_ok": true,
+   "notes": "check.py PASS on v3; Everygen project cmxyti7w92zmeqo28ys5sz681"
   }
  ]
 }

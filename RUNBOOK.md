@@ -38,6 +38,73 @@ videos, so quality and accuracy checks below are mandatory, not optional.
 - Vary hooks, voices (see Voice rules), music_seed, and categories day to day.
   YouTube penalises repetitive, mass-produced uploads; no two videos in a day should feel like the same template.
 
+## RACING & AUTO (2026-12-22, Ben: "focus the next shorts on racing and auto, three a day: 2 manual and one on Buffer; include a video from this new format". READ FIRST: overrides CHANNEL IDENTITY "Deep Sea Weirdos", OPENING RULES' lane rule, Daily extra and Test week where they conflict)
+**Lane:** every new video is racing or automotive: IndyCar, NASCAR, F1, drag racing, land-speed records, and how cars work
+(engines, fuel, tires, brakes, aero/downforce, turbos, EVs, safety tech, car history). No more deep-sea videos; the
+deep-sea posts already queued in Buffer (through Dec 25) stay. history.json `topics` must include "racing" or "auto".
+Description first line: "Follow for one wild racing fact a day." Category 2 (Autos & Vehicles) or 28. Buffer tags
+`fmt:<format>` + `topic:racing` or `topic:auto` (create missing tags).
+
+**Three videos a day:**
+1. **Buffer (1 post, the posting-limit slot rules below are unchanged: >= 24 h 15 min after the previous Buffer post):**
+   an **animated explainer** in the new format (`format: "explainer"`, `anim: true`). Model:
+   `drafts/2026-12-22/race_fuel/` ("Race cars can't use normal gas", Ben: "These are great").
+2. **Manual A (SendUserFile, Ben uploads):** a narrated real-footage racing/auto fact Short (`format: "fact"`), 20-30 s.
+3. **Manual B (SendUserFile, Ben uploads):** the silent trending-sound racing/auto Short (`sound_pairing`, as in
+   "Daily extra"), on a different topic from 1 and 2.
+   One PushNotification for both manual videos: titles, descriptions to paste, the sound + 2 backups for B, and: upload
+   them after the day's Buffer post has gone out, at least 1 h apart. If Buffer posts start failing with the daily-limit
+   error, say that the manual uploads probably count toward the same cap and propose spacing.
+
+**Animated explainer recipe (every step required):**
+- Idea: one "why/how" question about racing or cars a 13-year-old would want answered, that can be SHOWN with moving
+  parts (fuel/knock, why slick tires grip, downforce, turbo, pit-stop fueling, brakes glowing, restrictor/air, gears).
+  Verify every fact from pages fetched today; hedge numbers; no claim without a source.
+- Script: 80-95 words, 25-30 s, 8-10 lines, each line one visual claim; hook line over the best real footage; payoff line
+  over real footage; every technical line gets its own animation scene showing the exact part named in the line
+  (label the part on screen). Numbers appear as gauges/counters/stamps inside the scene.
+- Animations: copy `pipeline/anim/race_fuel_engine.html`, keep its helpers (bg, label, pill, engine cutaway, gauge,
+  drum) and write new scene functions in the SCENES table timed to the voice's word timings (scene local time = word
+  time - scene start). Canvas 1080x1920, backgrounds bright enough for check.py (frame mean >= 35/255: keep the bg
+  lightness as in the template), key content between 5 % and 73 % of the height, nothing important in the 59-65 % Y
+  caption band. Preview stills first: `python3 pipeline/anim/render_anim.py page.html 0 /tmp/x 1.0 3.5 ...` and Read
+  them; then render `python3 pipeline/anim/render_anim.py page.html <secs> anim.mp4`. Simplified but technically
+  correct; the description says "original animations made for this video; simplified diagrams, not to scale".
+  Never use other people's animations or diagrams (copyright / CC BY-SA share-alike).
+- Real footage, copyright-safe only: `dvids:<video id>` in sources.py (U.S. military public domain; refuses pages
+  without "PUBLIC DOMAIN"; adds the DoD non-endorsement and trademark lines to the description). Find ids with
+  WebSearch `site:dvidshub.net video <event> B-roll` (Indy 500, Coca-Cola 600, Daytona, NHRA, Grand Prix). Used so far:
+  1008379 (Indy 500 2026 B-roll, 4K: race start, pit lane, cars on track, Shell sign), 926542 (IndyCar GP 2024,
+  vertical), 885399 / 1008503 / 1008504 / 1008508 (Coca-Cola 600 2024/2026), 957823 (Darlington), 964265/964267 (Indy
+  500 2025, mostly ceremony). Also NASA (wind tunnels, aero), Commons PD / CC BY with credit. Never TV broadcasts,
+  series/team YouTube clips, TikTok/Instagram clips, film/game footage. Skip shots dominated by a sponsor ad, a driver
+  cut-out or a TV leaderboard.
+- Voice: if the Everygen connector is in the session, Everygen `generate_voiceover` voice `liam`
+  `{speed 1.14, stability 34, similarity_boost 80, style 24, use_speaker_boost true}` (1 credit), then one `edit_media`
+  call: `trim` keeping each sentence (first word - 0.03 s to last word + 0.07 s) + `voice_fx` `viral`. Otherwise
+  ElevenLabs James as before (skip if < 1,000 characters left), otherwise the Chatterbox/Kokoro fallback.
+- Music: the original beat only (`engine.make_music(T, seed, [], zeros)` -> wav; a different seed each day). Never an
+  instrumental of a commercial song from any library (Content ID).
+- Assembly, path A (Everygen connector present): upload local files with `prepare_generation_input_upload` (curl PUT) +
+  `complete_generation_input_upload`; `open_edit` 9:16 + `open_edit_preview`; footage on track 0 (crop each 16:9 clip on
+  its subject: x = (0.5 - centre) * full width, clipLeft/clipRight in %); animation pieces on track 1 as separate trims
+  of the one file (one per scene/sub-scene, 1-frame overlap so no gap); VO `role: voice`; music `role: music` volume 11
+  with a dip to 2 before the payoff and a swell to 16 on it; effects: full-length clarity-grade, radial-zoom-hit on the
+  hook, red-flash (+ metal impact sfx) on the danger line, zoom-snap on the key number, zoom-out-drop on the payoff;
+  `caption_edit` style `arial-bounce` with the script, `restyle_edit_captions` maxDuration 0.8 + yPercent 62,
+  captionEdits gold/red/cyan on 10-15 key words; `check_edit` (workflow faceless; the long_shot flag on animation
+  pieces is expected); export, `get_edit_render` qa ok, download, `python3 pipeline/check.py <mp4>` PASS, frames
+  every ~1.5 s. Project to copy settings from: `cmxyti7w92zmeqo28ys5sz681`.
+  Path B (no Everygen): local `render.py` spec; animation scenes as segments/shots with `"clip": "file:/path/anim.mp4"`
+  and `start` = scene start, footage shots `dvids:<id>`; voice ElevenLabs as usual; `check.py --spec` PASS.
+- Title: the question or claim in 3-6 words + emoji + #shorts ("Race cars can't use normal gas 🏁 #shorts").
+
+**Idea bank (verify before use):** why race tires are slick (no tread) on dry tracks; how downforce presses an IndyCar
+into the track; why pit crews change tires in seconds; why NASCAR engines rev so high; turbo vs naturally aspirated;
+why brakes glow red; why drivers weave to warm tires; how a HANS device protects the neck; why drag cars do burnouts;
+what a restrictor plate does; how regenerative braking works in EVs; why race cars have no doors (NASCAR).
+Used: race fuel / octane / knock (2026-12-22, Buffer slot pending Ben's go-ahead).
+
 ## OPENING RULES (2026-12-19, Ben asked why nothing has gone viral, then "so fix it". Overrides everything below where they conflict)
 Diagnosis: 42.5 % stayed to watch; most Shorts stall at ~500-750 views (the first test audience). The first 2 seconds are the job.
 1. **The claim must be VISIBLE.** The hook states something the viewer can see happening in that same shot ("This fish flies

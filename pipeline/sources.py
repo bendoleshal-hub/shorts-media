@@ -104,6 +104,29 @@ def ia_fetch(spec):
              license=lic_name, page=f"https://archive.org/details/{ident}", source="Internet Archive", ok=True)
     json.dump(m, open(mp, "w")); return path, m
 
+
+# ---------------- DVIDS (U.S. military media, public domain when the page says so) ----------------
+DV_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
+
+def dvids_fetch(vid):
+    """dvids:<video id>, e.g. dvids:1008379. Refuses anything whose page does not say PUBLIC DOMAIN."""
+    import html as _h
+    vid = re.sub(r"\D", "", vid.split("/video/")[-1].split("/")[0])
+    path = os.path.join(CACHE, f"dvids_{vid}.mp4"); mp = path + ".json"
+    if os.path.exists(path) and os.path.exists(mp): return path, json.load(open(mp))
+    os.makedirs(CACHE, exist_ok=True)
+    page = subprocess.run(["curl", "-s", "-L", "-m", "40", "-A", DV_UA, f"https://www.dvidshub.net/video/{vid}"], capture_output=True, text=True).stdout
+    if "PUBLIC DOMAIN" not in page: raise SystemExit(f"dvids:{vid} page does not say PUBLIC DOMAIN (or was blocked); skip it")
+    mp4s = sorted(set(re.findall(r'https://d34w7g4gy10iej\.cloudfront\.net/[^"\s]+\.mp4', page)), key=lambda u: ("-" in u.rsplit("/", 1)[-1], u))
+    if not mp4s: raise SystemExit(f"dvids:{vid}: no mp4 link on the page")
+    if not _download([mp4s[0]], path): raise SystemExit(f"Download failed: dvids:{vid}")
+    txt = re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>", "", page, flags=re.S))))
+    m = re.search(r"PUBLIC DOMAIN This work, (.{0,200}?) , by (.{0,80}?) , identified by DVIDS", txt)
+    title, by = (m.group(1), m.group(2)) if m else (f"DVIDS video {vid}", "U.S. Department of Defense")
+    meta = dict(title=title, artist=f"{by} (DVIDS video {vid})", license="Public domain", page=f"https://www.dvidshub.net/video/{vid}",
+                source="DVIDS", ok=True, note="The appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement.")
+    json.dump(meta, open(mp, "w")); return path, meta
+
 # ---------------- dispatcher ----------------
 IMG_EXT = (".png", ".jpg", ".jpeg", ".webp")
 
@@ -122,6 +145,7 @@ def fetch(clip):
             subprocess.run(["curl", "-sS", "--fail", "-L", "-m", "180", "-o", path, url], check=True)
         return path, {"title": os.path.basename(path), "artist": "", "license": "", "source": "AI-generated"}
     if clip.startswith("nasa:"): return nasa_fetch(clip[5:])
+    if clip.startswith("dvids:"): return dvids_fetch(clip[6:])
     if clip.startswith("ia:"): return ia_fetch(clip[3:])
     path, m = commons.fetch(clip); m.setdefault("source", "Wikimedia Commons"); return path, m
 
