@@ -45,6 +45,17 @@ deep-sea posts already queued in Buffer (through Dec 25) stay. history.json `top
 Description first line: "Follow for one wild racing fact a day." Category 2 (Autos & Vehicles) or 28. Buffer tags
 `fmt:<format>` + `topic:racing` or `topic:auto` (create missing tags).
 
+**REVIEW GATE (2026-12-22, Ben: "Send me the next ones for review"):** nothing goes public without Ben's OK.
+- The Buffer video is created with `create_post` + `saveToDraft: true` (same text, asset, metadata, tags; no dueAt), never
+  scheduled by the run. Put the proposed slot (from the posting-limit rules) in the notification and in history.json
+  (`status: "draft for review, proposed slot <ISO>"`). Ben approves by scheduling the draft in Buffer, or by replying in
+  the run's session; only then schedule it at that slot (or the next valid one).
+- Send all three videos with SendUserFile (proactive) and one PushNotification: "3 videos ready for review", each
+  title, what it shows, the proposed Buffer slot, and where to approve.
+- Next run: read Buffer drafts. A draft Ben scheduled counts as a sent/scheduled post for the slot rules; an
+  unapproved draft stays a draft (do not delete it, do not make a second Buffer video for the same slot; mention it
+  again in the notification).
+
 **Three videos a day:**
 1. **Buffer (1 post, the posting-limit slot rules below are unchanged: >= 24 h 15 min after the previous Buffer post):**
    an **animated explainer** in the new format (`format: "explainer"`, `anim: true`). Model:
