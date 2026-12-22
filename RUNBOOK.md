@@ -45,6 +45,8 @@ deep-sea posts already queued in Buffer (through Dec 25) stay. history.json `top
 Description first line: "Follow for one wild racing fact a day." Category 2 (Autos & Vehicles) or 28. Buffer tags
 `fmt:<format>` + `topic:racing` or `topic:auto` (create missing tags).
 
+**VOICE-CUT LESSON (2026-12-22):** the transcribers (Parakeet/Whisper) often drop spoken numbers and report them as a 'pause' (e.g. 'about [two hundred fifty-three] acres' showed as a 0.7 s gap). Never cut a 'pause' that sits next to a number, and if trim_edit warns that a kept edge 'falls on voiced audio', undo that cut. After any voice cut, re-caption and confirm every number in the script is heard back (captions reading '33' or 'to 20' instead of '253'/'220' means a word was clipped).
+
 **REVIEW GATE (2026-12-22, Ben: "Send me the next ones for review"):** nothing goes public without Ben's OK.
 - The Buffer video is created with `create_post` + `saveToDraft: true` (same text, asset, metadata, tags; no dueAt), never
   scheduled by the run. Put the proposed slot (from the posting-limit rules) in the notification and in history.json

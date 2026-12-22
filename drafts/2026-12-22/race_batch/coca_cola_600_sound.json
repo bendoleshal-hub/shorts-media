@@ -1,0 +1,270 @@
+{
+ "slug": "NASCARs_Longest_Race_SOUND",
+ "sound_pairing": true,
+ "title": "NASCAR's longest race is brutal \ud83d\ude33 #shorts",
+ "description": "Follow for a new racing fact every day.\nThe Coca-Cola 600 is the longest race on the NASCAR schedule: 600 miles, 400 laps of the 1.5-mile Charlotte Motor Speedway. It starts in daylight and finishes under the lights on Memorial Day weekend, and it was first run in 1960 as the World 600. Could you watch all 600 miles? Yes or no.",
+ "hashtags": [
+  "#shorts",
+  "#nascar",
+  "#racing",
+  "#motorsport",
+  "#cars"
+ ],
+ "category": "17",
+ "sources": "Wikipedia, 'Coca-Cola 600' (longest race on the NASCAR Cup schedule; 600 miles / 400 laps at the 1.5-mile Charlotte Motor Speedway; Memorial Day weekend; first run 1960 as the World 600); NBC Sports 2015 and 2023 (race starts around 6 p.m. in daylight and ends under the lights); Yahoo Sports (600-mile races typically take 4-5 hours)",
+ "segments": [
+  {
+   "clip": "dvids:885399",
+   "start": 196.5,
+   "punch": 1.0,
+   "focus_x": 0.45,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "NASCAR'S",
+     "at": -1.0,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "LONGEST RACE",
+     "at": -1.0,
+     "size": 110,
+     "color": "yellow",
+     "y": 1400
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "clip": "dvids:885399",
+   "start": 199.5,
+   "punch": 1.0,
+   "focus_x": 0.4,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "600 MILES",
+     "at": 0.1,
+     "size": 115,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "400 LAPS",
+     "at": 0.6,
+     "size": 115,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:885399",
+   "start": 187.0,
+   "punch": 1.0,
+   "focus_x": 0.4,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "ON A",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "1.5-MILE TRACK",
+     "at": 0.6,
+     "size": 105,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:925186",
+   "start": 202.0,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "IT STARTS",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "IN DAYLIGHT",
+     "at": 0.6,
+     "size": 110,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:925186",
+   "start": 208.5,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "AND ENDS",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "UNDER THE LIGHTS",
+     "at": 0.6,
+     "size": 95,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:885399",
+   "start": 202.5,
+   "punch": 1.0,
+   "focus_x": 0.45,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "USUALLY",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "4-5 HOURS",
+     "at": 0.6,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:1008503",
+   "start": 6.5,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "FIRST RUN",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "IN 1960",
+     "at": 0.6,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:885399",
+   "start": 182.0,
+   "punch": 1.0,
+   "focus_x": 0.45,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "EVERY",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "MEMORIAL DAY WEEKEND",
+     "at": 0.6,
+     "size": 82,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:885399",
+   "start": 205.5,
+   "punch": 1.0,
+   "focus_x": 0.45,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "dur": 2.4,
+   "speed": 1.0,
+   "narration": "",
+   "credit": "DVIDS / Public domain",
+   "stamps": [
+    {
+     "text": "COULD YOU WATCH",
+     "at": 0.1,
+     "size": 90,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "ALL 600? YES OR NO",
+     "at": 0.6,
+     "size": 88,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  }
+ ]
+}

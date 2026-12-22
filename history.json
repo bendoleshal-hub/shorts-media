@@ -1222,6 +1222,67 @@
    ],
    "first_frame_ok": true,
    "notes": "check.py PASS on v3; Everygen project cmxyti7w92zmeqo28ys5sz681"
+  },
+  {
+   "date": "2026-12-22",
+   "run": "manual",
+   "slug": "Why_Race_Tires_Have_No_Tread",
+   "title": "Why race tires have no tread 🏁 #shorts",
+   "topic": "racing slicks vs treaded tires, hydroplaning, 220F, rain tires",
+   "format": "explainer",
+   "anim": true,
+   "topics": [
+    "racing",
+    "auto"
+   ],
+   "lane": "buffer",
+   "buffer_post": "6b2ab4b6ebb2a1830b59c883",
+   "everygen_project": "cmxyyuld83mh1qo28tpd2y4gi",
+   "dvids": [
+    "968078",
+    "1011827"
+   ],
+   "status": "draft for review, proposed slot 2026-12-27T10:45:00-05:00 (after race-fuel draft)"
+  },
+  {
+   "date": "2026-12-22",
+   "run": "manual",
+   "slug": "This_Racetrack_Fits_8_Landmarks",
+   "title": "This racetrack fits 8 landmarks inside it 🤯 #shorts",
+   "topic": "Indianapolis Motor Speedway infield 253 acres, landmarks, ~250k seats, 2.5-mile lap",
+   "format": "fact",
+   "anim": true,
+   "topics": [
+    "racing"
+   ],
+   "lane": "manual A",
+   "everygen_project": "cmxyyulo63mh5qo28pxaoijlc",
+   "dvids": [
+    "972478",
+    "1008379",
+    "964265",
+    "964267"
+   ],
+   "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-22",
+   "run": "manual",
+   "slug": "NASCARs_Longest_Race_SOUND",
+   "title": "NASCAR's longest race is brutal 😳 #shorts",
+   "topic": "Coca-Cola 600: 600 miles, 400 laps, day to night, 1960",
+   "format": "sound",
+   "topics": [
+    "racing"
+   ],
+   "lane": "manual B",
+   "sound_suggestion": "Forget - Pogo (backups Numbers - TEMPOREX, Heartburn)",
+   "dvids": [
+    "885399",
+    "925186",
+    "1008503"
+   ],
+   "status": "sent to Ben for manual upload"
   }
  ]
 }
