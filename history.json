@@ -1119,6 +1119,79 @@
    "sound_source": "clipmusic.ai YouTube Shorts chart, Dec 13-20 2026, updated Dec 20 18:27 UTC (#1, up 3)",
    "buffer_post": null,
    "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-22",
+   "run": "morning",
+   "slug": "Its_Arms_Keep_Splitting",
+   "title": "Its arms keep splitting 😳 #shorts",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "series_tag": "DEEP SEA WEIRDOS #8",
+   "hook": "This basket star's arms keep splitting into more arms.",
+   "hook_text": [
+    "ITS ARMS KEEP",
+    "SPLITTING"
+   ],
+   "hook_type": "bold claim (visible)",
+   "title_words": 4,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "duration": 19.8,
+   "buffer_post": "6b2a485e10d00790e0aac984",
+   "status": "scheduled 2026-12-25T10:30:00-05:00 (next slot under the 1/day rolling cap)",
+   "first_frame_ok": true,
+   "media_mix": {
+    "footage": 11,
+    "illustration": 0,
+    "photo": 0
+   },
+   "scorecard": {
+    "idea": "17/20",
+    "check_py": "PASS (720p sources warned)",
+    "frame0_hook": true,
+    "subject_large_every_frame": true,
+    "cut_every_4s": true,
+    "captions_ok": true,
+    "numbers_in_fact_sheet": true,
+    "length_ok": "19.8 s (lane 15-22 s)",
+    "ending_question": true,
+    "title_ok": true,
+    "credits_ok": true
+   },
+   "clips": [
+    "ia:noaa-oe-video-video-playlist-invert-tangled (29, 13, 39.6, 41.5, 44 s; 720p; title card 0-4.5 s, watermark ~49-53 s, end card 54 s+)",
+    "ia:noaa-oe-video-video-shorts-10index-basketstar-0701 (12, 16.2, 4, 6.8, 21, 27 s; 720p; caption 0-3 s, end card 31 s+)"
+   ],
+   "notes": "Hook line is 4.1 s (line 2 starts ~4.2 s, later than the 3.5 s target); 3 hook shots at ~1.3 s with zoom .18 to keep it moving."
+  },
+  {
+   "date": "2026-12-22",
+   "run": "manual-sound",
+   "slug": "This_Squid_Has_Mismatched_Eyes_SOUND",
+   "title": "This squid has mismatched eyes 👀 #shorts",
+   "format": "sound",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "hook_text": [
+    "THIS SQUID HAS",
+    "MISMATCHED EYES"
+   ],
+   "title_words": 5,
+   "duration": 19.2,
+   "buffer_post": null,
+   "first_frame_ok": true,
+   "status": "sent to Ben for manual upload",
+   "sound": "Forget - Pogo (backups: Numbers - TEMPOREX; Heartburn (Chaos Controlled + Reverb) - Ben Briggs & Lythero)",
+   "clips": [
+    "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid (19, 21.1, 23.3, 25.4, 32, 29.6, 27.45, 20 s; 720p; caption 1-4.5 s, end card ~52 s)"
+   ]
   }
  ]
 }

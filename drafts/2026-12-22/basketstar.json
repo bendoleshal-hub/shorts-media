@@ -1,0 +1,456 @@
+{
+ "slug": "Its_Arms_Keep_Splitting",
+ "series_tag": "DEEP SEA WEIRDOS #8",
+ "line_gap": 0.12,
+ "title": "Its arms keep splitting 😳 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nA basket star's arms branch again and again into smaller and smaller arms, armed with microscopic hooks and sticky mucus. When an arm snags food, it curls into a tight knot and passes it to the mouth. One genus is named after the Gorgon's head, with its coiled snakes for hair. Would you touch one? Yes or no.",
+ "hashtags": [
+  "#shorts",
+  "#basketstar",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "MBARI, 'Basket star' (Gorgonocephalus eucnemis: repeatedly branching arms bear microscopic hooks and secrete sticky mucus; after snagging food the arm curls into a tight knot and passes it to the mouth; 100-1,800 m; maximum size 75 cm / 30 in across); Wikipedia, Gorgonocephalus arcticus (branching of arms repeated in smaller and smaller units; class Ophiuroidea; genus name from Greek gorgos 'dreaded' + cephalus 'head', referring to the Gorgon's head with coiled serpents for hair); NOAA Ocean Exploration (basket stars are echinoderms in the same group as brittle stars; name refers to the Gorgon's head); NOAA Ocean Today, 'Basket Star' (hide in crevices by day, climb up to feed at night)",
+ "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James - Natural, Conversational, Warm), eleven_v4",
+ "music_seed": 37,
+ "hook_text": [
+  "ITS ARMS KEEP",
+  "SPLITTING"
+ ],
+ "hook_big_line": 1,
+ "name_card": {
+  "name": "BASKET STAR",
+  "lines": [
+   "Brittle star relative",
+   "Up to 30 inches across"
+  ]
+ },
+ "highlight": [
+  "SPLITTING",
+  "ARMS",
+  "HOOKS",
+  "SLIME",
+  "KNOT",
+  "GORGON",
+  "SNAKES",
+  "TOUCH"
+ ],
+ "segments": [
+  {
+   "clip": "ia:noaa-oe-video-video-playlist-invert-tangled",
+   "start": 29.0,
+   "punch": 1.0,
+   "focus_x": 0.62,
+   "focus_y": 0.5,
+   "zoom": 0.18,
+   "narration": "This basket star's arms keep splitting into more arms.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-22/bs_l0.mp3",
+   "words": [
+    [
+     "This",
+     0,
+     0.24
+    ],
+    [
+     "basket",
+     0.32,
+     0.72
+    ],
+    [
+     "star's",
+     0.8,
+     1.2
+    ],
+    [
+     "arms",
+     1.44,
+     1.68
+    ],
+    [
+     "keep",
+     1.76,
+     1.92
+    ],
+    [
+     "splitting",
+     2.08,
+     2.56
+    ],
+    [
+     "into",
+     2.64,
+     2.88
+    ],
+    [
+     "more",
+     2.96,
+     3.2
+    ],
+    [
+     "arms.",
+     3.28,
+     4.08
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-invert-tangled",
+     "start": 29.0,
+     "punch": 1.0,
+     "focus_x": 0.62,
+     "focus_y": 0.5,
+     "zoom": 0.18,
+     "dur": 1.3
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-invert-tangled",
+     "start": 13.0,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5,
+     "zoom": 0.18,
+     "dur": 1.3
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-invert-tangled",
+     "start": 39.6,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5,
+     "zoom": 0.18
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+   "start": 12.0,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "They're covered in tiny hooks and sticky slime.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-22/bs_l1.mp3",
+   "words": [
+    [
+     "They're",
+     0,
+     0.24
+    ],
+    [
+     "covered",
+     0.44,
+     0.64
+    ],
+    [
+     "in",
+     0.76,
+     0.88
+    ],
+    [
+     "tiny",
+     1.12,
+     1.36
+    ],
+    [
+     "hooks",
+     1.52,
+     1.92
+    ],
+    [
+     "and",
+     2,
+     2.08
+    ],
+    [
+     "sticky",
+     2.32,
+     2.72
+    ],
+    [
+     "slime.",
+     2.88,
+     3.76
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+     "start": 12.0,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 1.9
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+     "start": 16.2,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ],
+   "stamps": [
+    {
+     "text": "HOOKS + SLIME",
+     "at": 1.2,
+     "size": 100,
+     "color": "yellow",
+     "y": 620
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+   "start": 4.0,
+   "punch": 1.0,
+   "focus_x": 0.45,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "When an arm catches food, it curls into a tight knot.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-22/bs_l2.mp3",
+   "words": [
+    [
+     "When",
+     0,
+     0.16
+    ],
+    [
+     "an",
+     0.24,
+     0.32
+    ],
+    [
+     "arm",
+     0.4,
+     0.64
+    ],
+    [
+     "catches",
+     0.72,
+     1.12
+    ],
+    [
+     "food,",
+     1.2,
+     1.92
+    ],
+    [
+     "it",
+     2.04,
+     2.16
+    ],
+    [
+     "curls",
+     2.32,
+     2.56
+    ],
+    [
+     "into",
+     2.64,
+     2.8
+    ],
+    [
+     "a",
+     2.88,
+     2.96
+    ],
+    [
+     "tight",
+     3.04,
+     3.36
+    ],
+    [
+     "knot.",
+     3.44,
+     4.08
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+     "start": 4.0,
+     "punch": 1.0,
+     "focus_x": 0.45,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 2.0
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+     "start": 6.8,
+     "punch": 1.0,
+     "focus_x": 0.4,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+   "start": 21.0,
+   "punch": 1.0,
+   "focus_x": 0.62,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "Scientists named one kind after the Gorgon, the monster with snakes for hair.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-22/bs_l3.mp3",
+   "words": [
+    [
+     "Scientists",
+     0,
+     0.64
+    ],
+    [
+     "named",
+     0.72,
+     1.04
+    ],
+    [
+     "one",
+     1.12,
+     1.28
+    ],
+    [
+     "kind",
+     1.36,
+     1.68
+    ],
+    [
+     "after",
+     1.84,
+     2
+    ],
+    [
+     "the",
+     2.04,
+     2.08
+    ],
+    [
+     "Gorgon,",
+     2.24,
+     3.04
+    ],
+    [
+     "the",
+     3.12,
+     3.2
+    ],
+    [
+     "monster",
+     3.28,
+     3.68
+    ],
+    [
+     "with",
+     3.8,
+     3.92
+    ],
+    [
+     "snakes",
+     4,
+     4.4
+    ],
+    [
+     "for",
+     4.48,
+     4.56
+    ],
+    [
+     "hair.",
+     4.72,
+     5.2
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+     "start": 21.0,
+     "punch": 1.0,
+     "focus_x": 0.62,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 2.5
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-invert-tangled",
+     "start": 41.5,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-video-playlist-invert-tangled",
+   "start": 44.0,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "narration": "Would you touch one? Yes or no.",
+   "vo_file": "/home/claude/repo_main/drafts/2026-12-22/bs_l4.mp3",
+   "words": [
+    [
+     "Would",
+     0,
+     0.24
+    ],
+    [
+     "you",
+     0.32,
+     0.4
+    ],
+    [
+     "touch",
+     0.56,
+     0.72
+    ],
+    [
+     "one?",
+     0.8,
+     1.52
+    ],
+    [
+     "Yes",
+     1.6,
+     1.92
+    ],
+    [
+     "or",
+     2.08,
+     2.16
+    ],
+    [
+     "no.",
+     2.24,
+     2.88
+    ]
+   ],
+   "shots": [
+    {
+     "clip": "ia:noaa-oe-video-video-playlist-invert-tangled",
+     "start": 44.0,
+     "punch": 1.0,
+     "focus_x": 0.5,
+     "focus_y": 0.5,
+     "zoom": 0.1,
+     "dur": 1.5
+    },
+    {
+     "clip": "ia:noaa-oe-video-video-shorts-10index-basketstar-0701",
+     "start": 27.0,
+     "punch": 1.0,
+     "focus_x": 0.57,
+     "focus_y": 0.5,
+     "zoom": 0.1
+    }
+   ]
+  }
+ ]
+}

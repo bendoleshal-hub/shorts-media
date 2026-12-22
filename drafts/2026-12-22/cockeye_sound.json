@@ -1,0 +1,242 @@
+{
+ "slug": "This_Squid_Has_Mismatched_Eyes_SOUND",
+ "sound_pairing": true,
+ "title": "This squid has mismatched eyes 👀 #shorts",
+ "description": "Follow for a new deep-sea weirdo every day.\nThe cockeyed squid is born with two matching eyes, but its left eye grows up to about twice as big. The big eye looks up for shadows against the fading sunlight; the small eye looks down for flashes of bioluminescence. Cute or creepy? One word.",
+ "hashtags": [
+  "#shorts",
+  "#squid",
+  "#deepsea",
+  "#ocean",
+  "#animals"
+ ],
+ "category": "15",
+ "sources": "MBARI, 'The curious eyes of the cockeyed squid' (born with two identical eyes; as adults the left eye can be more than twice as big; larger left eye faces up, smaller right eye faces down; 200-1,000 m); Duke Today, Feb 2017 (Thomas, Robison & Johnsen, Phil. Trans. R. Soc. B: big eye gazes up for shadows against fading sunlight, small eye gazes down for flashes of bioluminescence; 152 sightings of Histioteuthis heteropsis and 9 of Stigmatoteuthis dofleini); Live Science (left eye sometimes reaching twice the size of the right eye); National Geographic (bigger left eye consistently faces upward)",
+ "segments": [
+  {
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid",
+   "start": 19.0,
+   "punch": 1.0,
+   "focus_x": 0.42,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "THIS SQUID HAS",
+     "at": -1.0,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "MISMATCHED EYES",
+     "at": -1.0,
+     "size": 96,
+     "color": "yellow",
+     "y": 1400
+    }
+   ],
+   "role": "hook"
+  },
+  {
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid",
+   "start": 21.1,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "ITS LEFT EYE GROWS",
+     "at": 0.1,
+     "size": 90,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "ABOUT 2X BIGGER",
+     "at": 0.6,
+     "size": 105,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid",
+   "start": 23.3,
+   "punch": 1.0,
+   "focus_x": 0.6,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "THE BIG EYE",
+     "at": 0.1,
+     "size": 105,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "LOOKS UP",
+     "at": 0.6,
+     "size": 125,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid",
+   "start": 25.4,
+   "punch": 1.0,
+   "focus_x": 0.55,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "FOR SHADOWS",
+     "at": 0.1,
+     "size": 105,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "OF PREY ABOVE",
+     "at": 0.6,
+     "size": 100,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid",
+   "start": 32.0,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "THE SMALL EYE",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "LOOKS DOWN",
+     "at": 0.6,
+     "size": 115,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid",
+   "start": 29.6,
+   "punch": 1.0,
+   "focus_x": 0.62,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "FOR FLASHES",
+     "at": 0.1,
+     "size": 105,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "OF GLOWING LIGHT",
+     "at": 0.6,
+     "size": 90,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid",
+   "start": 27.45,
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "BORN WITH",
+     "at": 0.1,
+     "size": 105,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "MATCHING EYES",
+     "at": 0.6,
+     "size": 105,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "ia:noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive01-squid",
+   "start": 20.0,
+   "punch": 1.0,
+   "focus_x": 0.45,
+   "focus_y": 0.5,
+   "zoom": 0.12,
+   "dur": 2.4,
+   "speed": 0.85,
+   "narration": "",
+   "credit": "NOAA Ocean Exploration / Public domain",
+   "stamps": [
+    {
+     "text": "CUTE OR CREEPY?",
+     "at": 0.1,
+     "size": 92,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "ONE WORD",
+     "at": 0.6,
+     "size": 120,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  }
+ ]
+}
