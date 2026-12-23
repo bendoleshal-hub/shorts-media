@@ -116,7 +116,8 @@ Description first line: "Follow for one wild racing fact a day." Category 2 (Aut
 into the track; why pit crews change tires in seconds; why NASCAR engines rev so high; turbo vs naturally aspirated;
 why brakes glow red; why drivers weave to warm tires; how a HANS device protects the neck; why drag cars do burnouts;
 what a restrictor plate does; how regenerative braking works in EVs; why race cars have no doors (NASCAR).
-Used: race fuel / octane / knock (2026-12-22, Buffer slot pending Ben's go-ahead).
+Used: race fuel / octane / knock (2026-12-22; Ben uploaded it himself on YouTube Dec 22, so its Buffer draft is a duplicate, never schedule it); tires/slicks (Buffer draft); IMS infield size; Coca-Cola 600 length; flyover timed to the anthem (2026-12-23, manual A); NASCAR display car craned onto USS Carl Vinson + Naval Base Coronado race (2026-12-23, manual B).
+More DVIDS ids (2026-12-23): 874005 (Thunderbirds 2023 Daytona 500 B-roll, 1080p: cockpit, formation overhead, jets over the tower; NASCAR cars behind a fence at 41-44.7 s), 996808 (Thunderbirds at Daytona 500 2026, 1080p: radio spotters atop the speedway, formation at 50-53 s), 1011735 (4K: display car craned onto USS Carl Vinson), 1012062 (vertical NASCAR San Diego recap, many glitch/text effects: usable 12.3-14.7, 18.4-19.5, 27.6-29.3 s). Local renders with an Everygen voice: set the spec's `voice_credit` (render.py otherwise credits ElevenLabs).
 
 ## OPENING RULES (2026-12-19, Ben asked why nothing has gone viral, then "so fix it". Overrides everything below where they conflict)
 Diagnosis: 42.5 % stayed to watch; most Shorts stall at ~500-750 views (the first test audience). The first 2 seconds are the job.

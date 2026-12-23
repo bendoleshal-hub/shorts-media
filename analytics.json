@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-22T09:55:00Z",
+ "updated": "2026-12-23T09:55:00Z",
  "posts": [
+  {
+   "buffer_post": "6b2a95728c3ff34b7fb41959",
+   "title": "Race cars can't use normal gas 🏁 #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing",
+    "auto",
+    "indycar",
+    "fuel"
+   ],
+   "duration": 27.1,
+   "voice": "everygen:liam (speed 1.14) + voice_fx viral",
+   "hook_type": null,
+   "sent": "2026-12-22T15:20:19.000Z",
+   "via": "network",
+   "views": 995,
+   "likes": 11,
+   "comments": 0,
+   "age_h_at_metrics": 18.1,
+   "views_per_hour": 55.1,
+   "like_rate": 0.011
+  },
   {
    "buffer_post": "6b25007e1e51c07e7f3b1e3d",
    "title": "It didn't eat for 5 years 😳 #shorts",
@@ -14,12 +36,13 @@
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": "bold claim",
    "sent": "2026-12-21T14:31:45.973Z",
-   "views": 1123,
+   "via": "buffer",
+   "views": 1417,
    "likes": 9,
    "comments": 1,
-   "age_h_at_metrics": 10.2,
-   "views_per_hour": 110.6,
-   "like_rate": 0.008
+   "age_h_at_metrics": 42.9,
+   "views_per_hour": 33.1,
+   "like_rate": 0.006
   },
   {
    "buffer_post": "6b23af6b087dd1880710c26d",
@@ -34,12 +57,34 @@
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": "bold claim",
    "sent": "2026-12-20T14:15:25.197Z",
-   "views": 965,
-   "likes": 11,
+   "via": "buffer",
+   "views": 1112,
+   "likes": 14,
    "comments": 1,
-   "age_h_at_metrics": 34.4,
-   "views_per_hour": 28.0,
-   "like_rate": 0.0114
+   "age_h_at_metrics": 67.1,
+   "views_per_hour": 16.6,
+   "like_rate": 0.013
+  },
+  {
+   "buffer_post": "6b235d1bdf101201b0cf663e",
+   "title": "This isn't one animal 🪼 #shorts",
+   "format": "fact",
+   "topics": [
+    "animals",
+    "ocean",
+    "deep-sea"
+   ],
+   "duration": 21.0,
+   "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
+   "hook_type": "bold claim",
+   "sent": "2026-12-22T14:45:31.425Z",
+   "via": "buffer",
+   "views": 527,
+   "likes": 7,
+   "comments": 0,
+   "age_h_at_metrics": 18.6,
+   "views_per_hour": 28.3,
+   "like_rate": 0.013
   },
   {
    "buffer_post": "6b235d1ab22d0a9fb2456075",
@@ -50,17 +95,17 @@
     "ocean",
     "deep-sea"
    ],
-   "sent": "2026-12-17T13:45:23.369Z",
    "duration": 18.7,
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": "bold claim",
+   "sent": "2026-12-17T13:45:23.369Z",
+   "via": "buffer",
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "age_h_at_metrics": 106.9,
+   "age_h_at_metrics": 139.6,
    "views_per_hour": 0.1,
-   "like_rate": 0.0,
-   "note": "1 view at ~25 h: stuck or stale reading, not a normal test audience; check in Studio. Excluded from medians"
+   "like_rate": 0.0
   },
   {
    "buffer_post": "6b22620b15afc7cfb0abf695",
@@ -75,12 +120,13 @@
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": "bold claim",
    "sent": "2026-12-19T14:03:49.191Z",
-   "views": 462,
+   "via": "buffer",
+   "views": 464,
    "likes": 3,
    "comments": 0,
-   "age_h_at_metrics": 58.6,
-   "views_per_hour": 7.9,
-   "like_rate": 0.0065
+   "age_h_at_metrics": 91.3,
+   "views_per_hour": 6.4,
+   "like_rate": 0.006
   },
   {
    "buffer_post": "6b1e73c44e5641fbccb64571",
@@ -91,16 +137,17 @@
     "comedy",
     "stunts"
    ],
-   "sent": "2026-12-14T17:45:17.870Z",
-   "views": 1262,
-   "likes": 18,
-   "comments": 0,
    "duration": 32.9,
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": "ranking header",
-   "age_h_at_metrics": 174.9,
-   "views_per_hour": 17.5,
-   "like_rate": 0.0143
+   "sent": "2026-12-14T17:45:17.870Z",
+   "via": "buffer",
+   "views": 1265,
+   "likes": 19,
+   "comments": 0,
+   "age_h_at_metrics": 207.6,
+   "views_per_hour": 17.6,
+   "like_rate": 0.015
   },
   {
    "buffer_post": "6b1e73c44e5641fbccb6452a",
@@ -110,14 +157,15 @@
     "animals",
     "birds"
    ],
-   "sent": "2026-12-14T12:45:20.191Z",
-   "views": 1276,
-   "likes": 14,
-   "comments": 0,
    "duration": 32.1,
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": "bold claim",
-   "age_h_at_metrics": 179.9,
+   "sent": "2026-12-14T12:45:20.191Z",
+   "via": "buffer",
+   "views": 1276,
+   "likes": 14,
+   "comments": 0,
+   "age_h_at_metrics": 212.6,
    "views_per_hour": 17.7,
    "like_rate": 0.011
   },
@@ -130,16 +178,17 @@
     "nasa",
     "europa-clipper"
    ],
-   "sent": "2026-12-13T12:30:35.374Z",
-   "views": 490,
-   "likes": 4,
-   "comments": 0,
    "duration": 33.2,
    "voice": "bm_george",
    "hook_type": null,
-   "age_h_at_metrics": 204.2,
+   "sent": "2026-12-13T12:30:35.374Z",
+   "via": "buffer",
+   "views": 490,
+   "likes": 5,
+   "comments": 0,
+   "age_h_at_metrics": 236.9,
    "views_per_hour": 6.8,
-   "like_rate": 0.0082
+   "like_rate": 0.01
   },
   {
    "buffer_post": "6b1d1cd26424bceeb20d30b6",
@@ -150,16 +199,17 @@
     "microgravity",
     "iss"
    ],
-   "sent": "2026-12-15T18:07:32.057Z",
-   "views": 149,
-   "likes": 2,
-   "comments": 0,
    "duration": 29.5,
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "hook_type": null,
-   "age_h_at_metrics": 150.6,
+   "sent": "2026-12-15T18:07:32.057Z",
+   "via": "buffer",
+   "views": 149,
+   "likes": 2,
+   "comments": 0,
+   "age_h_at_metrics": 183.3,
    "views_per_hour": 2.1,
-   "like_rate": 0.0134
+   "like_rate": 0.013
   },
   {
    "buffer_post": "6b1bcaa03075f3a7d0263cba",
@@ -169,16 +219,17 @@
     "space",
     "engineering"
    ],
-   "sent": "2026-12-12T12:02:17.709Z",
-   "views": 742,
-   "likes": 9,
-   "comments": 0,
    "duration": 24.2,
    "voice": "am_michael",
    "hook_type": null,
-   "age_h_at_metrics": 228.6,
+   "sent": "2026-12-12T12:02:17.709Z",
+   "via": "buffer",
+   "views": 743,
+   "likes": 10,
+   "comments": 0,
+   "age_h_at_metrics": 261.4,
    "views_per_hour": 10.3,
-   "like_rate": 0.0121
+   "like_rate": 0.013
   },
   {
    "buffer_post": "6b1bca939ec8fcea655d8029",
@@ -188,16 +239,17 @@
     "animals",
     "reptiles"
    ],
-   "sent": "2026-12-13T00:30:37.620Z",
-   "views": 620,
-   "likes": 5,
-   "comments": 0,
    "duration": 39.8,
    "voice": "am_puck",
    "hook_type": null,
-   "age_h_at_metrics": 216.2,
+   "sent": "2026-12-13T00:30:37.620Z",
+   "via": "buffer",
+   "views": 620,
+   "likes": 5,
+   "comments": 0,
+   "age_h_at_metrics": 248.9,
    "views_per_hour": 8.6,
-   "like_rate": 0.0081
+   "like_rate": 0.008
   },
   {
    "buffer_post": "6b1bca9353133fb5cc3dac40",
@@ -208,16 +260,17 @@
     "wildlife",
     "yellowstone"
    ],
-   "sent": "2026-12-12T00:04:50.485Z",
-   "views": 729,
-   "likes": 12,
-   "comments": 0,
    "duration": 25.0,
    "voice": "bm_george",
    "hook_type": null,
-   "age_h_at_metrics": 240.6,
+   "sent": "2026-12-12T00:04:50.485Z",
+   "via": "buffer",
+   "views": 730,
+   "likes": 13,
+   "comments": 0,
+   "age_h_at_metrics": 273.3,
    "views_per_hour": 10.1,
-   "like_rate": 0.0165
+   "like_rate": 0.018
   },
   {
    "buffer_post": "6b1a7a25d9fea6d0382e5882",
@@ -227,16 +280,17 @@
     "animals",
     "wildlife"
    ],
-   "sent": "2026-12-10T20:46:02.249Z",
-   "views": 698,
-   "likes": 15,
-   "comments": 0,
    "duration": 37.4,
    "voice": "af_heart",
    "hook_type": null,
-   "age_h_at_metrics": 267.9,
+   "sent": "2026-12-10T20:46:02.249Z",
+   "via": "buffer",
+   "views": 699,
+   "likes": 15,
+   "comments": 0,
+   "age_h_at_metrics": 300.6,
    "views_per_hour": 9.7,
-   "like_rate": 0.0215
+   "like_rate": 0.021
   },
   {
    "buffer_post": "6b184f355c20a29e3c590c86",
@@ -245,16 +299,17 @@
    "topics": [
     "weather"
    ],
-   "sent": "2026-12-11T02:47:03.582Z",
-   "views": 621,
-   "likes": 10,
-   "comments": 0,
    "duration": 36.9,
    "voice": "am_puck",
    "hook_type": null,
-   "age_h_at_metrics": 261.9,
+   "sent": "2026-12-11T02:47:03.582Z",
+   "via": "buffer",
+   "views": 621,
+   "likes": 11,
+   "comments": 0,
+   "age_h_at_metrics": 294.6,
    "views_per_hour": 8.6,
-   "like_rate": 0.0161
+   "like_rate": 0.018
   },
   {
    "buffer_post": "6b184f34a80e1f4a25cd74f4",
@@ -264,16 +319,17 @@
     "animals",
     "nature"
    ],
-   "sent": "2026-12-10T02:31:09.301Z",
-   "views": 566,
-   "likes": 8,
-   "comments": 0,
    "duration": 37.1,
    "voice": "af_heart",
    "hook_type": null,
-   "age_h_at_metrics": 286.2,
+   "sent": "2026-12-10T02:31:09.301Z",
+   "via": "buffer",
+   "views": 566,
+   "likes": 8,
+   "comments": 0,
+   "age_h_at_metrics": 318.9,
    "views_per_hour": 7.9,
-   "like_rate": 0.0141
+   "like_rate": 0.014
   },
   {
    "buffer_post": "6b184f347c0d254cb1220cf7",
@@ -283,16 +339,17 @@
     "animals",
     "wildlife"
    ],
-   "sent": "2026-12-09T23:30:39.925Z",
-   "views": 1544,
-   "likes": 35,
-   "comments": 0,
    "duration": 37.7,
    "voice": "am_michael",
    "hook_type": null,
-   "age_h_at_metrics": 289.2,
-   "views_per_hour": 21.4,
-   "like_rate": 0.0227
+   "sent": "2026-12-09T23:30:39.925Z",
+   "via": "buffer",
+   "views": 1548,
+   "likes": 35,
+   "comments": 0,
+   "age_h_at_metrics": 321.9,
+   "views_per_hour": 21.5,
+   "like_rate": 0.023
   },
   {
    "buffer_post": "6b184f345c20a29e3c590c5b",
@@ -302,16 +359,17 @@
     "space",
     "astronomy"
    ],
-   "sent": "2026-12-10T23:46:02.759Z",
-   "views": 623,
-   "likes": 6,
-   "comments": 0,
    "duration": 35.4,
    "voice": "bm_george",
    "hook_type": null,
-   "age_h_at_metrics": 264.9,
+   "sent": "2026-12-10T23:46:02.759Z",
+   "via": "buffer",
+   "views": 623,
+   "likes": 6,
+   "comments": 0,
+   "age_h_at_metrics": 297.6,
    "views_per_hour": 8.7,
-   "like_rate": 0.0096
+   "like_rate": 0.01
   },
   {
    "buffer_post": "6b184f2292559be29290e316",
@@ -321,16 +379,17 @@
     "space",
     "astronomy"
    ],
-   "sent": "2026-12-09T20:30:54.394Z",
-   "views": 515,
-   "likes": 10,
-   "comments": 1,
    "duration": 30.8,
    "voice": "af_heart",
    "hook_type": null,
-   "age_h_at_metrics": 292.2,
+   "sent": "2026-12-09T20:30:54.394Z",
+   "via": "buffer",
+   "views": 515,
+   "likes": 10,
+   "comments": 1,
+   "age_h_at_metrics": 324.9,
    "views_per_hour": 7.2,
-   "like_rate": 0.0194
+   "like_rate": 0.019
   },
   {
    "buffer_post": "6b183b4bed829864971fa6c9",
@@ -340,16 +399,17 @@
     "luxury",
     "aviation"
    ],
-   "sent": "2026-12-09T01:01:07.337Z",
-   "views": 21,
-   "likes": 1,
-   "comments": 1,
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 311.7,
+   "sent": "2026-12-09T01:01:07.337Z",
+   "via": "buffer",
+   "views": 21,
+   "likes": 1,
+   "comments": 1,
+   "age_h_at_metrics": 344.4,
    "views_per_hour": 0.3,
-   "like_rate": 0.0476
+   "like_rate": 0.048
   },
   {
    "buffer_post": "6b183b4bdb024893293aab10",
@@ -360,14 +420,15 @@
     "volcano",
     "space"
    ],
-   "sent": "2026-12-08T22:00:51.909Z",
-   "views": 20,
-   "likes": 1,
-   "comments": 1,
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 314.7,
+   "sent": "2026-12-08T22:00:51.909Z",
+   "via": "buffer",
+   "views": 20,
+   "likes": 1,
+   "comments": 1,
+   "age_h_at_metrics": 347.4,
    "views_per_hour": 0.3,
    "like_rate": 0.05
   },
@@ -380,37 +441,38 @@
     "weather",
     "volcano"
    ],
-   "sent": "2026-12-08T19:01:09.585Z",
-   "views": 8,
-   "likes": 0,
-   "comments": 1,
    "duration": null,
    "voice": null,
    "hook_type": null,
-   "age_h_at_metrics": 317.7,
+   "sent": "2026-12-08T19:01:09.585Z",
+   "via": "buffer",
+   "views": 8,
+   "likes": 0,
+   "comments": 1,
+   "age_h_at_metrics": 350.4,
    "views_per_hour": 0.1,
    "like_rate": 0.0
   }
  ],
  "by_format": {
   "fact": {
-   "n": 5,
-   "median_views": 965,
+   "n": 6,
+   "median_views": 819.5,
    "evidence": true
+  },
+  "explainer": {
+   "n": 2,
+   "median_views": 808.0,
+   "evidence": false
   },
   "ranking": {
    "n": 4,
-   "median_views": 735.5,
+   "median_views": 736.5,
    "evidence": true
   },
   "curiosity": {
    "n": 1,
    "median_views": 623,
-   "evidence": false
-  },
-  "explainer": {
-   "n": 1,
-   "median_views": 621,
    "evidence": false
   },
   "news": {
@@ -442,47 +504,57 @@
   },
   "film": {
    "n": 1,
-   "median_views": 1262,
+   "median_views": 1265,
    "evidence": false
   },
   "comedy": {
    "n": 1,
-   "median_views": 1262,
+   "median_views": 1265,
    "evidence": false
   },
   "stunts": {
    "n": 1,
-   "median_views": 1262,
+   "median_views": 1265,
+   "evidence": false
+  },
+  "racing": {
+   "n": 1,
+   "median_views": 995,
+   "evidence": false
+  },
+  "auto": {
+   "n": 1,
+   "median_views": 995,
+   "evidence": false
+  },
+  "indycar": {
+   "n": 1,
+   "median_views": 995,
+   "evidence": false
+  },
+  "fuel": {
+   "n": 1,
+   "median_views": 995,
    "evidence": false
   },
   "engineering": {
    "n": 1,
-   "median_views": 742,
+   "median_views": 743,
    "evidence": false
   },
   "wildlife": {
    "n": 3,
-   "median_views": 729,
+   "median_views": 730,
    "evidence": true
   },
   "yellowstone": {
    "n": 1,
-   "median_views": 729,
+   "median_views": 730,
    "evidence": false
   },
   "animals": {
-   "n": 10,
-   "median_views": 713.5,
-   "evidence": true
-  },
-  "ocean": {
-   "n": 4,
-   "median_views": 713.5,
-   "evidence": true
-  },
-  "deep-sea": {
-   "n": 4,
-   "median_views": 713.5,
+   "n": 11,
+   "median_views": 699,
    "evidence": true
   },
   "reptiles": {
@@ -499,6 +571,16 @@
    "n": 1,
    "median_views": 566,
    "evidence": false
+  },
+  "ocean": {
+   "n": 5,
+   "median_views": 527,
+   "evidence": true
+  },
+  "deep-sea": {
+   "n": 5,
+   "median_views": 527,
+   "evidence": true
   },
   "space": {
    "n": 7,
@@ -547,15 +629,15 @@
   }
  },
  "winners": [
-  "Giant isopod 'It didn't eat for 5 years' (deep-sea, fact): 1,123 views at ~10 h, best start ever",
-  "Ghost shark 'This fish flies underwater' (deep-sea, fact): 965 at ~34 h",
-  "LA mountain-lion bridge (news, animals) 1,544 still top overall",
-  "Flamingos (fact) 1,276; Silent-movie stunts (ranking) 1,262"
+  "Race fuel explainer (racing, animated explainer; uploaded by Ben directly on YouTube 10:20 ET Dec 22): 995 views at ~18 h (~55 views/h), 11 likes - strongest first day after the isopod; first racing post",
+  "Giant isopod (deep-sea fact) 1,417 at ~43 h",
+  "LA mountain-lion bridge (news) 1,548 still top overall",
+  "Silent-movie stunts ranking 1,265; Flamingos fact 1,276"
  ],
  "losers": [
-  "Sea spider (#2): 5 views at ~104 h, never got a test audience (pre-fix opening)",
-  "Zero-G ranking (space): 149",
-  "weather/compilation/top5 from the first manual day"
+  "Sea spider fact stuck at 5 views",
+  "Zero-G ranking 149",
+  "Early compilations/top5 (8-21 views)"
  ],
  "notes": [
   "Buffer has not refreshed metrics for any Buffer-sent post since send time, so there is no usable per-format data yet.",
@@ -579,10 +661,11 @@
   "2026-12-19 afternoon: glass squid (#1) 421 views at 3.7 h. Sea spider still 1 view at 52 h: stuck, needs Ben's Studio check. All 3 queued Shorts recut from here on (new openings, working push-in): compare stayed-to-watch against squid, which used the old style.",
   "2026-12-20 morning: metrics last refreshed 2026-12-19 17:44Z. Glass squid (#1) has only one reading (421 views, 2 likes at 3.7 h), too early to judge; sea spider still 1 view at 52 h (excluded from medians). TEST WEEK (Dec 13-19) is inconclusive, not a win: only 5 Buffer posts went out on/after Dec 13 14:00Z (failed posts + 1/day cap). ElevenLabs-voiced readings: Flamingos 1,275, Silent-movie stunts 1,258 (both about double the ~620 norm), Zero-G 149 (space), sea spider 1 (stuck), glass squid 421 at 3.7 h. Voice, topic and format changed together, so the voice's own effect can't be separated. Trending-sound extras can't be compared: Buffer lists no manual uploads since Dec 8. No new failed posts.",
   "2026-12-21 morning: metrics refreshed 2026-12-20 21:07Z. Ghost shark (#4, first post under the Dec 19 opening rules) had 566 views, 12 likes (2.1%) and 1 comment at 6.9 h, ahead of glass squid (453 at 31 h, 0.7% like rate) and the best early start in the deep-sea lane. Sea spider still stuck at 5 views at 79 h. Older posts flat (Flamingos 1,276; silent-movie stunts 1,262). No new failed posts; the Dec 16 otter post stays in error (out of lane, no free day). ElevenLabs: about 1,957 credits left until Jan 12.",
-  "2026-12-22: Buffer metrics refreshed 2026-12-22 00:41Z. Siphonophore post (scheduled today 09:45 ET) still carries its old Dec 18 daily-limit error text but status is scheduled. Old sea otter post (Dec 16, daily-limit error, off-lane animals) and two old drafts (KSC wildlife, astronaut height; off-lane) left as they are: the lane rule keeps space/land animals out of Buffer."
+  "2026-12-22: Buffer metrics refreshed 2026-12-22 00:41Z. Siphonophore post (scheduled today 09:45 ET) still carries its old Dec 18 daily-limit error text but status is scheduled. Old sea otter post (Dec 16, daily-limit error, off-lane animals) and two old drafts (KSC wildlife, astronaut height; off-lane) left as they are: the lane rule keeps space/land animals out of Buffer.",
+  "2026-12-23: Ben uploaded the race-fuel explainer himself on YouTube (Buffer sees it as a 'network' post at 15:20Z Dec 22, ~35 min after the siphonophore Buffer post at 14:45Z). Both went out the same ET day without a limit error, so the cap may again allow 2/day; keep the 24h15m Buffer spacing until a test confirms. The race-fuel Buffer draft (6b2a9ebb0b611823096acf17) is now a duplicate of a live video and must NOT be scheduled. The Dec 16 sea-otter post (6b1fc299...) still sits in Buffer 'error' (daily-limit); left alone: old lane, and the review gate needs Ben's OK before anything goes public."
  ],
- "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots. | 2026-12-10 morning: explore mode (0 posts with >=48h data and known format). Filled the 3 rolling-24h slots with Supermoon draft (curiosity/space), El Nino draft (explainer/weather) and 1 new render: Gorilla sisters living ladder (news/animals, new topic). | 2026-12-11 morning: exploit ~70% (animals topic, which leads): news Short on a new garter snake species found in a 1965 museum specimen + 'Ranking Wildest Yellowstone Animal Moments' (new ranking format, animals topic). Explore ~30%: 'Ranking Craziest Rocket Test Moments' (ranking format, space/engineering). No drafts or failed posts were waiting. | 2026-12-12 morning: rescheduled failed snake news (animals, exploit) to 19:30 ET Dec 12. 2 new renders: 'NASA's Jupiter Probe Just Looked Back at Earth' (news, timely Europa Clipper Earth flyby; exploit the timely-news format) and 'Ranking Most Satisfying Zero-G Moments' (ranking, space/microgravity; explore - rankings untested until Yellowstone/rocket metrics refresh). Kept to 1 new ranking (not 2) because compilation-like formats are the only proven losers and rankings have no data yet; 2 rankings are already in this 24h window. Revisit once ranking metrics exist. | 2026-12-13 morning: Dec 13 ET already held 2 scheduled posts (Europa Clipper news 07:30 ET, Zero-G ranking 12:30 ET), so the 2 new renders go to Dec 14: 07:45 ET 'Flamingos aren't born pink' (fact/animals; test-week weird-fact slot; ElevenLabs voice + 1 AI illustration) and 12:45 ET 'Ranking Craziest Silent-Movie Stunts' (ranking/film; explore: first funny/fail format from public-domain 1923/1928 films). Extra for Ben's trending-sound upload: 'Warm sand makes girl turtles' (NPS footage). Slots keep every rolling 24 h window at <= 3 posts even with Ben's manual upload after 12:30 ET Dec 13. | 2026-12-14 morning: Dec 14 ET already full (Flamingos fact 07:45, Silent-movie stunts ranking 12:45). Scheduled for Dec 15: slot 1 new weird fact 'Sea otters have rock pockets' (animals, exploit, ElevenLabs James) 08:00 ET; slot 2 the waiting verified Zero-G ranking draft 13:00 ET (drafts first; ranking is the best format so far, though space is the weakest topic). Rotation (animal news) moves to the next run. Extra: silent woodpecker-tongue sound video for Ben. Next: prefer animals for rankings. | 2026-12-15 morning: Dec 15 ET already full (otter fact 08:00, Zero-G ranking 13:00); no failed posts or waiting drafts. 2 new renders for Dec 16: slot 1 weird fact 'Wombats poop cubes' (animals, exploit; ElevenLabs James + 1 AI illustration) 08:15 ET; slot 2 rotation = animal news 'Whale sharks wore cameras' (Ningaloo camera-tag study, re-reported this week; animals/ocean, exploit) 13:15 ET. Extra (explore, silent trending-sound): 'Hummingbirds can't walk'. Next run: slot 2 = ranking with an animal topic (best format x best topic). | 2026-12-15 update: Commons blocked all day, so wombat/whale-shark drafts (voice done) wait in drafts/2026-12-15. Rendered NASA-footage fallbacks instead: 'Rockets launch from a wildlife refuge' (curiosity/animals) and 'Astronauts grow taller in space' (fact/space-body). YouTube cap is now 1/day: Dec 16 otter (rescheduled), Dec 17 refuge, Dec 18 astronaut. No trending-sound extra today. Next runs: queue is full through Dec 18; render at most 1 new video per day until Ben confirms the cap, and use the wombat/whale drafts first once Commons works. | 2026-12-16 morning: queue full through Dec 18 (otter Dec 16, refuge Dec 17, astronaut Dec 18), cap 1/day confirmed again. Exploit fact x animals (Flamingos is the 2nd-best Short): rendered 1 new weird fact 'This squid is see-through' (glass squid, NOAA deep-sea footage, ElevenLabs James), scheduled Dec 19 09:00 ET. Extra (silent, trending sound): 'Dumbo octopus flaps its ears'. Next: once cap lifts or queue frees, use wombat/whale drafts if Commons works; otherwise more NOAA deep-sea facts; slot 2 rotation (animal ranking) when 2/day is allowed again; avoid space topics for now. | 2026-12-16 evening: REFOCUS on one lane, 'Deep Sea Weirdos' (deep-sea creature facts, NOAA Ocean Exploration footage, series tag, 15-22 s, no context line, a new shot every 1.5-2.5 s). Queue: Dec 17 sea spider (#2), Dec 18 siphonophore (#3), Dec 19 glass squid re-cut (#1 v2). Refuge and astronaut Shorts moved to Buffer drafts. Judge on stayed-to-watch. | 2026-12-17 morning: exploit the deep-sea fact lane (animals topic leads; fact format's best single post). Dec 17/18/19 already filled under the 1/day cap, so 1 new render queued for the next slot (Dec 20 09:15 ET): DEEP SEA WEIRDOS #4 'This ghost shark isn't a shark'. Sea-otter post left in error (out of the deep-sea lane, and no free day before Dec 21). Trending-sound extra: sea cucumbers. | 2026-12-18 morning: queue full Dec 18-20 at 1/day, so 1 new render for Dec 21 09:30 ET: DEEP SEA WEIRDOS #5 'It didn't eat for 5 years' (giant isopod; exploit fact x animals). Extra: goosefish fishing rod (silent, trending sound). Next: check the first deep-sea views (sea spider, siphonophore) before judging the lane; next free slot Dec 22 09:45 ET. | 2026-12-19 morning: today's one new slot under the 1/day cap goes to the failed siphonophore Short (#3), rescheduled to Dec 22 09:45 ET, so no new Buffer render and no ElevenLabs credits used (2,557 left until Jan 12). Queue: Dec 19 09:00 glass squid, Dec 20 09:15 ghost shark, Dec 21 09:30 giant isopod, Dec 22 09:45 siphonophore. Extra: hagfish slime (silent, trending sound). Next free slot Dec 23 10:00 ET. Before making more of the deep-sea lane, check sea spider and glass squid views; test week re-evaluation is due Dec 20. | 2026-12-20 morning: queue already holds Dec 20 09:15 ghost shark, Dec 21 09:30 isopod, Dec 22 09:45 siphonophore (1/day cap), so 1 new render for the next slot, Dec 23 10:00 ET: DEEP SEA WEIRDOS #6 'This fish has legs' (armored searobin; hook claim visible in the opening shot per the new opening rules). Extra: Casper octopus (silent, trending sound). Next free slot Dec 24 10:15 ET. Strong next idea with footage checked: octopus nursery, a mother guarding big visible eggs (ia:noaa-oe-video-video-playlist-ex2306-octopus-nursery, 24-48 s, 720p; title card 2-4 s). Keep the lane until 10 posts, per the decision rule. | 2026-12-21 morning: queue full Dec 21-23 at 1/day, so 1 new render for the next slot, Dec 24 10:15 ET: DEEP SEA WEIRDOS #7 'This squid has sticky whips' (whiplash squid, bright red 1080p footage, 23.6 s; exploit fact x animals with the visible-claim hook that ghost shark used). Extra: helmet jellyfish (silent, trending sound). Next free slot Dec 25 10:30 ET. Judge the lane on Dec 24 as planned. | 2026-12-22 morning: exploit the deep-sea fact format that just produced the two best starts (isopod, ghost shark) with the new visible-claim opening: Deep Sea Weirdos #8 basket star ('Its arms keep splitting', branching arms visible from frame 0), scheduled Dec 25 10:30 ET (only free slot under the 1-per-rolling-24h cap; Dec 22-24 already queued). Sound extra: cockeyed squid (mismatched eyes) with 'Forget - Pogo' (#1 on ClipMusic YouTube Shorts chart, Dec 14-21). ElevenLabs: 1,957 chars left before today's ~260; about 6 more videos until the monthly reset.",
- "metrics_updated_at": "2026-12-22T00:41:02Z",
+ "plan": "explore: not enough data yet. 2026-12-09 morning: today's 3 YouTube slots filled with the verified 2026-12-08 afternoon drafts (Geminids news, LA wildlife crossing news, 130-year-old fish record). No new renders because no slots remain today. | Afternoon 2026-12-09: no new renders (no posting capacity); morning failures rescheduled to 15:30/18:30/21:30 ET. Supermoon and El Nino drafts still waiting for slots. | 2026-12-10 morning: explore mode (0 posts with >=48h data and known format). Filled the 3 rolling-24h slots with Supermoon draft (curiosity/space), El Nino draft (explainer/weather) and 1 new render: Gorilla sisters living ladder (news/animals, new topic). | 2026-12-11 morning: exploit ~70% (animals topic, which leads): news Short on a new garter snake species found in a 1965 museum specimen + 'Ranking Wildest Yellowstone Animal Moments' (new ranking format, animals topic). Explore ~30%: 'Ranking Craziest Rocket Test Moments' (ranking format, space/engineering). No drafts or failed posts were waiting. | 2026-12-12 morning: rescheduled failed snake news (animals, exploit) to 19:30 ET Dec 12. 2 new renders: 'NASA's Jupiter Probe Just Looked Back at Earth' (news, timely Europa Clipper Earth flyby; exploit the timely-news format) and 'Ranking Most Satisfying Zero-G Moments' (ranking, space/microgravity; explore - rankings untested until Yellowstone/rocket metrics refresh). Kept to 1 new ranking (not 2) because compilation-like formats are the only proven losers and rankings have no data yet; 2 rankings are already in this 24h window. Revisit once ranking metrics exist. | 2026-12-13 morning: Dec 13 ET already held 2 scheduled posts (Europa Clipper news 07:30 ET, Zero-G ranking 12:30 ET), so the 2 new renders go to Dec 14: 07:45 ET 'Flamingos aren't born pink' (fact/animals; test-week weird-fact slot; ElevenLabs voice + 1 AI illustration) and 12:45 ET 'Ranking Craziest Silent-Movie Stunts' (ranking/film; explore: first funny/fail format from public-domain 1923/1928 films). Extra for Ben's trending-sound upload: 'Warm sand makes girl turtles' (NPS footage). Slots keep every rolling 24 h window at <= 3 posts even with Ben's manual upload after 12:30 ET Dec 13. | 2026-12-14 morning: Dec 14 ET already full (Flamingos fact 07:45, Silent-movie stunts ranking 12:45). Scheduled for Dec 15: slot 1 new weird fact 'Sea otters have rock pockets' (animals, exploit, ElevenLabs James) 08:00 ET; slot 2 the waiting verified Zero-G ranking draft 13:00 ET (drafts first; ranking is the best format so far, though space is the weakest topic). Rotation (animal news) moves to the next run. Extra: silent woodpecker-tongue sound video for Ben. Next: prefer animals for rankings. | 2026-12-15 morning: Dec 15 ET already full (otter fact 08:00, Zero-G ranking 13:00); no failed posts or waiting drafts. 2 new renders for Dec 16: slot 1 weird fact 'Wombats poop cubes' (animals, exploit; ElevenLabs James + 1 AI illustration) 08:15 ET; slot 2 rotation = animal news 'Whale sharks wore cameras' (Ningaloo camera-tag study, re-reported this week; animals/ocean, exploit) 13:15 ET. Extra (explore, silent trending-sound): 'Hummingbirds can't walk'. Next run: slot 2 = ranking with an animal topic (best format x best topic). | 2026-12-15 update: Commons blocked all day, so wombat/whale-shark drafts (voice done) wait in drafts/2026-12-15. Rendered NASA-footage fallbacks instead: 'Rockets launch from a wildlife refuge' (curiosity/animals) and 'Astronauts grow taller in space' (fact/space-body). YouTube cap is now 1/day: Dec 16 otter (rescheduled), Dec 17 refuge, Dec 18 astronaut. No trending-sound extra today. Next runs: queue is full through Dec 18; render at most 1 new video per day until Ben confirms the cap, and use the wombat/whale drafts first once Commons works. | 2026-12-16 morning: queue full through Dec 18 (otter Dec 16, refuge Dec 17, astronaut Dec 18), cap 1/day confirmed again. Exploit fact x animals (Flamingos is the 2nd-best Short): rendered 1 new weird fact 'This squid is see-through' (glass squid, NOAA deep-sea footage, ElevenLabs James), scheduled Dec 19 09:00 ET. Extra (silent, trending sound): 'Dumbo octopus flaps its ears'. Next: once cap lifts or queue frees, use wombat/whale drafts if Commons works; otherwise more NOAA deep-sea facts; slot 2 rotation (animal ranking) when 2/day is allowed again; avoid space topics for now. | 2026-12-16 evening: REFOCUS on one lane, 'Deep Sea Weirdos' (deep-sea creature facts, NOAA Ocean Exploration footage, series tag, 15-22 s, no context line, a new shot every 1.5-2.5 s). Queue: Dec 17 sea spider (#2), Dec 18 siphonophore (#3), Dec 19 glass squid re-cut (#1 v2). Refuge and astronaut Shorts moved to Buffer drafts. Judge on stayed-to-watch. | 2026-12-17 morning: exploit the deep-sea fact lane (animals topic leads; fact format's best single post). Dec 17/18/19 already filled under the 1/day cap, so 1 new render queued for the next slot (Dec 20 09:15 ET): DEEP SEA WEIRDOS #4 'This ghost shark isn't a shark'. Sea-otter post left in error (out of the deep-sea lane, and no free day before Dec 21). Trending-sound extra: sea cucumbers. | 2026-12-18 morning: queue full Dec 18-20 at 1/day, so 1 new render for Dec 21 09:30 ET: DEEP SEA WEIRDOS #5 'It didn't eat for 5 years' (giant isopod; exploit fact x animals). Extra: goosefish fishing rod (silent, trending sound). Next: check the first deep-sea views (sea spider, siphonophore) before judging the lane; next free slot Dec 22 09:45 ET. | 2026-12-19 morning: today's one new slot under the 1/day cap goes to the failed siphonophore Short (#3), rescheduled to Dec 22 09:45 ET, so no new Buffer render and no ElevenLabs credits used (2,557 left until Jan 12). Queue: Dec 19 09:00 glass squid, Dec 20 09:15 ghost shark, Dec 21 09:30 giant isopod, Dec 22 09:45 siphonophore. Extra: hagfish slime (silent, trending sound). Next free slot Dec 23 10:00 ET. Before making more of the deep-sea lane, check sea spider and glass squid views; test week re-evaluation is due Dec 20. | 2026-12-20 morning: queue already holds Dec 20 09:15 ghost shark, Dec 21 09:30 isopod, Dec 22 09:45 siphonophore (1/day cap), so 1 new render for the next slot, Dec 23 10:00 ET: DEEP SEA WEIRDOS #6 'This fish has legs' (armored searobin; hook claim visible in the opening shot per the new opening rules). Extra: Casper octopus (silent, trending sound). Next free slot Dec 24 10:15 ET. Strong next idea with footage checked: octopus nursery, a mother guarding big visible eggs (ia:noaa-oe-video-video-playlist-ex2306-octopus-nursery, 24-48 s, 720p; title card 2-4 s). Keep the lane until 10 posts, per the decision rule. | 2026-12-21 morning: queue full Dec 21-23 at 1/day, so 1 new render for the next slot, Dec 24 10:15 ET: DEEP SEA WEIRDOS #7 'This squid has sticky whips' (whiplash squid, bright red 1080p footage, 23.6 s; exploit fact x animals with the visible-claim hook that ghost shark used). Extra: helmet jellyfish (silent, trending sound). Next free slot Dec 25 10:30 ET. Judge the lane on Dec 24 as planned. | 2026-12-22 morning: exploit the deep-sea fact format that just produced the two best starts (isopod, ghost shark) with the new visible-claim opening: Deep Sea Weirdos #8 basket star ('Its arms keep splitting', branching arms visible from frame 0), scheduled Dec 25 10:30 ET (only free slot under the 1-per-rolling-24h cap; Dec 22-24 already queued). Sound extra: cockeyed squid (mismatched eyes) with 'Forget - Pogo' (#1 on ClipMusic YouTube Shorts chart, Dec 14-21). ElevenLabs: 1,957 chars left before today's ~260; about 6 more videos until the monthly reset. | 2026-12-23 morning: racing lane (exploit: the race-fuel explainer's strong start). No new Buffer render: the tires explainer draft (6b2ab4b6ebb2a1830b59c883) is still waiting for Ben's approval; proposed slot moves up to Dec 26 10:45 ET because the race-fuel draft is already live on YouTube. Manual A (narrated fact, explore a new angle: military flyovers at races): 'Jets must hit the last note' (Thunderbirds Daytona 500 DVIDS footage, Everygen liam). Manual B (silent sound): 'A NASCAR on an aircraft carrier' (USS Carl Vinson hoist + Naval Base Coronado race, DVIDS). Trending sound: Clipmusic chart unreachable today; picked from Soundcharts YouTube Global week of Dec 21.",
+ "metrics_updated_at": "2026-12-23T04:24Z",
  "review_2026_12_20": {
   "verdict": "Weekly views did NOT double: posts published Dec 13-19 have 3,594 Buffer-reported views vs 9,024 for posts published Dec 8-12. Cause is volume, not quality: 6 posts went out vs 21 (cap fell to 1/day; manual uploads count toward it; 3 posts failed with the daily-limit error).",
   "per_post": "Per-post quality improved: test-week posts with >=4 days of data median 874 views (Jupiter 490, Flamingos 1,275, Silent-movie stunts 1,258, Zero-G 149) vs median 661 for the previous week's voiced Buffer posts. Flamingos (ElevenLabs, AI illustration, 32 s) and Silent-movie stunts (ranking, 33 s) are the channel's #2 and #3 Buffer posts ever, behind the LA mountain-lion bridge (1,544).",
@@ -628,5 +711,15 @@
    ]
   ],
   "read": "Big jump after the 2026-12-19 opening fix: giant isopod 1,123 views at ~10 h (fastest start ever, 110 views/h) and ghost shark 965 at ~34 h, both with the recut moving openings. Glass squid (old opening) 462; sea spider stuck at 5. 4 deep-sea posts measured; decision rule (10 posts, stayed-to-watch vs 55%) not reached yet."
+ },
+ "racing_lane_2026_12_23": {
+  "posts": [
+   [
+    "Race cars can't use normal gas (YouTube direct)",
+    995,
+    18.1
+   ]
+  ],
+  "read": "1 racing post measured: 995 views in 18 h (~55/h) vs siphonophore deep-sea 527 in 19 h (~28/h) on the same day. One data point, but the new lane and animated-explainer format started well. Keep the lane; judge after ~6 racing posts."
  }
 }

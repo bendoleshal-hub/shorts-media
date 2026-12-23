@@ -1,0 +1,170 @@
+{
+ "slug": "They_Put_A_NASCAR_On_A_Carrier_SOUND",
+ "sound_pairing": true,
+ "title": "A NASCAR on an aircraft carrier 😳 #shorts",
+ "description": "Two days before NASCAR's San Diego Weekend, Navy sailors and NASCAR crew used a crane to lift a display car onto the flight deck of the aircraft carrier USS Carl Vinson (June 17, 2026). Then NASCAR raced on Naval Base Coronado, the first NASCAR event on an active military base. Would you go? Yes or no.",
+ "follow_line": "Follow for one wild racing fact a day.",
+ "hashtags": [
+  "#shorts",
+  "#nascar",
+  "#racing",
+  "#navy",
+  "#cars"
+ ],
+ "category": "2",
+ "sources": "DVIDS videos 1011734/1011735 (Naval Base Coronado: 'U.S. Navy Sailors and NASCAR crew use a crane to move a display car onto the flight deck of Nimitz-class aircraft carrier USS Carl Vinson (CVN 70) as part of NASCAR San Diego Weekend, June 17, 2026'); DVIDS feature 'San Diego Navy NASCAR Weekend 2026' (race weekend June 19-21, 2026, NASCAR Races on Naval Base Coronado); CBS Sports, Jul 23, 2025 ('the first NASCAR event on an active military base'); KSHB/Scripps, Jul 25, 2025 (first-ever street race on an active military base)",
+ "hook_text": [
+  "THEY LIFTED A NASCAR",
+  "ONTO A CARRIER"
+ ],
+ "segments": [
+  {
+   "clip": "dvids:1011735",
+   "start": 30.6,
+   "dur": 2.8,
+   "narration": "",
+   "punch": 1.0,
+   "focus_x": 0.178,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "speed": 1.0,
+   "stamps": [],
+   "role": "hook"
+  },
+  {
+   "clip": "dvids:1011735",
+   "start": 79.3,
+   "dur": 2.4,
+   "narration": "",
+   "punch": 1.2,
+   "focus_x": 0.391,
+   "focus_y": 0.2,
+   "zoom": 0.1,
+   "speed": 1.0,
+   "stamps": [
+    {
+     "text": "USS CARL VINSON",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "JUNE 17, 2026",
+     "at": 0.6,
+     "size": 105,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:1011735",
+   "start": 41.0,
+   "dur": 2.4,
+   "narration": "",
+   "punch": 1.0,
+   "focus_x": 0.427,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "speed": 1.0,
+   "stamps": [
+    {
+     "text": "FOR NASCAR'S",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "SAN DIEGO WEEKEND",
+     "at": 0.6,
+     "size": 90,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:1012062",
+   "start": 12.5,
+   "dur": 2.4,
+   "narration": "",
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "speed": 1.0,
+   "stamps": [
+    {
+     "text": "NASCAR RACED",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "ON A NAVY BASE",
+     "at": 0.6,
+     "size": 105,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:1012062",
+   "start": 18.4,
+   "dur": 2.4,
+   "narration": "",
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "speed": 1.0,
+   "stamps": [
+    {
+     "text": "1ST NASCAR EVENT",
+     "at": 0.1,
+     "size": 95,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "ON AN ACTIVE BASE",
+     "at": 0.6,
+     "size": 92,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "clip": "dvids:1012062",
+   "start": 27.62,
+   "dur": 2.6,
+   "narration": "",
+   "punch": 1.0,
+   "focus_x": 0.5,
+   "focus_y": 0.5,
+   "zoom": 0.1,
+   "speed": 0.75,
+   "stamps": [
+    {
+     "text": "WOULD YOU GO?",
+     "at": 0.1,
+     "size": 100,
+     "color": "white",
+     "y": 1250
+    },
+    {
+     "text": "YES OR NO",
+     "at": 0.6,
+     "size": 110,
+     "color": "yellow",
+     "y": 1400
+    }
+   ]
+  }
+ ]
+}

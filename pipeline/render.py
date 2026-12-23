@@ -334,7 +334,7 @@ def render(spec_path, out_dir):
     if any(m.get("source") == "DVIDS" for m in credits.values()):
         desc += "\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
         desc += "\nTeam names, sponsor logos and car liveries in the footage belong to their owners; no affiliation or endorsement is implied."
-    if any(sg.get("vo_url") or sg.get("vo_file") for sg in segs): desc += "\nVoice: ElevenLabs (elevenlabs.io)"
+    if any(sg.get("vo_url") or sg.get("vo_file") for sg in segs): desc += "\n" + spec.get("voice_credit", "Voice: ElevenLabs (elevenlabs.io)")
     desc += "\n\n" + " ".join(spec.get("hashtags", ["#shorts"]))
     man = dict(slug=slug, title=spec["title"][:100], description=desc[:4900], duration=round(T, 1), file=out, category=spec.get("category", "28"), source_quality=src_q)
     json.dump(man, open(os.path.join(out_dir, slug + ".json"), "w"), indent=1)
@@ -348,7 +348,7 @@ def credit_short(m):
     for org in ("NASA", "USGS", "NOAA Ocean Exploration", "NOAA", "ESA", "National Park Service", "NPS", "U.S. Space Force", "U.S. Navy", "U.S. Air Force", "FEMA"):
         if org in a: a = org; break
     lic = m.get("license", "")
-    return f"{a[:40]} / {lic}" if a else lic
+    return f"{a[:52]} / {lic}" if a else lic
 
 if __name__ == "__main__":
     render(sys.argv[1], sys.argv[2])
