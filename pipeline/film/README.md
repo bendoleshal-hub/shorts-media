@@ -1,0 +1,24 @@
+# Documentary Short kit (three.js + real footage)
+
+Worked example: "The blower was invented by accident" (2026-12-23, 44 s). Every frame is drawn by `film.js` into one
+1080x1920 canvas: 3D scenes, real footage frames, archive photos, labels and captions. About 1-2 s per 3D frame on 2 cores.
+
+Setup (scratch folder, not the repo):
+1. `npm i three`; `ln -s node_modules/three three`; copy this folder; make `assets/`.
+2. Fonts: Barlow Condensed SemiBold, Bold, ExtraBold, ExtraBoldItalic, Medium from github.com/google/fonts `ofl/barlowcondensed` -> `assets/`.
+3. `pip install --break-system-packages faster-whisper demucs soundfile` (torch from the CPU index).
+4. Real-ESRGAN `realesr-general-x4v3.pth` (GitHub release v0.2.5.0) next to `sr.py`, saved as `x4v3.pth`.
+
+Steps:
+1. Narration (Everygen `liam`, speed 1.06, stability 38, style 28). Save the returned word timings as `w1.json`.
+2. `audio_vo.py` tightens the gaps, leaves a hole for the interview quote and writes `timing.json` + `vo_line.wav`.
+   Scene cuts and captions in `film.js` come from `timing.json`, so they follow the voice.
+3. `sr.py in.mp4 start dur x y w h outdir W H blend` upscales low-res footage to JPEG frames. Use blend .5-.6 for cars and
+   objects, .2 where a masked or small face is visible (higher values distort faces). Crop first: it is slow (~3 s a frame).
+4. Interview: `python3 -m demucs --two-stems vocals`, then `mix.py` (voice, quote, original music, sound effects).
+5. Serve the folder (`python3 -m http.server 8765`), `python3 shoot.py stills st/a H+1.2 ...` for previews (letters = cue points),
+   then `python3 shoot.py video seg.mp4 t0 t1`; join the segments and add `mix.wav`.
+
+Reusable parts: `kit.js` (materials, lights, true Roots rotor profile, rounded boxes, instanced balls for air/water/fuel, flame
+textures), `engine.js` (V8 with blower, belt, headers, hood), `wood.js` (1850s wooden machine, hat), `cylsc.js` (two working
+cylinders with crank, rod, valve and combustion). Build a new scene file per topic; do not reuse the same shots every day.

@@ -1242,7 +1242,7 @@
     "968078",
     "1011827"
    ],
-   "status": "draft for review, proposed slot 2026-12-26T10:45:00-05:00 (moved up 2026-12-23: race-fuel draft already live)"
+   "status": "published by Ben directly on YouTube 2026-12-23 17:38 ET (youtube.com/shorts/3PWe9-bu8kM; Buffer network post 6b2c4da028d0fe5984b8b252). The Buffer draft 6b2ab4b6ebb2a1830b59c883 is a duplicate: do not schedule."
   },
   {
    "date": "2026-12-22",
@@ -1364,6 +1364,35 @@
    "first_frame_ok": true,
    "buffer_post": null,
    "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-23",
+   "run": "live session with Ben",
+   "slug": "The_Blower_Was_Invented_By_Accident",
+   "title": "The blower was invented by accident 🤯 #shorts",
+   "format": "explainer",
+   "topics": [
+    "auto",
+    "racing",
+    "engine",
+    "supercharger"
+   ],
+   "topic": "Roots blower / supercharger: failed 1850s water wheel, how the rotors move air, 800-1,000 hp to drive, 11,051 hp peak on Schumacher's car",
+   "hook": "That big thing sticking out of the hood? It was invented by accident.",
+   "hook_type": "real footage + surprise",
+   "title_words": 6,
+   "voice": "everygen:liam {speed 1.06, stability 38, style 28}; real interview audio: Tony Schumacher",
+   "duration": 44.2,
+   "music_seed": 23,
+   "anim": "three.js 3D (pipeline/film)",
+   "clips": [
+    "dvids:720750 (47.75-49.75 burnout; 39.2-41.0 warm-up)",
+    "dvids:284632 (17.1-18.8 dragster; 19.1-20.8 The Sarge)",
+    "dvids:284624 (interview quote 175.5-178.6)",
+    "LOC HAER IN-3 photos 8 and 13"
+   ],
+   "buffer_post": null,
+   "status": "EXAMPLE of the proposed Motors and More documentary format, sent to Ben for review; no verdict yet, not in Buffer"
   }
  ]
 }
