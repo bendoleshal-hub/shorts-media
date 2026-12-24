@@ -1084,7 +1084,7 @@
     "gates": "check.py PASS (WARN: 720p shots at 720 effective lines); opening strip and frame grid every 1.2 s checked; spectrogram clean"
    },
    "buffer_post": "6b28f82f3d42667f066a6124",
-   "status": "scheduled 2026-12-24T10:15:00-05:00 (next slot under the 1/day cap)"
+   "status": "moved back to a Buffer draft 2026-12-23 (Ben: no more deep-sea videos); do not schedule"
   },
   {
    "date": "2026-12-21",
@@ -1142,7 +1142,7 @@
    "voice": "elevenlabs:c1rY2UegY9FCAFayo2PO (James), eleven_v4",
    "duration": 19.8,
    "buffer_post": "6b2a485e10d00790e0aac984",
-   "status": "scheduled 2026-12-25T10:30:00-05:00 (next slot under the 1/day rolling cap)",
+   "status": "moved back to a Buffer draft 2026-12-23 (Ben: no more deep-sea videos); do not schedule",
    "first_frame_ok": true,
    "media_mix": {
     "footage": 11,
@@ -1367,7 +1367,7 @@
   },
   {
    "date": "2026-12-23",
-   "run": "live session with Ben",
+   "run": "live session with Ben (Buffer)",
    "slug": "The_Blower_Was_Invented_By_Accident",
    "title": "The blower was invented by accident 🤯 #shorts",
    "format": "explainer",
@@ -1391,8 +1391,35 @@
     "dvids:284624 (interview quote 175.5-178.6)",
     "LOC HAER IN-3 photos 8 and 13"
    ],
+   "buffer_post": "6b2c63fba67e7d5caa5cdf0d",
+   "status": "scheduled 2026-12-24T10:30:00-05:00. Ben saw the example on 2026-12-23 and asked for Buffer to post 1 video a day in this format."
+  },
+  {
+   "date": "2026-12-23",
+   "run": "live session with Ben (manual upload)",
+   "slug": "This_Tire_Can_Never_Go_Flat",
+   "title": "This tire can never go flat 🤯 #shorts",
+   "format": "explainer",
+   "topics": [
+    "auto",
+    "tires",
+    "engineering"
+   ],
+   "topic": "airless spring tire: NASA/Goodyear steel mesh, nickel-titanium shape memory, Apollo rover woven tires",
+   "hook": "This tire can never go flat. There's no air in it!",
+   "hook_type": "real footage + bold claim",
+   "title_words": 6,
+   "voice": "everygen:liam {speed 1.06, stability 38, style 28}; real interview audio: Dr. Heather Oravec (NASA)",
+   "duration": 47.5,
+   "music_seed": 41,
+   "anim": "three.js 3D (pipeline/film/airless_tire)",
+   "clips": [
+    "nasa:Surprisingly_STEM_1080 (65.9-67.6, 103.5-105, 101.1-102.8, 75.9-79, 96.1-99.4)",
+    "nasa:Exploring the Moon_ Lunar Rovers (88.55-93.7, 126.6-129.2)",
+    "NASA photos GRC-2020-C-00516, 7020255"
+   ],
    "buffer_post": null,
-   "status": "EXAMPLE of the proposed Motors and More documentary format, sent to Ben for review; no verdict yet, not in Buffer"
+   "status": "sent to Ben for manual upload"
   }
  ]
 }

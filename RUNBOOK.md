@@ -1,9 +1,54 @@
-# Weekly Status Shorts — daily runbook
+# Motors and More (formerly Weekly Status) Shorts — daily runbook
 
 Goal: every day, publish **3 high-quality, fact-checked YouTube Shorts** (one morning run) to the "Weekly Status" channel through Buffer,
 built from **real public-domain / Creative Commons footage** (NASA library, Wikimedia Commons, Internet Archive),
 with an AI voiceover, word-by-word captions, stat callouts, music and sound effects. The owner does not review
 videos, so quality and accuracy checks below are mandatory, not optional.
+
+## MOTORS AND MORE (2026-12-23, Ben. READ FIRST. Overrides every section below where they conflict)
+The YouTube channel is now **Motors and More** (@Motorsandmoree). It is the same channel Buffer still calls "Weekly Status".
+Ben: "Our channel will be focused on automotive and racing knowledge... in depth animations on how parts, and cars, bikes work...
+not look like normal AI slop in case YouTube needs to verify the channel for monetization... pull real interviews, videos, and
+fun facts related to one topic... easy to understand and made for people of all ages." Goal: 1,000 subscribers through
+consistently high quality. Audience: the banner is a blown drag car, a dirt-bike wheel and wrenches, so gearheads, hot-rod, drag
+and bike fans, plus curious kids and parents.
+
+**What changed**
+- Ben, 2026-12-23 evening, after seeing the example: "No more deep sea videos. Have Buffer post 1 video per day based off this new
+  racing and motor format. Send me 1 other video to upload manually." So: **2 videos a day, both "how it works" documentary
+  Shorts on different topics**: one for Buffer (format `explainer`, tag `fmt:explainer` + `topic:auto` or `topic:racing`) and one
+  sent to him for manual upload (not in Buffer). Quality over quantity: one excellent video beats two weak ones. No deep-sea,
+  space-only or animal videos. The silent trending-sound video is retired.
+- REVIEW GATE below still applies: save as a Buffer draft, send it to Ben, never schedule it yourself.
+- Approved example: "The blower was invented by accident" (`drafts/2026-12-23/blower/`, code in `pipeline/film/`).
+
+**Recipe (every item required)**
+1. **One part or one idea per video** (blower, differential, clutch, turbo, carburetor, drum vs disc brakes, chain drive, valves...).
+   It needs a surprising true story, not only a definition.
+2. **A real person speaking, with their own audio**: at least one 2-6 s quote. Public domain only: DVIDS interviews (WebSearch
+   `site:dvidshub.net video <topic> interview`; the DVIDS search page itself is blocked from the shell), NASA, Library of
+   Congress, Prelinger films. Never TV, podcasts or other YouTubers' clips. Quote people in context: no edits that change the
+   meaning, and do not imply they endorse the channel. Transcribe with faster-whisper and clean the voice with demucs
+   (`--two-stems vocals`), which also removes any music under it (Content ID).
+3. **Real footage and real documents**: the part on a real car, plus historic photos or drawings (Library of Congress HAER/HABS via
+   `https://www.loc.gov/item/<id>/?fo=json`). Put the source and year on screen.
+4. **In-depth original 3D animation** of the inside of the part: correct moving geometry, a cutaway, labels and arrows. Use the
+   three.js kit in `pipeline/film/` (see its README). Never the old flat 2D style.
+5. **Facts**: primary sources first. If sources disagree on a date or number, say it in a way that is true for all of them. Label
+   legends as stories ("the story goes").
+6. **Script**: a 10-year-old should follow it. 90-115 words, 35-45 s, short sentences, one idea per line, no jargon without a
+   picture of it. Hook = the part on a real car + the surprise. End on a callback to the story.
+7. **Look**: Barlow Condensed, white captions in short phrases with one key phrase in gold (no bouncing single words, no emoji on
+   screen), red/white/blue "MOTORS AND MORE" tag top left, source line under it, nothing important below 80 % of the height.
+8. **Before sending**: check.py PASS; look at a frame every 0.5 s; transcribe the final mix and compare it with the script.
+Description first line: "Follow Motors and More to see how cars, bikes and engines really work." Category 2.
+Say plainly in the description that the narration is an AI voice. Ben recording the narration himself would help the monetization
+review more than anything else; if he sends a recording, use it.
+
+Used: blower / Roots supercharger (2026-12-23, Buffer); airless spring tire / nickel-titanium (2026-12-23, manual, Heather Oravec). Interviews found but unused: Tony Schumacher 284624 (more quotes at 303-354 s about
+moving 13 semis and 14 race cars), Nick Ienatsch on sport bikes 150904 (low-res), rider-course coaches 597291, Coast Guard drag team
+314698 (driver and crew interviews, burnouts).
+Prelinger "Around the Corner" (1937, `ia:Aroundth1937`) explains the differential.
 
 ## 0. Setup (every run starts fresh)
 1. Attach the repo with push access (`add_repo` owner `bendoleshal-hub`, repo `shorts-media`, access `push`).
@@ -116,7 +161,7 @@ Description first line: "Follow for one wild racing fact a day." Category 2 (Aut
 into the track; why pit crews change tires in seconds; why NASCAR engines rev so high; turbo vs naturally aspirated;
 why brakes glow red; why drivers weave to warm tires; how a HANS device protects the neck; why drag cars do burnouts;
 what a restrictor plate does; how regenerative braking works in EVs; why race cars have no doors (NASCAR).
-Used: race fuel / octane / knock (2026-12-22; Ben uploaded it himself on YouTube Dec 22, so its Buffer draft is a duplicate, never schedule it); tires/slicks (Buffer draft); IMS infield size; Coca-Cola 600 length; flyover timed to the anthem (2026-12-23, manual A); NASCAR display car craned onto USS Carl Vinson + Naval Base Coronado race (2026-12-23, manual B).
+Used: race fuel / octane / knock and tires/slicks (Ben uploaded both himself on YouTube, Dec 22 and Dec 23, so both Buffer drafts are duplicates, never schedule them); IMS infield size; Coca-Cola 600 length; flyover timed to the anthem (2026-12-23, manual A); NASCAR display car craned onto USS Carl Vinson + Naval Base Coronado race (2026-12-23, manual B).
 More DVIDS ids (2026-12-23): 874005 (Thunderbirds 2023 Daytona 500 B-roll, 1080p: cockpit, formation overhead, jets over the tower; NASCAR cars behind a fence at 41-44.7 s), 996808 (Thunderbirds at Daytona 500 2026, 1080p: radio spotters atop the speedway, formation at 50-53 s), 1011735 (4K: display car craned onto USS Carl Vinson), 1012062 (vertical NASCAR San Diego recap, many glitch/text effects: usable 12.3-14.7, 18.4-19.5, 27.6-29.3 s). Local renders with an Everygen voice: set the spec's `voice_credit` (render.py otherwise credits ElevenLabs).
 
 ## OPENING RULES (2026-12-19, Ben asked why nothing has gone viral, then "so fix it". Overrides everything below where they conflict)

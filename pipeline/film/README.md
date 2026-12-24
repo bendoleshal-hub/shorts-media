@@ -22,3 +22,10 @@ Steps:
 Reusable parts: `kit.js` (materials, lights, true Roots rotor profile, rounded boxes, instanced balls for air/water/fuel, flame
 textures), `engine.js` (V8 with blower, belt, headers, hood), `wood.js` (1850s wooden machine, hat), `cylsc.js` (two working
 cylinders with crank, rod, valve and combustion). Build a new scene file per topic; do not reuse the same shots every day.
+
+Second example, `airless_tire/` ("This tire can never go flat", 2026-12-23): own `tire.js` (spring tire whose mesh sinks onto rocks
+and can keep a dent through a small vertex-shader patch, rubber tire, rim, ground, atom lattice, stretch comparison) and
+`film.js`. Its `audio_vo.py` places several interview quotes between narration lines. Uses the same `kit.js`, `shoot.py` and
+`index.html`. Real footage was already 1080p there, so frames came straight from ffmpeg (no upscaling needed).
+Practical: cut captions at scene changes, keep moving parts above y 1300 so captions stay clear, preview every scene with
+`shoot.py stills` before the full render, and never run two heavy jobs at once (2 CPU cores).
