@@ -1438,17 +1438,19 @@
    "hook": "In 1954, this Air Force doctor rode a rocket sled at 632 miles an hour.",
    "hook_type": "real archive footage + surprise",
    "title_words": 7,
-   "voice": "everygen:liam {speed 1.06, stability 38, style 28, similarity 80} (1 credit); real interview audio: Jeff Duford (AFRL senior historian)",
-   "duration": 42.6,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80} (v2 after Ben's voice feedback); real interview audio: Jeff Duford",
+   "duration": 42.2,
    "music_seed": 57,
    "anim": "three.js 3D (pipeline/film/seatbelt)",
    "clips": [
     "dvids:840517 (59.1-61.6 sled, 67.9-69.4 run, 70-72.2 spray, 74.4-77.2 face, 95.75-96.75 + 100.05-103.15 crash tests, 187-189.6 buckling, 155.2-156.7 + 162-164.6 + 168-169.4 law signing)",
-    "dvids:834398 (73.22-77.6 Duford quote)"
+    "dvids:834398 (73.22-77.6 Duford quote)",
+    "v2: dvids:840517 46.3-49.9 sled launch (3.6 s) and 67.9-72.2 run into the water brake (4.2 s) replace the short run/spray cuts and the 3D finale"
    ],
    "buffer_post": "6b2cefa2b187c1e57cb32d65",
-   "buffer_asset": "6b2cef81a058d7495b468dc2",
-   "status": "draft for review, proposed slot 2026-12-24T19:45:00-05:00"
+   "buffer_asset": "6b2d43d7df13c6a677efc110",
+   "status": "draft for review, proposed slot 2026-12-24T19:45:00-05:00",
+   "ben_feedback": "2026-12-24: fix pronunciation, voice overall; longer clips of cars running; topics NASCAR, motocross, IMSA, WEC, F1. Remade the same day."
   },
   {
    "date": "2026-12-24",
@@ -1467,18 +1469,20 @@
    "hook": "Race drivers wear this odd collar on every run. A professor invented it.",
    "hook_type": "real footage + patent document",
    "title_words": 6,
-   "voice": "everygen:liam {speed 1.06, stability 38, style 28, similarity 80} (1 credit); real interview audio: Tony Schumacher",
-   "duration": 47.0,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80}; TTS text 'Hahns device' (v2: v1 said HANS like 'hands'); real interview audio: Tony Schumacher",
+   "duration": 48.0,
    "music_seed": 63,
    "anim": "three.js 3D (pipeline/film/hans)",
    "clips": [
     "dvids:720750 (45.22-47.2 cockpit at .72x, 37.8-40 crew, 47.3-50.2 burnout)",
     "dvids:284624 (192.62-199.8 quote)",
     "dvids:885399 (196-200.4 NASCAR cars, crop)",
-    "US Patent 4,638,510 pages 1-2"
+    "US Patent 4,638,510 pages 1-2",
+    "v2: dvids:720750 49.5-51.4 Funny Car burnout + pass; dvids:314698 106.0-107.6 launch + 107.75-110.5 full pass (cropped off beer board) replace the crew shot, burnout and 3D ending"
    ],
    "buffer_post": null,
-   "status": "sent to Ben for manual upload"
+   "status": "sent to Ben for manual upload",
+   "ben_feedback": "2026-12-24: HANS pronunciation, voice overall, longer running clips. Remade the same day."
   }
  ]
 }

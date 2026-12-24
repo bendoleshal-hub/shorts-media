@@ -22,6 +22,26 @@ and bike fans, plus curious kids and parents.
 - REVIEW GATE below still applies: save as a Buffer draft, send it to Ben, never schedule it yourself.
 - Approved example: "The blower was invented by accident" (`drafts/2026-12-23/blower/`, code in `pipeline/film/`).
 
+**Ben, 2026-12-24 (after the seat belt + HANS videos): "Fix the pronunciation. And I want some longer clips of cars actually
+running down the strip. Do topics for NASCAR, motocross, IMSA, WEC, and F1."**
+- **Topic lanes from now on:** rotate NASCAR, motocross/Supercross, IMSA (Daytona 24, Sebring 12, Petit Le Mans), WEC
+  (Le Mans 24 and endurance prototypes) and Formula 1. Each video is still one part or idea from that series (e.g. NASCAR
+  restrictor plates or the Next Gen car's single lug nut, motocross suspension or holeshot devices, IMSA hybrid prototypes or
+  night headlights, WEC Le Mans fuel stints and driver swaps, F1 DRS, halo or brake-by-wire) with a true story, a real interview
+  and real footage. Public-domain footage leads: DVIDS military events at Daytona/Sebring/Charlotte/Talladega, COTA US Grand
+  Prix flyovers, Supercross/AMA military appreciation nights, NASA aero tests. If no public-domain footage of the series itself
+  exists (often WEC/F1), use real documents (patents, rule-book pages, government photos) plus 3D, and say on screen what the
+  footage is; never use TV, team or series clips.
+- **Longer real driving shots:** at least two shots of cars (or bikes) actually running, 4-6 s each, ideally one in the first
+  5 s and one at the end; about a third of the runtime should be real vehicles moving. Prefer continuous shots over 1-2 s cuts.
+  DVIDS 314698 (Coast Guard drag racer, 720x406): 103.2-107.6 staged launch, 107.7-115.8 full pass toward the timing board (crop
+  out the beer-sponsor board: zoom 1.3, cx .3, cy .85); 720750 49.5-51.4 Funny Car burnout + pass; 840517 46.3-49.9 rocket sled
+  launch, 67.9-72.2 sled run into the water brake.
+- **Voice:** Everygen `liam` with calmer settings `{speed 1.02, stability 55, style 8, similarity_boost 80, use_speaker_boost true}`
+  (the old style 28 sounded off to Ben). Respell names and acronyms the voice gets wrong in the TTS text only, keep the real
+  spelling in captions: HANS -> "Hahns device". After every voiceover, run faster-whisper on it and on the final mix; any word
+  transcribed as a different word (e.g. HANS -> "hands") must be respelled and regenerated before building.
+
 **Recipe (every item required)**
 1. **One part or one idea per video** (blower, differential, clutch, turbo, carburetor, drum vs disc brakes, chain drive, valves...).
    It needs a surprising true story, not only a definition.

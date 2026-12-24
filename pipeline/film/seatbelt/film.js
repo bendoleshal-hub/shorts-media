@@ -6,7 +6,7 @@ await fonts();
 const TM=await(await fetch('timing.json')).json();
 const L=TM.lines,q1=TM.quotes.q1[0][0];
 const w0=(s,n=0)=>TM.words.filter(w=>w[0].toLowerCase().replace(/[^a-z0-9'-]/g,'')===s)[n][1];
-const Q={B:2.5,C:4.0,D:L[1].t0-.08,E:L[3].t0-.1,F:L[4].t0-.06,G:L[5].t0+.6,H:L[6].t0-.08,I:L[7].t0-.12,J:q1-.06,K:L[10].t0-.1,K2:L[10].t0+1.4,K3:L[10].t0+4.0,M:L[11].t0-.12,END:TM.end};window.Q=Q;
+const Q={B:1.9,D:L[1].t0-.08,E:L[3].t0-.1,F:L[4].t0-.06,G:L[5].t0+.6,H:L[6].t0-.08,I:L[7].t0-.12,J:q1-.06,K:L[10].t0-.1,K2:L[10].t0+1.4,K3:L[10].t0+4.0,M:L[11].t0-.12,END:TM.end};window.Q=Q;
 const CAP=makeCaps([["In 1954,",3,"1954"],["this Air Force doctor",4],["rode a rocket sled",4,"rocket sled"],["at 632 miles an hour.",7,"632"],["Then he stopped",3],["in 1.4 seconds.",5,"1.4 seconds"],["On purpose.",2,"On purpose."],
  ["John Stapp felt",3,"John Stapp"],["about 40 times",3,"40 times"],["the pull of gravity.",4],["Why?",1],["The Air Force was losing",5],["almost as many men",4],["in car crashes",3,"car crashes"],["as in plane crashes.",4],["So he pushed",3],["for seat belts.",3,"seat belts"],
  ["Inside yours,",2],["the strap winds",3],["onto a spool.",3,"spool"],["Brake hard,",2,"Brake hard"],["and a little weight",4,"weight"],["swings forward,",2],["tipping a hook",3,"hook"],["into a toothed gear.",4,"toothed gear"],["The spool locks.",3,"locks"],
@@ -35,8 +35,7 @@ function retr(t){const l=t-Q.I,b=w0('brake'),hk=w0('hook'),lk=w0('locks');
 }
 const S={
  async hook(t){film(await clip('sled1',t,75),t,[1.0,1.06],2.5);source(ARCH);stamp('632 MPH',W/2,VY+VH-90,150,'#ffc93c',clamp((t-w0('six')+.05)/.25))},
- async run(t){const l=t-Q.B;film(await clip('sledrun',l,45),l,[1.02,1.08],1.5);source(ARCH);stamp('632 MPH',W/2,VY+VH-90,150,'#ffc93c',1)},
- async spray(t){const l=t-Q.C;film(await clip('spray',l,66),l,[1.0,1.08],1.5);source(ARCH)},
+ async run(t){const l=t-Q.B;film(await clip('launch',l,108),l,[1.0,1.1],3.6);source(ARCH);stamp('632 MPH',W/2,VY+VH-90,150,'#ffc93c',clamp((t-w0('six')+.05)/.25))},
  async brake3d(t){const l=t-Q.D,tb=w0('stopped')+.05;sledShot(t,tb,cx=>[[cx-1.2+.3*l,3.4,15.5],[cx+.5,.9,0],30],'watch');label('SCOOP HITS THE WATER',[SL.S.position.x+1.6,.45,.4],-80,-420,clamp((t-tb-.2)/.25)*(1-ss(Q.E-.5,Q.E-.2,t)),'#9fd3ff')},
  async face(t){const l=t-Q.E;film(await clip('face',l,84,.88),l,[1.0,1.1],3.2);source(ARCH);stamp('40 G',W/2,VY+VH-90,170,'#ff6a4a',clamp((t-w0('forty')+.05)/.25))},
  async why(t){const l=t-Q.F;film(await clip('crash1',l,43),l,[1.02,1.06],1.4);source('REAL FOOTAGE · AIR FORCE CAR CRASH TESTS, 1950s')},
@@ -47,10 +46,10 @@ const S={
  async lbj1(t){const l=t-Q.K;film(await clip('lbj1',l,45),l,[1.0,1.05],1.4);source('REAL PHOTO · WHITE HOUSE LAW SIGNING, 1966 (VIA AFRL)');stamp('1966',W/2,VY+VH-90,150,'#ffc93c',clamp((t-w0('nineteen',1)+.05)/.25))},
  async lbj2(t){const l=t-Q.K2;film(await clip('lbj2',l,78),l,[1.0,1.08],2.6);source('REAL PHOTO · WHITE HOUSE LAW SIGNING, 1966 (VIA AFRL)')},
  async act(t){const l=t-Q.K3;film(await clip('act',l,42),l,[1.0,1.06],1.4);source('THE 1966 LAW: NATIONAL TRAFFIC AND MOTOR VEHICLE SAFETY ACT')},
- async finale(t){const l=t-Q.M,tb=w0('brakes')+.1;sledShot(t,tb,cx=>[[cx+11.5,2.2+.4*l/4,7.5],[cx-.3,1.0,0],30],'mph')},
+ async finale(t){const l=t-Q.M;film(await clip('finale',l,129),l,[1.0,1.08],4.2);source(ARCH);stamp('632 MPH',W/2,VY+VH-90,150,'#ffc93c',clamp((t-w0('six',1)+.05)/.25))},
 };
-const order=[['hook',0],['run',Q.B],['spray',Q.C],['brake3d',Q.D],['face',Q.E],['why',Q.F],['crash',Q.G],['buckle',Q.H],['retr',Q.I],['duford',Q.J],['lbj1',Q.K],['lbj2',Q.K2],['act',Q.K3],['finale',Q.M]];
+const order=[['hook',0],['run',Q.B],['brake3d',Q.D],['face',Q.E],['why',Q.F],['crash',Q.G],['buckle',Q.H],['retr',Q.I],['duford',Q.J],['lbj1',Q.K],['lbj2',Q.K2],['act',Q.K3],['finale',Q.M]];
 window.draw=async t=>{let i=order.length-1;while(i>0&&t<order[i][1]-1e-6)i--;const n=order[i][0];X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;X.clearRect(0,0,W,H);await S[n](t);
- if(['brake3d','finale'].includes(n))source('ORIGINAL 3D ANIMATION · SIMPLIFIED, NOT TO SCALE');brand();if(n!=='duford')caption(CAP,t);if(t>Q.END-.12){X.fillStyle=`rgba(0,0,0,${ss(Q.END-.12,Q.END,t)*.5})`;X.fillRect(0,0,W,H)}};
+ if(['brake3d'].includes(n))source('ORIGINAL 3D ANIMATION · SIMPLIFIED, NOT TO SCALE');brand();if(n!=='duford')caption(CAP,t);if(t>Q.END-.12){X.fillStyle=`rgba(0,0,0,${ss(Q.END-.12,Q.END,t)*.5})`;X.fillRect(0,0,W,H)}};
 window.grab=q=>cv.toDataURL('image/jpeg',q||.95);window.ready=true;
 const cv=document.getElementById('c');
