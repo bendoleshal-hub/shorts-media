@@ -6,7 +6,7 @@ async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(args=["--use-angle=swiftshader","--enable-unsafe-swiftshader","--ignore-gpu-blocklist"]); pg=await b.new_page(viewport={"width":1080,"height":1920})
         pg.on("console",lambda m: print("console:",m.text[:300]) if m.type in("error",) or "MISMATCH" in m.text else None); pg.on("pageerror",lambda e: print("pageerror:",e))
-        await pg.goto("http://127.0.0.1:8765/index.html"); await pg.wait_for_function("window.ready===true",timeout=90000)
+        await pg.goto("http://127.0.0.1:"+os.environ.get("PORT","8765")+"/index.html"); await pg.wait_for_function("window.ready===true",timeout=90000)
         if mode=="stills":
             q=await pg.evaluate("window.Q"); print({k:round(v,2) for k,v in q.items()})
             for t in a:

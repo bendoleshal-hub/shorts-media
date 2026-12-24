@@ -1392,7 +1392,7 @@
     "LOC HAER IN-3 photos 8 and 13"
    ],
    "buffer_post": "6b2c63fba67e7d5caa5cdf0d",
-   "status": "scheduled 2026-12-24T10:30:00-05:00. Ben saw the example on 2026-12-23 and asked for Buffer to post 1 video a day in this format."
+   "status": "published by Ben directly on YouTube 2026-12-23 19:16 ET (youtube.com/shorts/0mg8EDUGXw8; Buffer network post 6b2c64a9594a2d876d62ba4e). The Buffer copy 6b2c63fba67e7d5caa5cdf0d was still scheduled for 2026-12-24 10:30 ET; the 2026-12-24 run moved it back to drafts to avoid a duplicate. Do not schedule it."
   },
   {
    "date": "2026-12-23",
@@ -1417,6 +1417,65 @@
     "nasa:Surprisingly_STEM_1080 (65.9-67.6, 103.5-105, 101.1-102.8, 75.9-79, 96.1-99.4)",
     "nasa:Exploring the Moon_ Lunar Rovers (88.55-93.7, 126.6-129.2)",
     "NASA photos GRC-2020-C-00516, 7020255"
+   ],
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-24",
+   "run": "scheduled daily job",
+   "lane": "buffer",
+   "slug": "He_Stopped_From_632mph_On_Purpose",
+   "title": "He stopped from 632 mph on purpose 🤯 #shorts",
+   "format": "explainer",
+   "topics": [
+    "auto",
+    "safety",
+    "seat-belt",
+    "history"
+   ],
+   "topic": "seat belt inertia-reel retractor (spool, swinging weight, pawl, ratchet gear) + John Paul Stapp's 632 mph water-braked rocket sled run (Dec 10, 1954), Air Force car crash losses, 1966 safety law",
+   "hook": "In 1954, this Air Force doctor rode a rocket sled at 632 miles an hour.",
+   "hook_type": "real archive footage + surprise",
+   "title_words": 7,
+   "voice": "everygen:liam {speed 1.06, stability 38, style 28, similarity 80} (1 credit); real interview audio: Jeff Duford (AFRL senior historian)",
+   "duration": 42.6,
+   "music_seed": 57,
+   "anim": "three.js 3D (pipeline/film/seatbelt)",
+   "clips": [
+    "dvids:840517 (59.1-61.6 sled, 67.9-69.4 run, 70-72.2 spray, 74.4-77.2 face, 95.75-96.75 + 100.05-103.15 crash tests, 187-189.6 buckling, 155.2-156.7 + 162-164.6 + 168-169.4 law signing)",
+    "dvids:834398 (73.22-77.6 Duford quote)"
+   ],
+   "buffer_post": "6b2cefa2b187c1e57cb32d65",
+   "buffer_asset": "6b2cef81a058d7495b468dc2",
+   "status": "draft for review, proposed slot 2026-12-24T19:45:00-05:00"
+  },
+  {
+   "date": "2026-12-24",
+   "run": "scheduled daily job",
+   "lane": "manual",
+   "slug": "A_Professor_Invented_This_Racing_Collar",
+   "title": "A professor invented this racing collar 🏁 #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing",
+    "auto",
+    "safety",
+    "hans"
+   ],
+   "topic": "HANS head-and-neck restraint: head whips forward in a frontal crash, Bob Hubbard (MSU professor) + Jim Downing (racer), friend Patrick Jacquemart killed early 1980s, US Patent 4,638,510 (1987), NASCAR mandate Oct 2001, F1 2003",
+   "hook": "Race drivers wear this odd collar on every run. A professor invented it.",
+   "hook_type": "real footage + patent document",
+   "title_words": 6,
+   "voice": "everygen:liam {speed 1.06, stability 38, style 28, similarity 80} (1 credit); real interview audio: Tony Schumacher",
+   "duration": 47.0,
+   "music_seed": 63,
+   "anim": "three.js 3D (pipeline/film/hans)",
+   "clips": [
+    "dvids:720750 (45.22-47.2 cockpit at .72x, 37.8-40 crew, 47.3-50.2 burnout)",
+    "dvids:284624 (192.62-199.8 quote)",
+    "dvids:885399 (196-200.4 NASCAR cars, crop)",
+    "US Patent 4,638,510 pages 1-2"
    ],
    "buffer_post": null,
    "status": "sent to Ben for manual upload"

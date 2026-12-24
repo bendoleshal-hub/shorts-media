@@ -45,10 +45,18 @@ Description first line: "Follow Motors and More to see how cars, bikes and engin
 Say plainly in the description that the narration is an AI voice. Ben recording the narration himself would help the monetization
 review more than anything else; if he sends a recording, use it.
 
-Used: blower / Roots supercharger (2026-12-23, Buffer); airless spring tire / nickel-titanium (2026-12-23, manual, Heather Oravec). Interviews found but unused: Tony Schumacher 284624 (more quotes at 303-354 s about
+Used: blower / Roots supercharger (2026-12-23, Buffer); airless spring tire / nickel-titanium (2026-12-23, manual, Heather Oravec). Seat belt retractor / John Stapp rocket sled (2026-12-24, Buffer draft, Jeff Duford AFRL 834398 + AFRL 840517 archive); HANS device (2026-12-24, manual, Tony Schumacher 284624 at 192.6-199.8 s, US Patent 4,638,510 from patentimages.storage.googleapis.com, NHRA 720750, NASCAR 885399). Interviews found but unused: Tony Schumacher 284624 (more quotes at 303-354 s about
 moving 13 semis and 14 race cars), Nick Ienatsch on sport bikes 150904 (low-res), rider-course coaches 597291, Coast Guard drag team
 314698 (driver and crew interviews, burnouts).
 Prelinger "Around the Corner" (1937, `ia:Aroundth1937`) explains the differential.
+**2026-12-24 lessons:** (1) Ben uploads approved videos directly on YouTube (Buffer shows them as `via: network`). Before
+anything in Buffer goes out, compare scheduled posts with recent network posts; a scheduled copy of a video Ben already
+uploaded must go back to drafts (done for the blower on Dec 24) and be flagged to him. (2) The 3D documentary format is the
+best performer by far (blower: ~146 views/h, 2.2 % like rate in its first 9 h). (3) US patents are public-domain real
+documents (`https://patentimages.storage.googleapis.com/pdfs/US<number>.pdf`). (4) AFRL "Lab To Life" (838281/840517) and
+"Tech Museum Series" (834398, 920528) videos carry archive film of Stapp's sleds and crash tests; their music bed is removed by demucs.
+Leads not yet used: AFRL 838281 (same as 840517), DVIDS 314698 Coast Guard drag racer interview (4.6 s eighth-mile, 171 mph), 284624 Schumacher
+quotes on "13 semis, 14-plus race cars" logistics, NASA Dryden truck-aerodynamics photos EC75-4724 / E81-38096 (no interview found yet).
 
 ## 0. Setup (every run starts fresh)
 1. Attach the repo with push access (`add_repo` owner `bendoleshal-hub`, repo `shorts-media`, access `push`).

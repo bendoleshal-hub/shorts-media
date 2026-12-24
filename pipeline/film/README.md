@@ -29,3 +29,13 @@ and can keep a dent through a small vertex-shader patch, rubber tire, rim, groun
 `index.html`. Real footage was already 1080p there, so frames came straight from ffmpeg (no upscaling needed).
 Practical: cut captions at scene changes, keep moving parts above y 1300 so captions stay clear, preview every scene with
 `shoot.py stills` before the full render, and never run two heavy jobs at once (2 CPU cores).
+
+Third and fourth examples (2026-12-24): `seatbelt/` ("He stopped from 632 mph on purpose": water-braked rocket sled with spray
+particles + inertia-reel retractor cutaway with spool, swinging weight, pawl and ratchet gear) and `hans/` ("A professor invented
+this racing collar": belted crash dummy whose head whips forward, HANS yoke + tethers, see-through helmet cutaway, ghost head).
+Shared helpers now live in `base.js` (renderer, captions from word counts, labels, chips, stamps, `film()` 4:3 archive window
+with the tricolour bar, `doc()` for scanned documents, `nameplate()`/`quote()` for interviews). Generic scripts:
+`ext_panel.py` (cut 4:3 panel frames from DVIDS clips, crop away the AFRL watermark with zoom 1.2/cy .3), `audio_vo2.py <dir>`
+(reads `cfg.json`: quote holes + gaps), `mix2.py <dir> <seed> '<sfx json>'`. `shoot.py` honours `PORT` so two films can be
+previewed at once. Captions are `[text, nWords, highlight]` over the TTS words, so numbers can be spelled for the voice and shown
+as digits on screen.
