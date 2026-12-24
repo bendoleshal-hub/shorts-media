@@ -65,7 +65,7 @@ Description first line: "Follow Motors and More to see how cars, bikes and engin
 Say plainly in the description that the narration is an AI voice. Ben recording the narration himself would help the monetization
 review more than anything else; if he sends a recording, use it.
 
-Used: blower / Roots supercharger (2026-12-23, Buffer); airless spring tire / nickel-titanium (2026-12-23, manual, Heather Oravec). Seat belt retractor / John Stapp rocket sled (2026-12-24, Buffer draft, Jeff Duford AFRL 834398 + AFRL 840517 archive); HANS device (2026-12-24, manual, Tony Schumacher 284624 at 192.6-199.8 s, US Patent 4,638,510 from patentimages.storage.googleapis.com, NHRA 720750, NASCAR 885399). Interviews found but unused: Tony Schumacher 284624 (more quotes at 303-354 s about
+Used: blower / Roots supercharger (2026-12-23, Buffer); airless spring tire / nickel-titanium (2026-12-23, manual, Heather Oravec). Racing fire suit / Nomex (2026-12-24, 3D-only test for Ben, pipeline/film/firesuit). Seat belt retractor / John Stapp rocket sled (2026-12-24, Buffer draft, Jeff Duford AFRL 834398 + AFRL 840517 archive); HANS device (2026-12-24, manual, Tony Schumacher 284624 at 192.6-199.8 s, US Patent 4,638,510 from patentimages.storage.googleapis.com, NHRA 720750, NASCAR 885399). Interviews found but unused: Tony Schumacher 284624 (more quotes at 303-354 s about
 moving 13 semis and 14 race cars), Nick Ienatsch on sport bikes 150904 (low-res), rider-course coaches 597291, Coast Guard drag team
 314698 (driver and crew interviews, burnouts).
 Prelinger "Around the Corner" (1937, `ia:Aroundth1937`) explains the differential.

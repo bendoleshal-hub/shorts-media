@@ -13,7 +13,8 @@ def put(dst,x,at,g=1.,fi=.01,fo=.05):
 rms=lambda x:np.sqrt(np.mean(x**2)+1e-12)
 def w(s,k=0): return [x for x in TM["words"] if x[0].lower().strip(".,?!'")==s][k][1]
 vo=load("vo_line.wav");vo=np.pad(vo,(0,max(0,n-len(vo))))[:n];vo*=.13/rms(vo[np.abs(vo)>.01]);voice=vo.copy()
-qa=[load(f,a,b-a,"highpass=f=90,lowpass=f=9000") for q in TM["quotes"].values() for _,f,a,b in q];allq=np.concatenate(qa);gq=.15/rms(allq[np.abs(allq)>.1*np.abs(allq).max()])
+qa=[load(f,a,b-a,"highpass=f=90,lowpass=f=9000") for q in TM["quotes"].values() for _,f,a,b in q]
+allq=np.concatenate(qa) if qa else np.ones(10);gq=.15/rms(allq[np.abs(allq)>.1*np.abs(allq).max()])
 qwin=[]
 for q in TM["quotes"].values():
     for at,f,a,b in q: put(voice,load(f,a,b-a,"highpass=f=90,lowpass=f=9000"),at,gq,.02,.06);qwin.append((at,at+b-a))

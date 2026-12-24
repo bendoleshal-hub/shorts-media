@@ -1483,6 +1483,27 @@
    "buffer_post": null,
    "status": "sent to Ben for manual upload",
    "ben_feedback": "2026-12-24: HANS pronunciation, voice overall, longer running clips. Remade the same day."
+  },
+  {
+   "date": "2026-12-24",
+   "run": "live session with Ben (test: 3D-only)",
+   "lane": "manual (test)",
+   "slug": "Whats_Inside_A_Racing_Fire_Suit",
+   "title": "What's inside a racing fire suit 🔥 #shorts",
+   "format": "explainer",
+   "anim": "three.js 3D only (pipeline/film/firesuit), no real footage, per Ben",
+   "topics": [
+    "racing",
+    "f1",
+    "safety",
+    "fire-suit"
+   ],
+   "topic": "racing fire suit: Grosjean out of the burning car after 27 s (FIA), FIA 8856-2018 min 12 s, Nomex meta-aramid chars not melts, Pete Conrad 1966 idea, layers, SFI study 10.8 s -> 16 s with Nomex underwear",
+   "ben_request": "2026-12-24: 'Let's try one that is only 3d animated. Make it detailed... how a firesuit is built and how it protects drivers. Look at the channel Animagraphs for inspiration' (style inspiration only: clean studio, cutaways, exploded layers, floating labels)",
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8}",
+   "duration": 41.6,
+   "music_seed": 71,
+   "status": "sent to Ben for review"
   }
  ]
 }
