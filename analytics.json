@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:15:00Z",
+ "updated": "2026-12-25T10:30:00Z",
  "posts": [
   {
    "buffer_post": "6b2c4da028d0fe5984b8b252",
@@ -705,8 +705,8 @@
   "2026-12-23: Ben uploaded the race-fuel explainer himself on YouTube (Buffer sees it as a 'network' post at 15:20Z Dec 22, ~35 min after the siphonophore Buffer post at 14:45Z). Both went out the same ET day without a limit error, so the cap may again allow 2/day; keep the 24h15m Buffer spacing until a test confirms. The race-fuel Buffer draft (6b2a9ebb0b611823096acf17) is now a duplicate of a live video and must NOT be scheduled. The Dec 16 sea-otter post (6b1fc299...) still sits in Buffer 'error' (daily-limit); left alone: old lane, and the review gate needs Ben's OK before anything goes public.",
   "2026-12-23 evening (from Ben's screenshot of the channel page): the channel is now Motors and More (@Motorsandmoree), 5 subscribers, 2 public Shorts: race fuel 1.6K views, tires 154 views (just uploaded). Older videos are no longer on the page. Same YouTube channel ID as Buffer's 'Weekly Status'. Ben's goal: 1,000 subscribers with consistently high-quality automotive and racing content."
  ],
- "plan": "2026-12-24: two 3D documentary Shorts (seat belt/John Stapp for Buffer, HANS device for manual upload), both with real interview audio (AFRL historian Jeff Duford; Tony Schumacher) and public-domain archive footage/patent. Next: keep the format, vary parts (engine internals, bikes, brakes), and confirm with 48-h metrics.",
- "metrics_updated_at": "2026-12-24T08:27Z",
+ "plan": "2026-12-25: Buffer draft (seat belt) still waits for Ben, so only the manual video: NASCAR restrictor plate (Allison's 1987 Talladega crash, Mike Nelson of Penske in NASA CONNECT 2005). Next: once Ben approves the seat belt draft, resume 1 Buffer + 1 manual a day; rotate motocross, IMSA, WEC, F1; check 48-h metrics for blower and HANS.",
+ "metrics_updated_at": "2026-12-24T08:27:00Z",
  "review_2026_12_20": {
   "verdict": "Weekly views did NOT double: posts published Dec 13-19 have 3,594 Buffer-reported views vs 9,024 for posts published Dec 8-12. Cause is volume, not quality: 6 posts went out vs 21 (cap fell to 1/day; manual uploads count toward it; 3 posts failed with the daily-limit error).",
   "per_post": "Per-post quality improved: test-week posts with >=4 days of data median 874 views (Jupiter 490, Flamingos 1,275, Silent-movie stunts 1,258, Zero-G 149) vs median 661 for the previous week's voiced Buffer posts. Flamingos (ElevenLabs, AI illustration, 32 s) and Silent-movie stunts (ranking, 33 s) are the channel's #2 and #3 Buffer posts ever, behind the LA mountain-lion bridge (1,544).",
@@ -773,5 +773,56 @@
    "Watch for duplicates: Ben uploads approved videos himself, so check 'network' posts before letting a Buffer copy go out (the Buffer blower copy was moved back to drafts on Dec 24 for this reason)."
   ],
   "evidence_note": "Only 2 posts in the new format; treat as strong early signal, not proof. Re-check at 48 h."
+ },
+ "motors_and_more_2026_12_25": {
+  "data": "Buffer list_posts (sent, last 21 days, includeMetrics) pulled 2026-12-25 ~09:40 UTC. Metrics for the new-format posts were last refreshed by Buffer on 2026-12-24 08:27 UTC; the HANS upload (Ben, via network, sent 2026-12-24 16:27 UTC) still shows 0 views because it has not been refreshed yet.",
+  "posts": [
+   {
+    "title": "Race cars can't use normal gas (race fuel, animated explainer)",
+    "via": "network",
+    "sent": "2026-12-22T15:20Z",
+    "views": 1702,
+    "likes": 14,
+    "like_rate": 0.008,
+    "note": "best views in the racing lane so far"
+   },
+   {
+    "title": "The blower was invented by accident (3D documentary + Schumacher interview)",
+    "via": "network",
+    "sent": "2026-12-24T00:16Z",
+    "views": 1355,
+    "likes": 30,
+    "like_rate": 0.022,
+    "age_h_at_metrics": 8.2,
+    "views_per_hour": 165,
+    "note": "best like rate on the channel (2.2%), fastest start"
+   },
+   {
+    "title": "Why race tires have no tread (animated explainer)",
+    "via": "network",
+    "sent": "2026-12-23T22:38Z",
+    "views": 786,
+    "likes": 4,
+    "like_rate": 0.005
+   },
+   {
+    "title": "A professor invented this racing collar (HANS, 3D documentary)",
+    "via": "network",
+    "sent": "2026-12-24T16:27Z",
+    "views": 0,
+    "likes": 0,
+    "note": "metrics not refreshed yet"
+   }
+  ],
+  "conclusions": [
+   "The 3D documentary format with a real interview keeps the best like rate (blower 2.2% vs 0.5-0.8% for the flat animated explainers). Keep it.",
+   "No fresh evidence since yesterday's run: Buffer has not refreshed metrics for 25 h. Re-check the blower and HANS at 48 h before changing anything.",
+   "Seat belt / John Stapp Buffer draft (6b2cefa2b187c1e57cb32d65) is still an unapproved draft, so no new Buffer video was made today (review gate)."
+  ],
+  "do_differently": [
+   "Today's manual video moves to a NASCAR topic (Ben's lane list) and uses a NASA-produced interview (NASA CONNECT 2005) that talks about the exact part, so the quote explains the part instead of only adding atmosphere.",
+   "More real moving cars: real race footage at the start, middle (Daytona pack) and end.",
+   "Shorter narration (99 words, 42 s) after the 44-48 s HANS/blower cuts."
+  ]
  }
 }

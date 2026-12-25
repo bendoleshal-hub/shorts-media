@@ -1504,6 +1504,44 @@
    "duration": 41.6,
    "music_seed": 71,
    "status": "sent to Ben for review"
+  },
+  {
+   "date": "2026-12-25",
+   "run": "scheduled daily job",
+   "lane": "manual",
+   "slug": "This_Plate_Slowed_Down_NASCAR",
+   "title": "This plate slowed down NASCAR 🏁 #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing",
+    "nascar",
+    "auto",
+    "engine",
+    "restrictor-plate"
+   ],
+   "topic": "NASCAR restrictor plate: Bobby Allison's May 1987 Talladega crash (cut tire, airborne, nearly 100 ft of catch fence; Bill Elliott 212.809 mph pole), plate with 4 holes under the carburetor limits air -> fuel -> power (Mike Nelson 2005: ~450 hp vs ~850 open), pack racing, tapered spacer from 2019",
+   "hook": "This little plate slowed down NASCAR.",
+   "hook_type": "real footage + surprise",
+   "title_words": 5,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (1 credit, one take, whisper-verified); real interview audio: Mike Nelson (team engineer for Ryan Newman), NASA CONNECT 'Team Extreme' 2005",
+   "duration": 42.5,
+   "music_seed": 71,
+   "anim": "three.js 3D (pipeline/film/plate): stock car + banked track + catch fence crash reconstruction; carburetor/restrictor plate/intake cutaway with air+fuel particles; tapered spacer",
+   "clips": [
+    "ia:NasaConnect-Tess-Nascar (NASA LaRC 2005, rights Public Domain): quote 1 at 123.28-124.62 s 'An engine is an air pump.', quote 2 at 146.22-149.72 s '...450 horsepower'; plate shop footage 132.7-139.3, 146.2-150; Nelson still 118.6 s; other speakers: Scott Corriher, Matt Borland, Don Miller; avoid its TV race clips (9-14 s, 172-180 s)",
+    "dvids:885399 (Coca-Cola 600 2024, 4K: cars 197.3-208 s, crop 2160x1620 at 760,540)",
+    "dvids:874005 (Daytona 500 2023: pack behind fence 41.3-44.5 s; jets after 44.6)"
+   ],
+   "sources": [
+    "https://www.nascarhall.com/blog/1987-winston",
+    "https://www.nascar.com/news-media/2018/10/02/monster-energy-series-no-restrictor-plates-dayton-talladega/",
+    "https://sports.yahoo.com/end-era-sundays-daytona-500-last-restrictor-plate-race-152855243.html",
+    "https://jalopnik.com/nascar-wont-run-restrictor-plates-at-talladega-for-the-1834300741",
+    "https://www.nascar.com/news-media/2024/11/14/bobby-allison-was-the-bravest-of-the-brave/",
+    "https://archive.org/details/NasaConnect-Tess-Nascar"
+   ],
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)"
   }
  ]
 }

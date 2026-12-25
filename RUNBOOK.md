@@ -75,6 +75,18 @@ uploaded must go back to drafts (done for the blower on Dec 24) and be flagged t
 best performer by far (blower: ~146 views/h, 2.2 % like rate in its first 9 h). (3) US patents are public-domain real
 documents (`https://patentimages.storage.googleapis.com/pdfs/US<number>.pdf`). (4) AFRL "Lab To Life" (838281/840517) and
 "Tech Museum Series" (834398, 920528) videos carry archive film of Stapp's sleds and crash tests; their music bed is removed by demucs.
+Used 2026-12-25: NASCAR restrictor plate (manual, "This plate slowed down NASCAR"; `pipeline/film/plate/`, interview Mike Nelson
+from NASA CONNECT "Team Extreme" 2005). No Buffer video that day: the seat belt draft was still waiting for Ben.
+**2026-12-25 lessons/leads:** (1) NASA-produced education TV (NASA CONNECT, Destination Tomorrow, SCI Files) on the Internet
+Archive is public domain (metadata `rights: Public Domain`, creator NASA LaRC) and has real racing people talking about parts:
+`ia:NasaConnect-Tess-Nascar` (Penske engine shop 2005: Scott Corriher on engine building, Matt Borland crew chief on the dyno,
+Mike Nelson on restrictor plates, Don Miller on power-to-weight; skip its TV race clips). sources.py refuses these items because
+the license field is empty, so download `https://archive.org/download/<id>/<file>.mp4` directly after checking `rights`.
+`ia:NasaDestinationTomorrow-Dt12-Naca` (2004): Richard Whitcomb on testing ideas in a wind tunnel; NACA drag cleanup (Wildcat +45 mph).
+(2) Idea with sources ready: NASCAR teams tested in NASA Langley's 1931 Full-Scale Tunnel under Old Dominion University (first
+car test April 1997, about 35 of 50 Cup teams by the late 1990s; NASA SP-2014-614 "Cave of the Winds" pp. 421-425; HAER VA-118-A
+photos at loc.gov/item/va1794 incl. P-38 and twin fans; NASA photo LRC-1959-B701_P-00336 Mercury capsule in the tunnel).
+(3) Crash reconstructions in 3D: keep the impact inside the scene (not on the cut) and keep the action inside the fenced stretch.
 Leads not yet used: AFRL 838281 (same as 840517), DVIDS 314698 Coast Guard drag racer interview (4.6 s eighth-mile, 171 mph), 284624 Schumacher
 quotes on "13 semis, 14-plus race cars" logistics, NASA Dryden truck-aerodynamics photos EC75-4724 / E81-38096 (no interview found yet).
 
