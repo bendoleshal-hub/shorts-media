@@ -87,6 +87,16 @@ the license field is empty, so download `https://archive.org/download/<id>/<file
 car test April 1997, about 35 of 50 Cup teams by the late 1990s; NASA SP-2014-614 "Cave of the Winds" pp. 421-425; HAER VA-118-A
 photos at loc.gov/item/va1794 incl. P-38 and twin fans; NASA photo LRC-1959-B701_P-00336 Mercury capsule in the tunnel).
 (3) Crash reconstructions in 3D: keep the impact inside the scene (not on the cut) and keep the action inside the fenced stretch.
+Used 2026-12-26: motocross single rear shock (manual, "Why dirt bikes have one rear shock"; `pipeline/film/monoshock/`, interview Hunter Yoder
+from the USACRC safety PSA, DVIDS 1014449, + US Patent 3,877,539). No Buffer video that day: the seat belt draft was still waiting for Ben.
+**2026-12-26 lessons/leads:** (1) DVIDS 1014449 (Hunter Yoder, 2026, 1280x720) is the best motocross source so far: real jumps, a Supercross
+stadium start, berm and whoops shots; his bike is a four-stroke, so do not pair it with two-stroke topics. (2) Jeremy McGrath Q&A on DVIDS
+143137 (2009, 720x480, PD): safety quotes ('I don't go out on the track without my knee braces, my boots, my helmet' at 131.6-138.6 s;
+'I've crashed my bike hundreds of times' at 355.7 s) and PSA 143128. (3) Idea with sources checked but not made (needs real two-stroke footage):
+the two-stroke expansion chamber and Ernst Degner's 1961 defection from MZ to Suzuki (Kaaden's MZ 125 first to 200 hp per litre; Suzuki's
+first world title, 50cc 1962; sources disagree on details, see Wikipedia/MCN/Motor Sport/Autosport). (4) The patent text itself is a great
+plain-words source for 'why' (US 3,877,539 explains the twin-shock problem). (5) Buffer metrics: 3D documentaries ~48-50 views/h vs 25 for flat
+explainers, like rate 1.8-2.0 % vs 0.4-0.8 %.
 Leads not yet used: AFRL 838281 (same as 840517), DVIDS 314698 Coast Guard drag racer interview (4.6 s eighth-mile, 171 mph), 284624 Schumacher
 quotes on "13 semis, 14-plus race cars" logistics, NASA Dryden truck-aerodynamics photos EC75-4724 / E81-38096 (no interview found yet).
 

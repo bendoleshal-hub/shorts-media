@@ -1542,6 +1542,43 @@
    ],
    "buffer_post": null,
    "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)"
+  },
+  {
+   "date": "2026-12-26",
+   "run": "scheduled daily job",
+   "lane": "manual",
+   "slug": "Why_Dirt_Bikes_Have_One_Rear_Shock",
+   "title": "Why dirt bikes have one rear shock 🏍️ #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing",
+    "motocross",
+    "auto",
+    "suspension",
+    "monoshock"
+   ],
+   "topic": "Motocross single rear shock: twin short shocks boxed in by chain and wheel (US Patent 3,877,539 text); Belgian engineering professor Lucien Tilkens' one long shock under the tank with a swingarm triangle (story: son's crash, labeled as a story); spring + damping oil through holes; nearly 2x wheel travel; Yamaha bought the patent; Hakan Andersson 1973 250cc title = Yamaha's first MX world title; almost every MX bike now has one rear shock",
+   "hook": "When a dirt bike lands a jump, one hidden part takes the hit.",
+   "hook_type": "real footage (big jump) + mystery part",
+   "title_words": 6,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (1 credit, one take, whisper-verified; TTS respelling 'Hawkon Anderson' for Hakan Andersson, captions show Håkan Andersson); real interview audio: Hunter Yoder (pro Supercross racer), USACRC PSA 2026",
+   "duration": 47.6,
+   "music_seed": 1226,
+   "anim": "three.js 3D (pipeline/film/monoshock): motocross bike with switchable twin-shock / single-shock rear end, correct swingarm kinematics (shock length from pivot geometry), chain runs, x-ray tank; drop test; shock cutaway with spring, piston, 4 holes and oil jets; wheel-travel bars",
+   "clips": [
+    "dvids:1014449 (Hunter Yoder USACRC PSA, 1280x720, PD): hook jump 0.95-4.4 s; quote 8.95-13.12 s 'At the race, it's all about speed and how fast we can finish' (stadium Supercross b-roll under it 10-13 s); berm/close jump 17.9-20.65 s; whoops approach 30.35-32.3 s; avoid 'THE ARMY REQUIRES' street shots 26-29 s and 33-36 s",
+    "US Patent 3,877,539 (patentimages.storage.googleapis.com/pdfs/US3877539.pdf): FIG. 1 'prior art' twin shock on sheet 1, title page header"
+   ],
+   "sources": [
+    "https://global.yamaha-motor.com/stories/offroadmania/ch3/",
+    "https://motocrossactionmag.com/classic-motocross-iron-1974-yamaha-yz360b-monoshock",
+    "https://dirtbikemagazine.com/hakan-anderssons-first-monoshock/",
+    "https://patentimages.storage.googleapis.com/pdfs/US3877539.pdf",
+    "https://patents.google.com/patent/CA993006A/",
+    "https://www.dvidshub.net/video/1014449"
+   ],
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)"
   }
  ]
 }

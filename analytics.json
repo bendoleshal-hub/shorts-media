@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:30:00Z",
+ "updated": "2026-12-26T10:30:00Z",
  "posts": [
   {
    "buffer_post": "6b2c4da028d0fe5984b8b252",
@@ -13,12 +13,12 @@
    "style": "animated explainer",
    "sent": "2026-12-23T22:38:24.000Z",
    "via": "network",
-   "views": 786,
+   "views": 993,
    "likes": 4,
    "comments": 0,
-   "age_h_at_metrics": 10.9,
-   "views_per_hour": 71.9,
-   "like_rate": 0.005
+   "age_h_at_metrics": 38.2,
+   "views_per_hour": 26.0,
+   "like_rate": 0.004
   },
   {
    "buffer_post": "6b2c64a9594a2d876d62ba4e",
@@ -34,12 +34,12 @@
    "style": "3D documentary (pipeline/film), real interview",
    "sent": "2026-12-24T00:16:41.000Z",
    "via": "network",
-   "views": 1355,
-   "likes": 30,
+   "views": 1829,
+   "likes": 37,
    "comments": 0,
-   "age_h_at_metrics": 9.3,
-   "views_per_hour": 145.9,
-   "like_rate": 0.022
+   "age_h_at_metrics": 36.5,
+   "views_per_hour": 50.1,
+   "like_rate": 0.0202
   },
   {
    "buffer_post": "6b2a95728c3ff34b7fb41959",
@@ -56,11 +56,11 @@
    "hook_type": null,
    "sent": "2026-12-22T15:20:19.000Z",
    "via": "network",
-   "views": 1702,
+   "views": 1759,
    "likes": 14,
    "comments": 0,
-   "age_h_at_metrics": 42.2,
-   "views_per_hour": 40.3,
+   "age_h_at_metrics": 69.5,
+   "views_per_hour": 25.3,
    "like_rate": 0.008
   },
   {
@@ -492,6 +492,23 @@
    "age_h_at_metrics": 350.4,
    "views_per_hour": 0.1,
    "like_rate": 0.0
+  },
+  {
+   "buffer_post": "6b2d484082fffa197768fae6",
+   "title": "A professor invented this racing collar 🏁 #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing"
+   ],
+   "style": "3D documentary + real interview",
+   "sent": "2026-12-24T16:27:43Z",
+   "via": "network",
+   "views": 978,
+   "likes": 18,
+   "comments": 0,
+   "age_h_at_metrics": 20.3,
+   "views_per_hour": 48.1,
+   "like_rate": 0.0184
   }
  ],
  "by_format": {
@@ -705,8 +722,8 @@
   "2026-12-23: Ben uploaded the race-fuel explainer himself on YouTube (Buffer sees it as a 'network' post at 15:20Z Dec 22, ~35 min after the siphonophore Buffer post at 14:45Z). Both went out the same ET day without a limit error, so the cap may again allow 2/day; keep the 24h15m Buffer spacing until a test confirms. The race-fuel Buffer draft (6b2a9ebb0b611823096acf17) is now a duplicate of a live video and must NOT be scheduled. The Dec 16 sea-otter post (6b1fc299...) still sits in Buffer 'error' (daily-limit); left alone: old lane, and the review gate needs Ben's OK before anything goes public.",
   "2026-12-23 evening (from Ben's screenshot of the channel page): the channel is now Motors and More (@Motorsandmoree), 5 subscribers, 2 public Shorts: race fuel 1.6K views, tires 154 views (just uploaded). Older videos are no longer on the page. Same YouTube channel ID as Buffer's 'Weekly Status'. Ben's goal: 1,000 subscribers with consistently high-quality automotive and racing content."
  ],
- "plan": "2026-12-25: Buffer draft (seat belt) still waits for Ben, so only the manual video: NASCAR restrictor plate (Allison's 1987 Talladega crash, Mike Nelson of Penske in NASA CONNECT 2005). Next: once Ben approves the seat belt draft, resume 1 Buffer + 1 manual a day; rotate motocross, IMSA, WEC, F1; check 48-h metrics for blower and HANS.",
- "metrics_updated_at": "2026-12-24T08:27:00Z",
+ "plan": "2026-12-26: seat belt Buffer draft still waits for Ben, so only the manual video: motocross single rear shock (Tilkens/Yamaha Monocross, Hunter Yoder interview). Next: once Ben approves the seat belt draft, resume 1 Buffer + 1 manual a day; next lanes IMSA, WEC, F1; recheck blower/HANS at 72 h when Buffer refreshes.",
+ "metrics_updated_at": "2026-12-25T12:48:10Z",
  "review_2026_12_20": {
   "verdict": "Weekly views did NOT double: posts published Dec 13-19 have 3,594 Buffer-reported views vs 9,024 for posts published Dec 8-12. Cause is volume, not quality: 6 posts went out vs 21 (cap fell to 1/day; manual uploads count toward it; 3 posts failed with the daily-limit error).",
   "per_post": "Per-post quality improved: test-week posts with >=4 days of data median 874 views (Jupiter 490, Flamingos 1,275, Silent-movie stunts 1,258, Zero-G 149) vs median 661 for the previous week's voiced Buffer posts. Flamingos (ElevenLabs, AI illustration, 32 s) and Silent-movie stunts (ranking, 33 s) are the channel's #2 and #3 Buffer posts ever, behind the LA mountain-lion bridge (1,544).",
@@ -823,6 +840,52 @@
    "Today's manual video moves to a NASCAR topic (Ben's lane list) and uses a NASA-produced interview (NASA CONNECT 2005) that talks about the exact part, so the quote explains the part instead of only adding atmosphere.",
    "More real moving cars: real race footage at the start, middle (Daytona pack) and end.",
    "Shorter narration (99 words, 42 s) after the 44-48 s HANS/blower cuts."
+  ]
+ },
+ "motors_and_more_2026_12_26": {
+  "data": "Buffer list_posts (sent, includeMetrics) pulled 2026-12-26 ~09:35 UTC. Buffer last refreshed metrics 2026-12-25 12:48 UTC (no newer data). No new uploads since Ben's HANS upload on 2026-12-24 16:27 UTC; the seat belt draft is still unapproved and the restrictor-plate manual video (Dec 25) has not appeared as a network post yet.",
+  "table": [
+   {
+    "title": "Race fuel (flat animated explainer)",
+    "views": 1759,
+    "likes": 14,
+    "age_h": 69.5,
+    "views_per_hour": 25.3,
+    "like_rate": 0.008
+   },
+   {
+    "title": "Race tires no tread (flat animated explainer)",
+    "views": 993,
+    "likes": 4,
+    "age_h": 38.2,
+    "views_per_hour": 26.0,
+    "like_rate": 0.004
+   },
+   {
+    "title": "Blower (3D documentary + Schumacher interview)",
+    "views": 1829,
+    "likes": 37,
+    "age_h": 36.5,
+    "views_per_hour": 50.1,
+    "like_rate": 0.02
+   },
+   {
+    "title": "HANS (3D documentary + Schumacher interview)",
+    "views": 978,
+    "likes": 18,
+    "age_h": 20.3,
+    "views_per_hour": 48.2,
+    "like_rate": 0.018
+   }
+  ],
+  "conclusions": [
+   "The 3D documentary format earns about twice the views per hour of the flat animated explainers (48-50 vs 25-26 v/h at similar ages) and 2-5x the like rate (1.8-2.0% vs 0.4-0.8%). Evidence is 2 vs 2 posts, so still early, but it is consistent across both metrics.",
+   "Biggest growth lever right now is cadence: nothing new has gone out since Dec 24 because the seat belt draft and the Dec 25 manual video are waiting for Ben."
+  ],
+  "do_differently": [
+   "Today's manual video moves to the motocross lane (Ben's list) with a bike part: the single rear shock (Yamaha Monocross, Lucien Tilkens).",
+   "About a third of the runtime is real riding (big jumps, a Supercross stadium start, berm and whoops shots) as Ben asked: continuous 3-4.5 s shots at the start, the interview and the end.",
+   "Real document is the inventor's own US patent (FIG. 1 'prior art' twin-shock bike + title page), so the archive part is primary-source."
   ]
  }
 }
