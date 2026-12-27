@@ -1579,6 +1579,43 @@
    ],
    "buffer_post": null,
    "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)"
+  },
+  {
+   "date": "2026-12-27",
+   "run": "scheduled daily job",
+   "lane": "manual",
+   "slug": "Could_This_Race_Car_Drive_On_The_Ceiling",
+   "title": "Could this race car drive on the ceiling? 🤯 #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing",
+    "indycar",
+    "f1",
+    "auto",
+    "aero",
+    "downforce",
+    "fan-car"
+   ],
+   "topic": "Downforce / ground effect: inverted wing, floor low pressure; Les McTaggart (IndyCar senior technical director, NASA 2008) 'whole car designed like an upside down wing' + 'run this car on the ceiling at 180 mph'; Gordon Murray's 1978 Brabham BT46B fan car won its only race (Swedish GP, June 17, 1978, Lauda, +34 s) and was withdrawn by Brabham after rival protests (worded 'pulled the car, never raced in F1 again' because sources differ on ban vs voluntary withdrawal)",
+   "hook": "IndyCar's tech chief once said a car like this could drive on the ceiling.",
+   "hook_type": "real footage + bold claim from interview",
+   "title_words": 7,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (1 credit, one take, whisper-verified; TTS respelling 'Nicky Lowda' for Niki Lauda); real interview audio: Les McTaggart (NASA 2008)",
+   "duration": 48.4,
+   "music_seed": 1227,
+   "anim": "three.js 3D (pipeline/film/fan): flipping NACA airfoil with flow streaks + lift/downforce arrows; open-wheel car with x-ray floor flow, low-pressure layer, downforce arrows; car upside down on a ceiling; 1978 fan-car reconstruction with spinning fan, skirts, air sucked from under the floor; race vs rival with gap counter; withdrawal with fan lid",
+   "clips": [
+    "ia:NASA_Aeronautics_Design_Tech_Clip3_HD (NASA 2008, PD): quote 1 audio 87.30-90.50 s, quote 2 audio 102.94-107.55 s; picture: two-shot 29.8-33.2 s (cutaway while he listens) and 105.82-107.7 s (synchronous); burned-in captions masked/cropped; skip its IndyCar race clips (e.g. 102.8-105.75 s, likely TV)",
+    "dvids:1008379 (316.3-320.3 hook, 289.9-291.8 pit exit, 325.2-329.5 ending)"
+   ],
+   "sources": [
+    "en.wikipedia.org/wiki/Brabham_BT46",
+    "en.wikipedia.org/wiki/1978_Swedish_Grand_Prix",
+    "motorsportmagazine.com 75 greatest GPs: 1978 Swedish GP",
+    "the-race.com nine things about Brabham's fan car"
+   ],
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload"
   }
  ]
 }

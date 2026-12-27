@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:30:00Z",
+ "updated": "2026-12-27T09:40:00Z",
  "posts": [
   {
    "buffer_post": "6b2c4da028d0fe5984b8b252",
@@ -13,12 +13,12 @@
    "style": "animated explainer",
    "sent": "2026-12-23T22:38:24.000Z",
    "via": "network",
-   "views": 993,
-   "likes": 4,
+   "views": 1076,
+   "likes": 6,
    "comments": 0,
-   "age_h_at_metrics": 38.2,
-   "views_per_hour": 26.0,
-   "like_rate": 0.004
+   "age_h_at_metrics": 66.8,
+   "views_per_hour": 16.1,
+   "like_rate": 0.0056
   },
   {
    "buffer_post": "6b2c64a9594a2d876d62ba4e",
@@ -34,12 +34,12 @@
    "style": "3D documentary (pipeline/film), real interview",
    "sent": "2026-12-24T00:16:41.000Z",
    "via": "network",
-   "views": 1829,
-   "likes": 37,
+   "views": 1968,
+   "likes": 40,
    "comments": 0,
-   "age_h_at_metrics": 36.5,
-   "views_per_hour": 50.1,
-   "like_rate": 0.0202
+   "age_h_at_metrics": 65.2,
+   "views_per_hour": 30.2,
+   "like_rate": 0.0203
   },
   {
    "buffer_post": "6b2a95728c3ff34b7fb41959",
@@ -56,12 +56,12 @@
    "hook_type": null,
    "sent": "2026-12-22T15:20:19.000Z",
    "via": "network",
-   "views": 1759,
+   "views": 1763,
    "likes": 14,
    "comments": 0,
-   "age_h_at_metrics": 69.5,
-   "views_per_hour": 25.3,
-   "like_rate": 0.008
+   "age_h_at_metrics": 98.1,
+   "views_per_hour": 24.5,
+   "like_rate": 0.0079
   },
   {
    "buffer_post": "6b25007e1e51c07e7f3b1e3d",
@@ -503,12 +503,12 @@
    "style": "3D documentary + real interview",
    "sent": "2026-12-24T16:27:43Z",
    "via": "network",
-   "views": 978,
-   "likes": 18,
+   "views": 1100,
+   "likes": 29,
    "comments": 0,
-   "age_h_at_metrics": 20.3,
-   "views_per_hour": 48.1,
-   "like_rate": 0.0184
+   "age_h_at_metrics": 49.0,
+   "views_per_hour": 22.4,
+   "like_rate": 0.0264
   }
  ],
  "by_format": {
@@ -722,8 +722,8 @@
   "2026-12-23: Ben uploaded the race-fuel explainer himself on YouTube (Buffer sees it as a 'network' post at 15:20Z Dec 22, ~35 min after the siphonophore Buffer post at 14:45Z). Both went out the same ET day without a limit error, so the cap may again allow 2/day; keep the 24h15m Buffer spacing until a test confirms. The race-fuel Buffer draft (6b2a9ebb0b611823096acf17) is now a duplicate of a live video and must NOT be scheduled. The Dec 16 sea-otter post (6b1fc299...) still sits in Buffer 'error' (daily-limit); left alone: old lane, and the review gate needs Ben's OK before anything goes public.",
   "2026-12-23 evening (from Ben's screenshot of the channel page): the channel is now Motors and More (@Motorsandmoree), 5 subscribers, 2 public Shorts: race fuel 1.6K views, tires 154 views (just uploaded). Older videos are no longer on the page. Same YouTube channel ID as Buffer's 'Weekly Status'. Ben's goal: 1,000 subscribers with consistently high-quality automotive and racing content."
  ],
- "plan": "2026-12-26: seat belt Buffer draft still waits for Ben, so only the manual video: motocross single rear shock (Tilkens/Yamaha Monocross, Hunter Yoder interview). Next: once Ben approves the seat belt draft, resume 1 Buffer + 1 manual a day; next lanes IMSA, WEC, F1; recheck blower/HANS at 72 h when Buffer refreshes.",
- "metrics_updated_at": "2026-12-25T12:48:10Z",
+ "plan": "2026-12-27: seat belt Buffer draft still waits for Ben, so only a manual video, in a new lane (IMSA/WEC/F1). Backlog of 3 unpublished finished videos (seat belt draft, plate, monoshock); remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
+ "metrics_updated_at": "2026-12-26T17:29:04Z",
  "review_2026_12_20": {
   "verdict": "Weekly views did NOT double: posts published Dec 13-19 have 3,594 Buffer-reported views vs 9,024 for posts published Dec 8-12. Cause is volume, not quality: 6 posts went out vs 21 (cap fell to 1/day; manual uploads count toward it; 3 posts failed with the daily-limit error).",
   "per_post": "Per-post quality improved: test-week posts with >=4 days of data median 874 views (Jupiter 490, Flamingos 1,275, Silent-movie stunts 1,258, Zero-G 149) vs median 661 for the previous week's voiced Buffer posts. Flamingos (ElevenLabs, AI illustration, 32 s) and Silent-movie stunts (ranking, 33 s) are the channel's #2 and #3 Buffer posts ever, behind the LA mountain-lion bridge (1,544).",
@@ -886,6 +886,57 @@
    "Today's manual video moves to the motocross lane (Ben's list) with a bike part: the single rear shock (Yamaha Monocross, Lucien Tilkens).",
    "About a third of the runtime is real riding (big jumps, a Supercross stadium start, berm and whoops shots) as Ben asked: continuous 3-4.5 s shots at the start, the interview and the end.",
    "Real document is the inventor's own US patent (FIG. 1 'prior art' twin-shock bike + title page), so the archive part is primary-source."
+  ]
+ },
+ "motors_and_more_2026_12_27": {
+  "data": "Buffer list_posts (sent, includeMetrics) pulled 2026-12-27 ~09:35 UTC; Buffer last refreshed metrics 2026-12-26 17:29 UTC. Still no new uploads since HANS (2026-12-24 16:27 UTC). Seat belt draft 6b2cefa2b187c1e57cb32d65 still unapproved; restrictor plate (Dec 25) and single rear shock (Dec 26) manual videos have not appeared as network posts.",
+  "table": [
+   {
+    "title": "Race fuel (flat animated explainer)",
+    "buffer_post": "6b2a95728c3ff34b7fb41959",
+    "views": 1763,
+    "likes": 14,
+    "age_h": 98.1,
+    "views_per_hour_capped72": 24.5,
+    "like_rate": 0.0079
+   },
+   {
+    "title": "Race tires no tread (flat animated explainer)",
+    "buffer_post": "6b2c4da028d0fe5984b8b252",
+    "views": 1076,
+    "likes": 6,
+    "age_h": 66.8,
+    "views_per_hour_capped72": 16.1,
+    "like_rate": 0.0056
+   },
+   {
+    "title": "Blower (3D documentary + Schumacher interview)",
+    "buffer_post": "6b2c64a9594a2d876d62ba4e",
+    "views": 1968,
+    "likes": 40,
+    "age_h": 65.2,
+    "views_per_hour_capped72": 30.2,
+    "like_rate": 0.0203
+   },
+   {
+    "title": "HANS (3D documentary + Schumacher interview)",
+    "buffer_post": "6b2d484082fffa197768fae6",
+    "views": 1100,
+    "likes": 29,
+    "age_h": 49.0,
+    "views_per_hour_capped72": 22.4,
+    "like_rate": 0.0264
+   }
+  ],
+  "conclusions": [
+   "Growth stalls after day 1: blower +139 views in ~29 h (1,829 -> 1,968), HANS +122 in ~29 h (978 -> 1,100). Shorts get their push in the first ~24 h, then flatten, so a steady daily upload matters more than any single video.",
+   "Quality signal holds: 3D documentaries keep 2.0-2.6 % like rates (HANS 2.6 %, the best yet) vs 0.6-0.8 % for flat explainers; at capped age, views/h are 22-30 vs 16-24.",
+   "The channel has had no new public video for ~2.7 days while 3 finished videos wait (seat belt draft, plate, monoshock). Cadence is the main lever right now."
+  ],
+  "do_differently": [
+   "Keep the 3D documentary format; lead with a real moving vehicle in the first 2 s (strongest hook pattern), title as a surprising claim.",
+   "Today: manual video only (Buffer draft still waiting), in an untouched lane from Ben's list (IMSA/WEC/F1), not motocross or NASCAR again.",
+   "Remind Ben that 3 videos are ready; suggest uploading the backlog one per day to restart the daily push."
   ]
  }
 }

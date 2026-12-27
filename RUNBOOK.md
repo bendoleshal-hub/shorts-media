@@ -97,6 +97,14 @@ the two-stroke expansion chamber and Ernst Degner's 1961 defection from MZ to Su
 first world title, 50cc 1962; sources disagree on details, see Wikipedia/MCN/Motor Sport/Autosport). (4) The patent text itself is a great
 plain-words source for 'why' (US 3,877,539 explains the twin-shock problem). (5) Buffer metrics: 3D documentaries ~48-50 views/h vs 25 for flat
 explainers, like rate 1.8-2.0 % vs 0.4-0.8 %.
+Used 2026-12-27: downforce + 1978 Brabham fan car (manual, "Could this race car drive on the ceiling?"; `pipeline/film/fan/`, interview Les McTaggart from NASA's
+2008 "How NASA Technologies Influence Indy Car", `ia:NASA_Aeronautics_Design_Tech_Clip3_HD`). No Buffer video that day: the seat belt draft was still waiting for Ben.
+**2026-12-27 lessons/leads:** (1) NASA "LAUNCHPAD"/NASA 360 videos on the Internet Archive are public domain and have racing people on camera: McTaggart (IndyCar
+aero, molded seats, crash data used for Orion seats, 'IndyCar has data for every crash since 1996'), IndyCar drivers on the HANS device and safety (180-260 s);
+`ia:RSS_276642main_nasa360-3-640` (NASA 360 ep. 3, 2008, 25 min: IndyCar + NASCAR tech, not yet transcribed). These files have BURNED-IN CAPTIONS and include
+IndyCar TV race clips: crop/mask the captions and use only the NASA-shot garage/interview shots. (2) Commons API returned HTTP 429 all morning; plan for no Commons
+photos. (3) Fan-car facts: sources split on 'banned' vs 'withdrawn'; all agree Brabham withdrew it after one race, the win stood, and it never raced in F1 again.
+(4) Buffer metrics: growth flattens after ~24 h (blower +139, HANS +122 views in the last ~29 h), so daily cadence matters most; 3D like rates 2.0-2.6 %.
 Leads not yet used: AFRL 838281 (same as 840517), DVIDS 314698 Coast Guard drag racer interview (4.6 s eighth-mile, 171 mph), 284624 Schumacher
 quotes on "13 semis, 14-plus race cars" logistics, NASA Dryden truck-aerodynamics photos EC75-4724 / E81-38096 (no interview found yet).
 
