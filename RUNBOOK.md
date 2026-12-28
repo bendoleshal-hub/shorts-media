@@ -105,6 +105,16 @@ aero, molded seats, crash data used for Orion seats, 'IndyCar has data for every
 IndyCar TV race clips: crop/mask the captions and use only the NASA-shot garage/interview shots. (2) Commons API returned HTTP 429 all morning; plan for no Commons
 photos. (3) Fan-car facts: sources split on 'banned' vs 'withdrawn'; all agree Brabham withdrew it after one race, the win stood, and it never raced in F1 again.
 (4) Buffer metrics: growth flattens after ~24 h (blower +139, HANS +122 views in the last ~29 h), so daily cadence matters most; 3D like rates 2.0-2.6 %.
+Used 2026-12-28: driver-molded foam seat + NASA asking IndyCar for crash data for Orion (manual, "This race seat was shaped by his body"; `pipeline/film/seat/`,
+interviews Marco Andretti + Les McTaggart from NASA 360 ep. 3 `ia:RSS_276642main_nasa360-3-640`, US Patent 5,643,513, NASA NTRS 20100029923 slides). No Buffer video that day: the seat belt draft was still waiting for Ben.
+**2026-12-28 lessons/leads:** (1) `ia:RSS_276642main_nasa360-3-640` (NASA 360 ep. 3, 2008, 640x360, rights Public Domain, NO burned-in captions) is transcribed: Tony Kanaan
+(2004 IndyCar champion) 586-594 s 'never going to be 100% safe', HANS talk 606-621 s; Marco Andretti (lower third at 636 s) 632.9-635.0 'we have the seats molded to us',
+'the cars are meant to disintegrate' 637.7-643 s; McTaggart seat quotes 462.9-480.6 s; NASA-shot b-roll: empty cockpit seat 463-466 s, Kanaan being strapped in
+467-470 s; 474-480 s is TV crash footage (avoid). Penske engineer ('Ken', Dr.) at 1320-1375 s on 45 % scale models + wind tunnel; NASCAR cockpit up to 160 F and
+Shuttle thermal insulation (narration 1283-1318 s) = ready lead. (2) NASA NTRS 20100029923 "Occupant Protection at NASA" (2010) has slides 'IRL Risk' (2003-2008,
+570 crashes) and 'NASCAR Risk' (4015 impacts); title page shows Orion art. (3) demucs can smear short words: if whisper on the mix mishears a quote, use the original
+audio when the music under it is >15 dB down (check vocals vs no_vocals RMS), and transcribe quotes with the `medium` model. mix2.py now ducks music to 0.2 under quotes.
+(4) faster-whisper here fails on file paths (PyAV 'metadata_errors'); pass a numpy array read with soundfile.
 Leads not yet used: AFRL 838281 (same as 840517), DVIDS 314698 Coast Guard drag racer interview (4.6 s eighth-mile, 171 mph), 284624 Schumacher
 quotes on "13 semis, 14-plus race cars" logistics, NASA Dryden truck-aerodynamics photos EC75-4724 / E81-38096 (no interview found yet).
 

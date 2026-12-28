@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:40:00Z",
+ "updated": "2026-12-28T10:30:00Z",
  "posts": [
   {
    "buffer_post": "6b2c4da028d0fe5984b8b252",
@@ -722,8 +722,8 @@
   "2026-12-23: Ben uploaded the race-fuel explainer himself on YouTube (Buffer sees it as a 'network' post at 15:20Z Dec 22, ~35 min after the siphonophore Buffer post at 14:45Z). Both went out the same ET day without a limit error, so the cap may again allow 2/day; keep the 24h15m Buffer spacing until a test confirms. The race-fuel Buffer draft (6b2a9ebb0b611823096acf17) is now a duplicate of a live video and must NOT be scheduled. The Dec 16 sea-otter post (6b1fc299...) still sits in Buffer 'error' (daily-limit); left alone: old lane, and the review gate needs Ben's OK before anything goes public.",
   "2026-12-23 evening (from Ben's screenshot of the channel page): the channel is now Motors and More (@Motorsandmoree), 5 subscribers, 2 public Shorts: race fuel 1.6K views, tires 154 views (just uploaded). Older videos are no longer on the page. Same YouTube channel ID as Buffer's 'Weekly Status'. Ben's goal: 1,000 subscribers with consistently high-quality automotive and racing content."
  ],
- "plan": "2026-12-27: seat belt Buffer draft still waits for Ben, so only a manual video, in a new lane (IMSA/WEC/F1). Backlog of 3 unpublished finished videos (seat belt draft, plate, monoshock); remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
- "metrics_updated_at": "2026-12-26T17:29:04Z",
+ "plan": "2026-12-28: seat belt Buffer draft still waits for Ben, so only a manual video (molded seat, IndyCar). Backlog of 4 unpublished finished videos (seat belt draft, plate, monoshock, fan car) plus today's; remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
+ "metrics_updated_at": "2026-12-27T22:33:11Z",
  "review_2026_12_20": {
   "verdict": "Weekly views did NOT double: posts published Dec 13-19 have 3,594 Buffer-reported views vs 9,024 for posts published Dec 8-12. Cause is volume, not quality: 6 posts went out vs 21 (cap fell to 1/day; manual uploads count toward it; 3 posts failed with the daily-limit error).",
   "per_post": "Per-post quality improved: test-week posts with >=4 days of data median 874 views (Jupiter 490, Flamingos 1,275, Silent-movie stunts 1,258, Zero-G 149) vs median 661 for the previous week's voiced Buffer posts. Flamingos (ElevenLabs, AI illustration, 32 s) and Silent-movie stunts (ranking, 33 s) are the channel's #2 and #3 Buffer posts ever, behind the LA mountain-lion bridge (1,544).",
@@ -937,6 +937,57 @@
    "Keep the 3D documentary format; lead with a real moving vehicle in the first 2 s (strongest hook pattern), title as a surprising claim.",
    "Today: manual video only (Buffer draft still waiting), in an untouched lane from Ben's list (IMSA/WEC/F1), not motocross or NASCAR again.",
    "Remind Ben that 3 videos are ready; suggest uploading the backlog one per day to restart the daily push."
+  ]
+ },
+ "motors_and_more_2026_12_28": {
+  "data": "Buffer list_posts (sent, includeMetrics) pulled 2026-12-28 ~09:40 UTC; Buffer refreshed metrics 2026-12-27 22:33 UTC. Still no new upload since HANS (2026-12-24 16:27 UTC). Seat belt draft 6b2cefa2b187c1e57cb32d65 still unapproved; restrictor plate (Dec 25), single rear shock (Dec 26) and fan car (Dec 27) manual videos have not appeared as network posts.",
+  "table": [
+   {
+    "title": "Race fuel (flat animated explainer)",
+    "buffer_post": "6b2a95728c3ff34b7fb41959",
+    "views": 1763,
+    "likes": 14,
+    "age_h": 127.2,
+    "views_per_hour_capped72": 24.5,
+    "like_rate": 0.0079
+   },
+   {
+    "title": "Race tires no tread (flat animated explainer)",
+    "buffer_post": "6b2c4da028d0fe5984b8b252",
+    "views": 1142,
+    "likes": 6,
+    "age_h": 95.9,
+    "views_per_hour_capped72": 15.9,
+    "like_rate": 0.0053
+   },
+   {
+    "title": "Blower (3D documentary + Schumacher interview)",
+    "buffer_post": "6b2c64a9594a2d876d62ba4e",
+    "views": 2143,
+    "likes": 42,
+    "age_h": 94.4,
+    "views_per_hour_capped72": 29.8,
+    "like_rate": 0.0196
+   },
+   {
+    "title": "HANS (3D documentary + Schumacher interview)",
+    "buffer_post": "6b2d484082fffa197768fae6",
+    "views": 1102,
+    "likes": 29,
+    "age_h": 78.2,
+    "views_per_hour_capped72": 15.3,
+    "like_rate": 0.0263
+   }
+  ],
+  "conclusions": [
+   "Blower is still climbing slowly (+175 views since the last pull, 2,143 total) and is the best video on the channel; HANS has stopped (+2). 3D documentaries keep the best like rates (2.0-2.6 % vs 0.5-0.8 % for flat explainers).",
+   "The channel has now gone ~3.7 days without a new public video while 4 finished 3D videos wait (seat belt Buffer draft, restrictor plate, single rear shock, fan car). Each Short gets most of its views in its first day, so the backlog is the biggest lost opportunity right now.",
+   "Still fewer than 20 posts with >= 48 h of data in the new format, so no format/topic ranking is evidence yet; stay with the 3D documentary format and keep exploring series lanes."
+  ],
+  "do_differently": [
+   "Today: manual video only (Buffer draft still waiting), a new idea (the driver-molded foam seat) with two people on camera (Marco Andretti + Les McTaggart) and a NASA document, opening on real IndyCars.",
+   "Ask Ben to release the backlog one video a day (or approve the seat belt draft) to restart the daily push before making more.",
+   "Keep using NASA 360 / NASA CONNECT items: they hold named racing people speaking (Kanaan, Andretti, McTaggart, Penske engineers)."
   ]
  }
 }

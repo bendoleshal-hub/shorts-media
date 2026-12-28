@@ -21,7 +21,7 @@ for q in TM["quotes"].values():
 act=(np.convolve((np.abs(voice)>.02).astype(float),np.ones(6000)/6000,"same")>.05).astype(float)
 mus=np.asarray(make_music(END,seed,[l["t0"] for l in L[1:]],act),float);mus=mus[:n] if len(mus)>=n else np.pad(mus,(0,n-len(mus)));mus/=np.abs(mus).max()
 t=np.arange(n)/SR;env=np.ones(n)
-for a,b in qwin: env[(t>=a-.15)&(t<b+.1)]=.35
+for a,b in qwin: env[(t>=a-.15)&(t<b+.1)]=.2
 env=np.convolve(env,np.hanning(int(.2*SR))/np.hanning(int(.2*SR)).sum(),"same");sfx=np.zeros(n);R=np.random.default_rng(seed)
 def bp(x,lo,hi): return sosfilt(butter(2,[lo,hi],btype="band",fs=SR,output="sos"),x)
 def noise(d): return R.standard_normal(int(d*SR))

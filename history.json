@@ -1616,6 +1616,38 @@
    ],
    "buffer_post": null,
    "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-28",
+   "run": "scheduled daily job",
+   "lane": "manual",
+   "slug": "This_Race_Seat_Was_Shaped_By_His_Body",
+   "title": "This race seat was shaped by his body 🏁 #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing",
+    "indycar",
+    "auto",
+    "safety",
+    "seat",
+    "nasa"
+   ],
+   "topic": "Driver-molded race seat: two-part liquid foam poured into a plastic bag in the car, driver sits in race position, foam swells and sets in ~10-15 min (patent: sets in as little as 10 min; F1 sources ~15 min), trimmed and covered; McTaggart: fits every curvature, if he moves in the car that's when you get an injury; IndyCars carry crash recorders (G-force); NASA engineers asked IndyCar for crash data for Orion crew protection (indycar.com 2014; NASA JSC slides 2010: IRL 2003-2008, 570 crashes)",
+   "hook": "This race car seat was shaped by the driver's own body.",
+   "hook_type": "real footage (Indy 500 field) + surprising claim",
+   "title_words": 7,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (1 credit, one take, whisper-verified); 2 sentences dropped in the edit for length; real interview audio: Marco Andretti + Les McTaggart (NASA 360, 2008)",
+   "duration": 46.3,
+   "music_seed": 71,
+   "anim": "three.js 3D (pipeline/film/seat): cutaway seat shell + bag + foam heightfield marched against the driver's distance field (true imprint), section ribbon, finished covered insert, loose vs fitted seat crash comparison",
+   "clips": [
+    "dvids:1008379 (hook 321.2-324.1, why 290.5-291.9, recorders 314.9-318.9, end 325.3-329.4)",
+    "ia:RSS_276642main_nasa360-3-640 (seat 463.2-466.4, Andretti 633.3-635.8 audio 633.3-635.36 original track, Kanaan fitting 467-471.2 under McTaggart quote 470.9-474.5, McTaggart 478.5-480.8 demucs)",
+    "US Patent 5,643,513 p.1",
+    "NASA NTRS 20100029923 p.1 + p.14"
+   ],
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload"
   }
  ]
 }

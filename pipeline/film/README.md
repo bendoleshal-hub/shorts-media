@@ -39,3 +39,8 @@ with the tricolour bar, `doc()` for scanned documents, `nameplate()`/`quote()` f
 (reads `cfg.json`: quote holes + gaps), `mix2.py <dir> <seed> '<sfx json>'`. `shoot.py` honours `PORT` so two films can be
 previewed at once. Captions are `[text, nWords, highlight]` over the TTS words, so numbers can be spelled for the voice and shown
 as digits on screen.
+
+Seventh example (2026-12-28): `seat/` ("This race seat was shaped by his body"): cutaway seat shell whose foam is a heightfield marched
+along the shell normal against the driver's capsule distance field, so it swells into the gap and keeps a true imprint of the body;
+a shared clipping plane (`DCLIP`) halves shell, foam and driver for the section view; loose-vs-fitted crash comparison. Quote audio can come
+from the original track when its music is quiet (see RUNBOOK 2026-12-28). `ext.py` crops 640x360 NASA 360 frames with `cna()`.
