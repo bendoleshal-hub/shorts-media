@@ -1,0 +1,15 @@
+NASCAR teams once tested their cars in a wind tunnel built for airplanes in 1931.
+When it opened, it was the biggest wind tunnel in the world.
+Two giant fans, each with a four-thousand-horsepower motor, made the wind.
+Fighter planes came here so engineers could find every bump that slowed them.
+Later, even a space capsule.
+That slowing push of air is called drag.
+In the tunnel, the car stands still while the wind rushes past, and sensors under the wheels measure the push.
+[DR. KENT DAY, Penske Racing, NASA 360 (2008): "We'll take these full cars and we'll blow them in a wind tunnel."]
+Less drag means more speed from the same engine.
+In the late nineteen-nineties, thirty-five of NASCAR's fifty teams tested there.
+A tunnel built for airplanes helped make stock cars faster.
+(Assets made by the run, not in the repo: assets/t2011.jpg = NASA LRC-2011-00039 ~large; merc.jpg = NASA LRC-1959-B701_P-00336 orig.tif;
+buf.jpg = embedded image of NASA SP-2014-614 p.97 (NACA 15336) upscaled 4x with sr.py; p423.jpg = page 423 text (pdftoppm -r 200, crop 150,1630,1350,2000).
+day/fst = sr.py on NASA 360 ep.3 1334.70 (crop 480x360 at 144,0, blend .2) and 1337.10 (crop 320x240 at 230,40, blend .6).
+Quote audio: original track 1334.70-1337.45 (music ~17 dB under the voice). tunnel3d.js imports stockCar from ../plate/plate3d.js and streaks/arrow from ../fan/fan3d.js (copy them next to it).)

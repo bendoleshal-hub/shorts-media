@@ -115,6 +115,9 @@ Shuttle thermal insulation (narration 1283-1318 s) = ready lead. (2) NASA NTRS 2
 570 crashes) and 'NASCAR Risk' (4015 impacts); title page shows Orion art. (3) demucs can smear short words: if whisper on the mix mishears a quote, use the original
 audio when the music under it is >15 dB down (check vocals vs no_vocals RMS), and transcribe quotes with the `medium` model. mix2.py now ducks music to 0.2 under quotes.
 (4) faster-whisper here fails on file paths (PyAV 'metadata_errors'); pass a numpy array read with soundfile.
+Used 2026-12-29: NASCAR teams in NASA Langley's 1931 Full-Scale Tunnel / aerodynamic drag (manual, "NASCAR used a 1931 airplane wind tunnel"; `pipeline/film/tunnel/`,
+interview Dr. Kent Day, Penske Racing technical director, NASA 360 ep. 3 at 1334.70-1337.45 'we'll take these full cars and we'll blow them in a wind tunnel'). No Buffer video that day: the seat belt draft was still waiting for Ben.
+**2026-12-29 lessons/leads:** (1) NASA 360 ep. 3 (`ia:RSS_276642main_nasa360-3-640`): Kent Day lower third at ~1236 s; his 'We've done it at Langley' at ~1338.6 may be the HOST's question ('You've done it at Langley?'), so it was NOT used; NASA-shot b-roll of a NASCAR car in the Full-Scale Tunnel at 1337.07-1342 (inside a red frame graphic: crop 320x240 at 230,40); 45 % scale-model quote 1320.7-1328.0; carbon-monoxide helmet filter (1242-1276) and NASCAR cockpit heat / Shuttle insulation (1283-1318) are narration-only leads. (2) NASA SP-2014-614 "Cave of the Winds" (nasa.gov/sites/default/files/files/Cave_of_the_Winds.pdf, 12 MB, text via pypdf) is a primary source for the tunnel: largest in the world 1931 (p. ix), two 4,000-hp motors, 25-118 mph (p. 19), Buffalo drag cleanup 1938 (p. 97), Mercury capsule 1959 (p. 242), first car test April 1997 with a NASCAR Monte Carlo driven by Mike Wallace, 35 of 50 NASCAR teams (pp. 422-423, its photos there are ODU's: do not use). Its embedded photos are only ~415 px. (3) images-api.nasa.gov works from the shell (`/asset/<id>` -> `~large.jpg` or `~orig.tif`): LRC-2011-00039 (inside the tunnel looking at the twin fan exits), LRC-1959-B701_P-00336 (capsule). loc.gov `?fo=json` returned non-JSON today. (4) DVIDS 885399 was taken May 26, 2023 (not 2024): wide Charlotte oval with cars 196-208 s (4K, crop zoom 1.55). 1008503/1008504/1008508 (Coca-Cola 600 2026) and 957823 (Darlington) have NO racing on track. 874005 41.9-44.4 = cars crossing the Daytona start line behind the fence (used at 0.72x).
 Leads not yet used: AFRL 838281 (same as 840517), DVIDS 314698 Coast Guard drag racer interview (4.6 s eighth-mile, 171 mph), 284624 Schumacher
 quotes on "13 semis, 14-plus race cars" logistics, NASA Dryden truck-aerodynamics photos EC75-4724 / E81-38096 (no interview found yet).
 
@@ -201,7 +204,7 @@ Description first line: "Follow for one wild racing fact a day." Category 2 (Aut
   without "PUBLIC DOMAIN"; adds the DoD non-endorsement and trademark lines to the description). Find ids with
   WebSearch `site:dvidshub.net video <event> B-roll` (Indy 500, Coca-Cola 600, Daytona, NHRA, Grand Prix). Used so far:
   1008379 (Indy 500 2026 B-roll, 4K: race start, pit lane, cars on track, Shell sign), 926542 (IndyCar GP 2024,
-  vertical), 885399 / 1008503 / 1008504 / 1008508 (Coca-Cola 600 2024/2026), 957823 (Darlington), 964265/964267 (Indy
+  vertical), 885399 (Coca-Cola 600 2023) / 1008503 / 1008504 / 1008508 (Coca-Cola 600 2026), 957823 (Darlington), 964265/964267 (Indy
   500 2025, mostly ceremony). Also NASA (wind tunnels, aero), Commons PD / CC BY with credit. Never TV broadcasts,
   series/team YouTube clips, TikTok/Instagram clips, film/game footage. Skip shots dominated by a sponsor ad, a driver
   cut-out or a TV leaderboard.

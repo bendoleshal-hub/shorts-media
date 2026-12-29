@@ -44,3 +44,9 @@ Seventh example (2026-12-28): `seat/` ("This race seat was shaped by his body"):
 along the shell normal against the driver's capsule distance field, so it swells into the gap and keeps a true imprint of the body;
 a shared clipping plane (`DCLIP`) halves shell, foam and driver for the section view; loose-vs-fitted crash comparison. Quote audio can come
 from the original track when its music is quiet (see RUNBOOK 2026-12-28). `ext.py` crops 640x360 NASA 360 frames with `cna()`.
+
+Eighth example (2026-12-29): `tunnel/` ("NASCAR used a 1931 airplane wind tunnel"): cutaway of a double-return full-scale wind tunnel
+(open test section, lofted semi-elliptical entrance cone/collector, twin spinning propellers + motors, flow particles on two closed
+CatmullRom loops) and a stock car (`stockCar` from plate/) on four glowing wheel load cells with streamlines that rise over the roof
+profile and a drag arrow. Copy plate/plate3d.js and fan/fan3d.js next to it. Portrait framing tip: raising the camera's look-at
+point moves the model DOWN the frame; keep 3D content between y ~350 and ~1300.

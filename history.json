@@ -1648,6 +1648,45 @@
    ],
    "buffer_post": null,
    "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-29",
+   "run": "scheduled daily job",
+   "lane": "manual",
+   "slug": "NASCAR_Used_A_1931_Airplane_Wind_Tunnel",
+   "title": "NASCAR used a 1931 airplane wind tunnel 🏁 #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing",
+    "nascar",
+    "auto",
+    "aero",
+    "drag",
+    "wind-tunnel",
+    "nasa"
+   ],
+   "topic": "Aerodynamic drag + NASA Langley Full-Scale Tunnel (opened 1931, biggest wind tunnel in the world, two 4,000-hp motors, WWII-era fighter drag cleanup incl. Brewster Buffalo 1938, Mercury capsule 1959; ODU ran it 1997-2009, car stands still, load cells under the wheels measure drag/downforce; 35 of 50 NASCAR teams tested there in the late 1990s; demolished 2010-2011). Source: NASA SP-2014-614 'Cave of the Winds' pp. ix, 19, 97-100, 241-242, 421-423.",
+   "hook": "NASCAR teams once tested their cars in a wind tunnel built for airplanes in 1931.",
+   "hook_type": "real footage (Daytona start line) + surprising claim",
+   "title_words": 7,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (1 credit, one take, whisper-verified); real interview audio: Dr. Kent Day (Penske Racing technical director), NASA 360 ep. 3 (2008)",
+   "duration": 44.9,
+   "music_seed": 1229,
+   "anim": "three.js 3D (pipeline/film/tunnel): cutaway of a double-return full-scale tunnel (open test section, twin spinning propellers + motors, return passages, flow particles, plane for scale); stock car on 4 wheel load cells in the test section with streamlines, drag arrow, glowing sensors",
+   "clips": [
+    "dvids:874005 (41.9-44.35 at 0.72x, Daytona 500 2023 start line)",
+    "dvids:885399 (198.8-203.6, Charlotte 2023, crop 1.55)",
+    "ia:RSS_276642main_nasa360-3-640 (quote + Day on camera 1334.70-1337.05, audio to 1337.45; NASCAR car in the Full-Scale Tunnel 1337.10-1341.9, Real-ESRGAN upscaled)",
+    "NASA LRC-2011-00039",
+    "NASA LRC-1959-B701_P-00336",
+    "NACA 15336 (from NASA SP-2014-614 p. 97, upscaled)",
+    "NASA SP-2014-614 p. 423 text"
+   ],
+   "check_py": "PASS (warn: 44.9 s > 35 s target)",
+   "frames_checked": "every 0.5 s (90 frames)",
+   "final_mix_transcript": "matches script word for word; quote verified with whisper medium",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload"
   }
  ]
 }
