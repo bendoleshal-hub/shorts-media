@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:30:00Z",
+ "updated": "2026-12-30T09:55:00Z",
  "posts": [
   {
    "buffer_post": "6b2c4da028d0fe5984b8b252",
@@ -722,7 +722,7 @@
   "2026-12-23: Ben uploaded the race-fuel explainer himself on YouTube (Buffer sees it as a 'network' post at 15:20Z Dec 22, ~35 min after the siphonophore Buffer post at 14:45Z). Both went out the same ET day without a limit error, so the cap may again allow 2/day; keep the 24h15m Buffer spacing until a test confirms. The race-fuel Buffer draft (6b2a9ebb0b611823096acf17) is now a duplicate of a live video and must NOT be scheduled. The Dec 16 sea-otter post (6b1fc299...) still sits in Buffer 'error' (daily-limit); left alone: old lane, and the review gate needs Ben's OK before anything goes public.",
   "2026-12-23 evening (from Ben's screenshot of the channel page): the channel is now Motors and More (@Motorsandmoree), 5 subscribers, 2 public Shorts: race fuel 1.6K views, tires 154 views (just uploaded). Older videos are no longer on the page. Same YouTube channel ID as Buffer's 'Weekly Status'. Ben's goal: 1,000 subscribers with consistently high-quality automotive and racing content."
  ],
- "plan": "2026-12-29: seat belt Buffer draft still waits for Ben, so only a manual video (NASCAR wind tunnel / Langley Full-Scale Tunnel). Backlog now 6 unpublished finished videos; remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
+ "plan": "2026-12-30: seat belt Buffer draft still waits for Ben, so only a manual video (turbocharger / Sanford Moss Pikes Peak 1918). Backlog 7 finished videos; remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
  "metrics_updated_at": "2026-12-29T04:05:06Z",
  "review_2026_12_20": {
   "verdict": "Weekly views did NOT double: posts published Dec 13-19 have 3,594 Buffer-reported views vs 9,024 for posts published Dec 8-12. Cause is volume, not quality: 6 posts went out vs 21 (cap fell to 1/day; manual uploads count toward it; 3 posts failed with the daily-limit error).",
@@ -1038,6 +1038,17 @@
   "do_differently": [
    "Today: manual video only (Buffer draft still waiting): NASCAR + NASA Langley Full-Scale Tunnel, interview Dr. Kent Day (Penske Racing) from NASA 360 ep. 3, NASA photos + NASA history book page, real NASCAR footage first and last.",
    "Ask Ben again to release the backlog one a day (or approve the seat belt draft so Buffer can post daily); consider having the run skip new manual videos once 5+ are waiting, and put the time into one Buffer video instead, if he prefers."
+  ]
+ },
+ "motors_and_more_2026_12_30": {
+  "data": "Buffer list_posts (sent, includeMetrics) pulled 2026-12-30 ~09:40 UTC. Buffer has NOT refreshed metrics since 2026-12-29 04:05 UTC, so every number equals yesterday's: blower 2,158 views / 42 likes, race fuel 1,765 / 14, tires 1,150 / 6, HANS 1,104 / 29. No new network (direct YouTube) post detected after HANS (2026-12-24 16:27 UTC) as of Buffer's last sync. Seat belt draft 6b2cefa2b187c1e57cb32d65 still unapproved (6 days).",
+  "conclusions": [
+   "No new evidence today (stale Buffer metrics). Standing conclusions: 3D documentaries keep the best like rates (1.9-2.6 %) vs flat explainers (0.5-0.8 %); Shorts here get nearly all views in the first 1-2 days, so cadence matters most.",
+   "Backlog is now 7 finished 3D videos (seat belt Buffer draft + plate, single shock, fan car, molded seat, wind tunnel, turbo manual videos), and the channel has had no new public video for ~5.5 days."
+  ],
+  "do_differently": [
+   "Today: manual video only (turbo + Pikes Peak 1918), first video on the drag-racing banner theme since the blower; uses real drag-car footage at start and end and a real racer's audio.",
+   "Ask Ben again to approve the seat belt draft (any slot from now is valid under the 24 h 15 min rule) and to release the manual backlog one a day; if he prefers, future runs can pause new manual videos while 5+ are waiting."
   ]
  }
 }

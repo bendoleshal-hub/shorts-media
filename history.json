@@ -1687,6 +1687,40 @@
    "final_mix_transcript": "matches script word for word; quote verified with whisper medium",
    "buffer_post": null,
    "status": "sent to Ben for manual upload"
+  },
+  {
+   "date": "2026-12-30",
+   "slug": "Turbos_Were_Tested_On_A_Mountain",
+   "title": "Turbos were tested on a mountain 🤯 #shorts",
+   "topic": "turbocharger: exhaust turbine + compressor on one shaft; Sanford Moss's 1918 Pikes Peak test of a turbocharged Liberty V-12 (230 hp without, more than 350 hp with)",
+   "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)",
+   "run": "scheduled daily job",
+   "format": "explainer",
+   "anim": true,
+   "topics": [
+    "auto",
+    "racing",
+    "drag racing",
+    "engines"
+   ],
+   "hook": "These two metal snails turn this drag car into a monster.",
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (1 credit, one take, whisper-verified)",
+   "interview": "real audio: Team Dunnit drag racing (speaker over b-roll, not named), U.S. Coast Guard 'Drag Race II' 2009, DVIDS 314698 at 137.90-142.36 s",
+   "clips": [
+    "dvids:314698 (64.9-66.9 turbos, 120.8 burnout, 103.0 launch, 107.7 pass)",
+    "US Patent 1,413,418 (patentimages)"
+   ],
+   "sources": [
+    "https://www.smithsonianmag.com/air-space-magazine/hill-climb-2023375/",
+    "https://www.geaerospace.com/news/articles/people-product/how-sanford-mosss-turbosupercharger-saved-ges-fledging-aviation-business",
+    "https://hagerty.com/media/?p=197222",
+    "https://en.wikipedia.org/wiki/Sanford_Alexander_Moss",
+    "https://patentimages.storage.googleapis.com/pdfs/US1413418.pdf",
+    "https://www.dvidshub.net/video/314698"
+   ],
+   "duration": 44.45,
+   "music_seed": 1230,
+   "code": "pipeline/film/turbo/"
   }
  ]
 }
