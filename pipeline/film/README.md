@@ -50,3 +50,8 @@ Eighth example (2026-12-29): `tunnel/` ("NASCAR used a 1931 airplane wind tunnel
 CatmullRom loops) and a stock car (`stockCar` from plate/) on four glowing wheel load cells with streamlines that rise over the roof
 profile and a drag arrow. Copy plate/plate3d.js and fan/fan3d.js next to it. Portrait framing tip: raising the camera's look-at
 point moves the model DOWN the frame; keep 3D content between y ~350 and ~1300.
+
+Tenth example (2026-12-31): `horsepower/` ("Why engines are measured in horses"): `hp3d.js` has `horse()` (one smooth lathe torso + seg() limbs,
+four-beat walk cycle `walk(phase)`), `ginScene()` (horse on a sweep arm winding a rope drum, crate rising past a 1-ft ruler) and `dynoScene()`
+(V8 on a stand, crank visible through a shared clipping plane, sliding driveshaft, water-brake absorber cutaway with swirling water, torque arm on a
+load cell). Frame 3D shots fast with `camtest.py` (camera override via `window.CO`) before editing camera paths.

@@ -131,6 +131,16 @@ and a mountain + 1918 truck rig scene. Captions over bright 3D scenes need shade
 Leads not yet used: AFRL 838281 (same as 840517), DVIDS 314698 Coast Guard drag racer interview (4.6 s eighth-mile, 171 mph), 284624 Schumacher
 quotes on "13 semis, 14-plus race cars" logistics, NASA Dryden truck-aerodynamics photos EC75-4724 / E81-38096 (no interview found yet).
 
+Used 2026-12-31: horsepower + engine dyno (manual, "Why engines are measured in horses"; `pipeline/film/horsepower/`, interview Matt Borland, crew chief for Ryan Newman, NASA Connect
+`ia:NasaConnect-Tess-Nascar` 73.95-76.98 s on camera + 93.58-96.45 s voice; LoC 1856 James Watt portrait 90713896). No Buffer video that day: the seat belt draft was still waiting for Ben.
+**2026-12-31 lessons/leads:** (1) `ia:NasaConnect-Tess-Nascar` is now fully transcribed (word timings in history): Scott Corriher (President, Penske-Jasper Engines) 1-66 s on parts testing and data sets;
+Borland at the dyno 67-117 s (66-77 on camera with lower third; 78-85 real dyno screen with the rpm counter climbing 6,400-7,400; 90-97 is a NASA cartoon of an exploding car: use the audio only); Mike Nelson
+restrictor plate 118-162 (used 12-25); Don Miller (President, Penske Racing South) power-to-weight 163-197 ('the first place to start, Ryan, is by cleaning out your trunk' 194-197) = lead for a weight/power-to-weight video.
+(2) DVIDS 989890 (1st Cavalry Division Horse Cavalry Detachment, taken 2025-12-11, 1080p, PD): cantering riders close 477-482 s, group gallop 490-494 s, grazing horse ~100-110 s. (3) loc.gov `/pictures/search/?q=...&fo=json`
+works from the shell (the newer loc.gov `?fo=json` did not); images at tile.loc.gov `...<id>v.jpg` (~820x1024). Commons API still HTTP 429. (4) `pipeline/film/camtest.py out t '[[cam],[target],fov]' ...` renders
+one frame with a camera override (`window.CO`, honoured by `R3()` in horsepower/film.js): much faster than editing paths to frame 3D shots. Portrait framing of a long horizontal rig: view it diagonally from
+~(9,5.5,15) rather than side-on. (5) hp3d.js has a reusable `horse()` (lathe torso, walk cycle via `walk(phase)`), `ginScene()` and `dynoScene()` (water-brake cutaway, load cell, clipping plane).
+
 ## 0. Setup (every run starts fresh)
 1. Attach the repo with push access (`add_repo` owner `bendoleshal-hub`, repo `shorts-media`, access `push`).
 2. Clone twice (one at a time):

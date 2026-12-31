@@ -1721,6 +1721,50 @@
    "duration": 44.45,
    "music_seed": 1230,
    "code": "pipeline/film/turbo/"
+  },
+  {
+   "date": "2026-12-31",
+   "run": "scheduled daily job",
+   "lane": "manual",
+   "slug": "Why_Engines_Are_Measured_In_Horses",
+   "title": "Why engines are measured in horses 🐎 #shorts",
+   "format": "explainer",
+   "anim": true,
+   "topics": [
+    "racing",
+    "nascar",
+    "auto",
+    "engine",
+    "horsepower",
+    "dyno"
+   ],
+   "topic": "Horsepower + engine dynamometer: James Watt (1780s) sold steam engines to mines and mills that used horses, measured how hard a working horse pulled, 1 hp = 33,000 ft-lb per minute (sources differ on mill horses vs mine-pump sweep arms; worded to fit all); a dyno is a giant brake (water-brake absorber) that loads the crankshaft, load cell reads torque, torque x rpm / 5252 = hp; a real horse peaks ~12-15 hp for seconds, Watt's unit = steady all-day work (The Henry Ford 2022; Live Science; Popular Science 2018)",
+   "hook": "Why is a race engine's power measured in horses?",
+   "hook_type": "real footage (Charlotte oval) + question",
+   "title_words": 6,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (1 credit, one take, whisper-verified; TTS text spelled 'seventeen-eighties', 'thirty-three thousand', 'fifteen')",
+   "interview": "real audio: Matt Borland, crew chief for Ryan Newman (Penske Racing), NASA Connect 'TESS - NASCAR' (NASA LaRC, 11/17/2005, Public Domain), ia:NasaConnect-Tess-Nascar: q1 73.95-76.98 s on camera 'If you want to know the horsepower of an engine, you hook it up to one of these machines.'; q2 93.58-96.45 s 'Eventually the engine would run so fast it would explode.' (voice over NASA Connect's cartoon in the original; used over the real dyno screen 79-82 s); demucs vocals (music only 2-4 dB down)",
+   "duration": 46.3,
+   "music_seed": 77,
+   "anim_detail": "three.js 3D (pipeline/film/horsepower): lathe-bodied work horse with four-beat walk cycle on a horse-gin sweep arm winding a rope drum that lifts a 33,000 LB crate past a 1-ft ruler + minute clock; engine dyno: V8 on a stand with clipping-plane cutaway crankshaft, sliding driveshaft, water-brake absorber cutaway (rotor, stator vanes, swirling water), torque arm on a glowing load cell, tach/torque/rpm/hp readouts",
+   "clips": [
+    "dvids:885399 (Coca-Cola 600, taken 2023-05-26, 4K) 196.0-199.4 and 202.4-206.9 s, crop zoom 1.33 cx .45 cy 1",
+    "dvids:874005 (Daytona 500 2023) 41.9-44.4 s",
+    "dvids:989890 (1st Cav Horse Detachment, taken 2025-12-11) 477.4-482.3 s cantering riders",
+    "ia:NasaConnect-Tess-Nascar 73.85-77.25 (Borland), 79.0-82.4 (dyno screen)",
+    "LoC 90713896 James Watt portrait (published 1856, LC-USZ62-100725)"
+   ],
+   "sources": [
+    "https://www.thehenryford.org/collections/explore/articles/horse-power",
+    "https://www.livescience.com/what-is-horsepower",
+    "https://www.popsci.com/what-is-horsepower/",
+    "https://en.wikipedia.org/wiki/Prony_brake",
+    "https://archive.org/details/NasaConnect-Tess-Nascar",
+    "https://www.loc.gov/pictures/item/90713896/"
+   ],
+   "check": "check.py PASS (46.3 s, duration WARN only); frames every 0.5 s reviewed; final mix transcribed with faster-whisper medium: every word, number and quote matches",
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)"
   }
  ]
 }

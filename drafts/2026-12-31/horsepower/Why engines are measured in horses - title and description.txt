@@ -1,0 +1,20 @@
+TITLE
+Why engines are measured in horses 🐎 #shorts
+
+DESCRIPTION
+Follow Motors and More to see how cars, bikes and engines really work.
+
+Why is engine power measured in horses? In the 1780s, James Watt sold steam engines to mines and mills that used horses. So he measured how hard a working horse pulled, and set one horsepower at 33,000 foot-pounds per minute: lifting 33,000 pounds one foot in one minute. (Sources tell the story a little differently, with horses turning mill wheels or pulling the sweep arms of mine pumps, but they agree on the number.)
+
+Race teams still chase horsepower on an engine dynamometer ("dyno"). It works like a giant brake: it grabs the spinning crankshaft and pushes back, a load cell measures the twist (torque), and torque × rpm ÷ 5,252 = horsepower. And a real horse? It can sprint to about 15 horsepower for a few seconds. Watt's horsepower is a horse at steady work all day.
+
+Interview: Matt Borland, crew chief for Ryan Newman, at Penske Racing's engine test facility, in "NASA Connect - TESS - NASCAR" (NASA Langley Research Center, 2005), public domain, via the Internet Archive. Quoted in context; his appearance does not mean he or NASA endorses this channel.
+Footage: "II Marine Expeditionary Force at the NASCAR Coca-Cola 600 (B-Roll)" (2023), LCpl Christian Cortez, DVIDS 885399; "Air Force Thunderbirds 2023 Daytona 500 B-Roll", 2nd Lt. Nicolas Myers, DVIDS 874005; "1st Cavalry Division Horse Cavalry Detachment B-Roll" (2025), SPC Steven Day, DVIDS 989890. All public domain. The appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement. Dyno screen footage from the same NASA Connect program.
+Archive: portrait of James Watt, published 1856, Library of Congress (LC-USZ62-100725).
+Animation: original 3D animations made for this video; simplified, not to scale. Dyno torque and rpm readouts are example numbers.
+Music: original music made for this video. Narration: AI voice (Everygen "Liam").
+Sources: The Henry Ford, "Horse Power" (2022); Live Science, "Why do we still measure things in horsepower?"; Popular Science, "What is a horsepower?" (2018); NASA Connect (2005).
+
+#horsepower #nascar #engine #dyno #racing #cars #howitworks #jameswatt #motorsports #shorts
+
+Category: Autos & Vehicles (2). Tags: horsepower, dyno, dynamometer, engine, NASCAR, James Watt, how engines work, torque, racing, Penske
