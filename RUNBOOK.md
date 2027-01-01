@@ -141,6 +141,18 @@ works from the shell (the newer loc.gov `?fo=json` did not); images at tile.loc.
 one frame with a camera override (`window.CO`, honoured by `R3()` in horsepower/film.js): much faster than editing paths to frame 3D shots. Portrait framing of a long horizontal rig: view it diagonally from
 ~(9,5.5,15) rather than side-on. (5) hp3d.js has a reusable `horse()` (lathe torso, walk cycle via `walk(phase)`), `ginScene()` and `dynoScene()` (water-brake cutaway, load cell, clipping plane).
 
+Used 2027-01-01: burnouts / water box / bleach box / Garlits fire-burnout story (manual, "Why drag racers smoke their tires"; `pipeline/film/burnout/`, interview MK2 Jeff "Dunnit" Dunn,
+U.S. Coast Guard crew chief, DVIDS 314698 75.20-77.98 + 80.62-82.88 on dew making the track lose grip, + US Patent 5,137,069 "Drag Racing Tire"). No Buffer video that day: the seat belt draft was still waiting for Ben.
+**2027-01-01 lessons/leads:** (1) Burnout facts: sources split on whether heat or cleaning is the main reason (say both); bleach: Connell Miller first tried it in summer 1969, Ivo heard of it from M&H's Marvin
+Rifchin (say "late 1960s, some racers"); Garlits AND Ivo each claim the first fire burnout (attribute: "according to Don Garlits"); NHRA banned traction compounds at national events (NHRA 2009, no year);
+no source dates bleach -> water. The Goodyear "about 400 degrees after a burnout" quote (RACER) has no unit: do not use. (2) DVIDS 720750 (Nellis/NHRA Las Vegas, 1024x576): Funny Car burnout 47.35-50.4
+(cut to grandstand pass 50.4-51.6), slick + wheel close-up 5.75-6.6, gas-mask warm-up crew ~38-42; its internal timestamps differ from contact sheets, so check frames with `-ss` before `-i`.
+(3) whisper hears "Garlits said" as "Garlett set": avoid a name followed by a word starting with its last sound. (4) whisper on a full mix can skip a whole quote (VAD); transcribe the quote window
+separately. (5) burn3d.js has reusable `wheel()` (drag slick on a beadlock rim, tread heat glow), `boxScene()` (rear of a dragster on the starting line: water puddle, spray, smoke sprites, pebbles,
+rubber strips, bleach jug pour, engine + headers, flame sprites) and `gripScene()` (rubber on an asphalt heightfield, cold vs hot conform, cutaway front face).
+Leads not yet used: Don Miller power-to-weight ('cleaning out your trunk', NASA Connect 194-197 s), Carlton Thompson 96.3-101.9 'the driver knowing to let off the gas' (DVIDS 314698), US 5,137,069 text on
+"tire shake" (sidewall wads up when the tread sticks too hard) = lead for a wrinkle-wall slick video.
+
 ## 0. Setup (every run starts fresh)
 1. Attach the repo with push access (`add_repo` owner `bendoleshal-hub`, repo `shorts-media`, access `push`).
 2. Clone twice (one at a time):

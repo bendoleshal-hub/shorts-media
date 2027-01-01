@@ -55,3 +55,8 @@ Tenth example (2026-12-31): `horsepower/` ("Why engines are measured in horses")
 four-beat walk cycle `walk(phase)`), `ginScene()` (horse on a sweep arm winding a rope drum, crate rising past a 1-ft ruler) and `dynoScene()`
 (V8 on a stand, crank visible through a shared clipping plane, sliding driveshaft, water-brake absorber cutaway with swirling water, torque arm on a
 load cell). Frame 3D shots fast with `camtest.py` (camera override via `window.CO`) before editing camera paths.
+
+Eleventh example (2027-01-01): `burnout/` ("Why drag racers smoke their tires"): `burn3d.js` has `wheel()` (drag slick on a beadlock rim with a tread-heat
+glow), `boxScene()`/`setBox()` (rear of a dragster on the starting line: water puddle, spray, smoke sprites, pebbles flung off, fresh-rubber strips, a bleach jug
+pouring, engine with headers, flame sprites) and `gripScene()`/`setGrip()` (rubber on an asphalt heightfield: cold rubber rests on the stone tips, hot rubber sinks
+into the gaps; cut front face). Its w1.json is a splice of two voice takes plus tightened in-sentence pauses.

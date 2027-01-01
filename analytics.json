@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:40:00Z",
+ "updated": "2027-01-01T10:30:00Z",
  "posts": [
   {
    "buffer_post": "6b2c4da028d0fe5984b8b252",
@@ -722,8 +722,8 @@
   "2026-12-23: Ben uploaded the race-fuel explainer himself on YouTube (Buffer sees it as a 'network' post at 15:20Z Dec 22, ~35 min after the siphonophore Buffer post at 14:45Z). Both went out the same ET day without a limit error, so the cap may again allow 2/day; keep the 24h15m Buffer spacing until a test confirms. The race-fuel Buffer draft (6b2a9ebb0b611823096acf17) is now a duplicate of a live video and must NOT be scheduled. The Dec 16 sea-otter post (6b1fc299...) still sits in Buffer 'error' (daily-limit); left alone: old lane, and the review gate needs Ben's OK before anything goes public.",
   "2026-12-23 evening (from Ben's screenshot of the channel page): the channel is now Motors and More (@Motorsandmoree), 5 subscribers, 2 public Shorts: race fuel 1.6K views, tires 154 views (just uploaded). Older videos are no longer on the page. Same YouTube channel ID as Buffer's 'Weekly Status'. Ben's goal: 1,000 subscribers with consistently high-quality automotive and racing content."
  ],
- "plan": "2026-12-31: seat belt Buffer draft still waits for Ben, so only a manual video (horsepower: James Watt + engine dyno). Backlog 8 finished videos; remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
- "metrics_updated_at": "2026-12-30T10:03:07Z",
+ "plan": "2027-01-01: seat belt Buffer draft still waits for Ben, so only a manual video (burnouts: bleach box + Garlits fire burnout story). Backlog 9 finished videos; remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
+ "metrics_updated_at": "2026-12-31T16:21:05Z",
  "review_2026_12_20": {
   "verdict": "Weekly views did NOT double: posts published Dec 13-19 have 3,594 Buffer-reported views vs 9,024 for posts published Dec 8-12. Cause is volume, not quality: 6 posts went out vs 21 (cap fell to 1/day; manual uploads count toward it; 3 posts failed with the daily-limit error).",
   "per_post": "Per-post quality improved: test-week posts with >=4 days of data median 874 views (Jupiter 490, Flamingos 1,275, Silent-movie stunts 1,258, Zero-G 149) vs median 661 for the previous week's voiced Buffer posts. Flamingos (ElevenLabs, AI illustration, 32 s) and Silent-movie stunts (ranking, 33 s) are the channel's #2 and #3 Buffer posts ever, behind the LA mountain-lion bridge (1,544).",
@@ -1060,6 +1060,17 @@
   "do_differently": [
    "Today: manual video only (horsepower / James Watt / engine dyno), a NASCAR-lane topic with a broad, kid-friendly question hook and a real crew chief on camera.",
    "Backlog is now 8 finished 3D videos (seat belt Buffer draft + 7 manual). Ask Ben again to approve the seat belt draft and release one backlog video a day; consider pausing new renders if he prefers to clear the backlog first."
+  ]
+ },
+ "motors_and_more_2027_01_01": {
+  "data": "Buffer list_posts (sent, includeMetrics) pulled 2027-01-01 ~09:40 UTC; Buffer metrics last refreshed 2026-12-31 16:21 UTC. Lifetime: blower 2,164 views / 42 likes (+5 vs Dec 31 pull), race fuel 1,773 / 14 (+3), tires 1,150 / 6 (+0), HANS 1,106 / 29 (+0). No new direct-YouTube (network) post since HANS (2026-12-24 16:27 UTC). Seat belt draft 6b2cefa2b187c1e57cb32d65 still unapproved (8 days); no scheduled posts; only error post is the old Dec 16 sea-otter daily-limit failure (pre-Dec 23, not rescheduled).",
+  "conclusions": [
+   "The channel has had no new public video for ~7.7 days; old Shorts gain 0-5 views a day, so nothing improves until new videos go out.",
+   "3D documentaries keep the best like rates (HANS 2.6 %, blower 1.9 %) vs flat explainers (race fuel 0.8 %, tires 0.5 %); still too few posts (2 of each) to rank topics."
+  ],
+  "do_differently": [
+   "Today: manual video only (burnouts / bleach box / fire burnouts), the first drag-racing-lane topic, with more real-vehicle screen time (~12 s) and a Coast Guard crew chief quote.",
+   "Backlog is now 9 finished 3D videos (seat belt Buffer draft + 8 manual). Ask Ben again to approve the seat belt draft and release one backlog video a day; suggest pausing new renders until the backlog is moving."
   ]
  }
 }

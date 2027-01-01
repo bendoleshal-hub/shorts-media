@@ -1765,6 +1765,42 @@
    "check": "check.py PASS (46.3 s, duration WARN only); frames every 0.5 s reviewed; final mix transcribed with faster-whisper medium: every word, number and quote matches",
    "buffer_post": null,
    "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)"
+  },
+  {
+   "date": "2027-01-01",
+   "run": "scheduled daily job",
+   "slug": "Why_Drag_Racers_Smoke_Their_Tires",
+   "title": "Why drag racers smoke their tires 🔥 #shorts",
+   "format": "explainer",
+   "topics": [
+    "racing",
+    "drag racing",
+    "auto",
+    "tires",
+    "burnout"
+   ],
+   "hook": "Why do drag racers smoke their tires before every run? (over a real NHRA Funny Car burnout)",
+   "duration": 46.5,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (2 credits: full take + one re-take of the Garlits sentence, reworded from 'Don Garlits said' to 'According to Don Garlits,' because whisper heard 'Garlett set'; the re-take transcribes as 'Garletts', an unstressed-vowel spelling of the name, accepted); TTS 'nineteen-sixties', 'N-H-R-A'",
+   "interview": "MK2 Jeff 'Dunnit' Dunn, crew chief, U.S. Coast Guard drag team, DVIDS 314698 75.20-77.98 + 80.62-82.88 (over the original night-track b-roll; he is on camera at 72-75 and 83+)",
+   "clips": [
+    "dvids:720750 47.35-50.6 Funny Car burnout (hook), 5.75-6.6 slick close-up at .55x, 50.4-54.3 NHRA Nationals grandstand pass",
+    "dvids:314698 120.6-122.5 front burnout, 107.7-110.3 pass, 103.5-107.45 launch (103.0-103.4 is Carlton Thompson's face: avoid), 75.2-78 + 80.5-82.2 night b-roll under the quote"
+   ],
+   "document": "US Patent 5,137,069 'Drag Racing Tire' (1992), sheet 1 figures",
+   "facts_sources": [
+    "https://nhra.com/news/2008/obsolete-skills-part-1-track",
+    "https://nhra.com/news/2009/fire-hole",
+    "https://nhra.com/news/2023/blast-past-more-fire-burnouts",
+    "https://racer.com/2016/03/29/ihra-why-drag-racers-do-burnouts-and-why-everybody-else-does-now-too",
+    "https://en.wikipedia.org/wiki/Burnout_(vehicle)",
+    "https://patentimages.storage.googleapis.com/pdfs/US5137069.pdf"
+   ],
+   "music_seed": 23,
+   "scene_dir": "pipeline/film/burnout",
+   "buffer_post": null,
+   "checks": "check.py PASS (WARN 46.5 s > 35 s); frames every 0.5 s reviewed (fixed a face at the quote end and at the last shot); final-mix transcript matches the script; quote re-transcribed from the mix word for word",
+   "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)"
   }
  ]
 }
