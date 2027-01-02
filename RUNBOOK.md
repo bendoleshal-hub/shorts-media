@@ -153,6 +153,16 @@ rubber strips, bleach jug pour, engine + headers, flame sprites) and `gripScene(
 Leads not yet used: Don Miller power-to-weight ('cleaning out your trunk', NASA Connect 194-197 s), Carlton Thompson 96.3-101.9 'the driver knowing to let off the gas' (DVIDS 314698), US 5,137,069 text on
 "tire shake" (sidewall wads up when the tread sticks too hard) = lead for a wrinkle-wall slick video.
 
+Used 2027-01-02: power-to-weight + NASCAR minimum weight / Alex Bowman's 2024 Charlotte Roval weight DQ (manual, "Knocked out for being too light"; `pipeline/film/weight/`, interview Don Miller,
+President, Penske Racing South, NASA Connect `ia:NasaConnect-Tess-Nascar` 191.28-197.60 s). No Buffer video that day: the seat belt draft was still waiting for Ben.
+**2027-01-02 lessons/leads:** (1) Bowman facts: NASCAR never said how light the car was, only that it missed minimum weight beyond the 0.5 % (~17 lb) allowance; do not say "2 pounds". Logano was reinstated
+and won the 2024 title (AP, NASCAR.com). Cup minimum weight now depends on a driver-weight bracket (3,385-3,545 lb without driver, On3 2025): say "about 3,400". Other weight DQs: Justin Haley COTA 2024 (17th), Riley Herbst Roval 2025.
+(2) Modern, verifiable news stories (NASCAR.com/AP) are quicker to fact-check than history legends. (3) weight3d.js: `raceScene()` (two stock cars, same engine poking through the hood with a glow ring, weight
+stack strapped to one trunk; an overhead chase cam `look([m-7.5,12,-.45],[m+1.2,0,-.45],38)` shows the gap growing) and `scaleScene()` (raised scale pads, one see-through with a glowing load cell, ramps, car rolls on).
+`ct.py out <scene> t '[cam,tgt,fov]'` renders one scene at a time (window.SCN). (4) Don Miller's quote 187.5-191.3 ("If you want a fast car, you want a good power to weight ratio") is over TV race clips + in-car: audio only.
+(5) Backlog: 10 finished videos not yet public; Buffer shows no new network upload since 2026-12-24.
+Leads not yet used: Carlton Thompson 96.3-101.9 'the driver knowing to let off the gas' (DVIDS 314698), US 5,137,069 'tire shake', Jeremy McGrath DVIDS 143137 safety gear quotes (motocross boots/knee braces), LoC Look Magazine Sebring photos (1959, 1968; loc.gov pictures 2016714709, 2016719138) for an IMSA/Sebring topic.
+
 ## 0. Setup (every run starts fresh)
 1. Attach the repo with push access (`add_repo` owner `bendoleshal-hub`, repo `shorts-media`, access `push`).
 2. Clone twice (one at a time):

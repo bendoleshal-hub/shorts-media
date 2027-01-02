@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:30:00Z",
+ "updated": "2027-01-02T10:30:00Z",
  "posts": [
   {
    "buffer_post": "6b2c4da028d0fe5984b8b252",
@@ -13,12 +13,12 @@
    "style": "animated explainer",
    "sent": "2026-12-23T22:38:24.000Z",
    "via": "network",
-   "views": 1076,
+   "views": 1150,
    "likes": 6,
    "comments": 0,
    "age_h_at_metrics": 66.8,
    "views_per_hour": 16.1,
-   "like_rate": 0.0056
+   "like_rate": 0.0052
   },
   {
    "buffer_post": "6b2c64a9594a2d876d62ba4e",
@@ -34,12 +34,12 @@
    "style": "3D documentary (pipeline/film), real interview",
    "sent": "2026-12-24T00:16:41.000Z",
    "via": "network",
-   "views": 1968,
-   "likes": 40,
+   "views": 2170,
+   "likes": 42,
    "comments": 0,
    "age_h_at_metrics": 65.2,
    "views_per_hour": 30.2,
-   "like_rate": 0.0203
+   "like_rate": 0.0194
   },
   {
    "buffer_post": "6b2a95728c3ff34b7fb41959",
@@ -56,7 +56,7 @@
    "hook_type": null,
    "sent": "2026-12-22T15:20:19.000Z",
    "via": "network",
-   "views": 1763,
+   "views": 1773,
    "likes": 14,
    "comments": 0,
    "age_h_at_metrics": 98.1,
@@ -503,12 +503,12 @@
    "style": "3D documentary + real interview",
    "sent": "2026-12-24T16:27:43Z",
    "via": "network",
-   "views": 1100,
+   "views": 1106,
    "likes": 29,
    "comments": 0,
    "age_h_at_metrics": 49.0,
    "views_per_hour": 22.4,
-   "like_rate": 0.0264
+   "like_rate": 0.0262
   }
  ],
  "by_format": {
@@ -722,8 +722,8 @@
   "2026-12-23: Ben uploaded the race-fuel explainer himself on YouTube (Buffer sees it as a 'network' post at 15:20Z Dec 22, ~35 min after the siphonophore Buffer post at 14:45Z). Both went out the same ET day without a limit error, so the cap may again allow 2/day; keep the 24h15m Buffer spacing until a test confirms. The race-fuel Buffer draft (6b2a9ebb0b611823096acf17) is now a duplicate of a live video and must NOT be scheduled. The Dec 16 sea-otter post (6b1fc299...) still sits in Buffer 'error' (daily-limit); left alone: old lane, and the review gate needs Ben's OK before anything goes public.",
   "2026-12-23 evening (from Ben's screenshot of the channel page): the channel is now Motors and More (@Motorsandmoree), 5 subscribers, 2 public Shorts: race fuel 1.6K views, tires 154 views (just uploaded). Older videos are no longer on the page. Same YouTube channel ID as Buffer's 'Weekly Status'. Ben's goal: 1,000 subscribers with consistently high-quality automotive and racing content."
  ],
- "plan": "2027-01-01: seat belt Buffer draft still waits for Ben, so only a manual video (burnouts: bleach box + Garlits fire burnout story). Backlog 9 finished videos; remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
- "metrics_updated_at": "2026-12-31T16:21:05Z",
+ "plan": "2027-01-02: seat belt Buffer draft still waits for Ben, so only a manual video (power-to-weight + Bowman's 2024 Roval weight DQ). Backlog 10 finished videos; remind Ben. Resume 1 Buffer + 1 manual a day once he approves.",
+ "metrics_updated_at": "2027-01-01T23:03:03Z",
  "review_2026_12_20": {
   "verdict": "Weekly views did NOT double: posts published Dec 13-19 have 3,594 Buffer-reported views vs 9,024 for posts published Dec 8-12. Cause is volume, not quality: 6 posts went out vs 21 (cap fell to 1/day; manual uploads count toward it; 3 posts failed with the daily-limit error).",
   "per_post": "Per-post quality improved: test-week posts with >=4 days of data median 874 views (Jupiter 490, Flamingos 1,275, Silent-movie stunts 1,258, Zero-G 149) vs median 661 for the previous week's voiced Buffer posts. Flamingos (ElevenLabs, AI illustration, 32 s) and Silent-movie stunts (ranking, 33 s) are the channel's #2 and #3 Buffer posts ever, behind the LA mountain-lion bridge (1,544).",
@@ -1071,6 +1071,18 @@
   "do_differently": [
    "Today: manual video only (burnouts / bleach box / fire burnouts), the first drag-racing-lane topic, with more real-vehicle screen time (~12 s) and a Coast Guard crew chief quote.",
    "Backlog is now 9 finished 3D videos (seat belt Buffer draft + 8 manual). Ask Ben again to approve the seat belt draft and release one backlog video a day; suggest pausing new renders until the backlog is moving."
+  ]
+ },
+ "motors_and_more_2027_01_02": {
+  "data": "Buffer list_posts (sent, includeMetrics) pulled 2027-01-02 ~09:40 UTC; metrics refreshed 2027-01-01 23:03 UTC. Lifetime: blower 2,170 views / 42 likes (+6 vs Jan 1 pull), race fuel 1,773 / 14 (+0), tires 1,150 / 6 (+0), HANS 1,106 / 29 (+0). Still no new direct-YouTube (network) post since HANS (2026-12-24 16:27 UTC). Seat belt draft 6b2cefa2b187c1e57cb32d65 still unapproved (9 days); no scheduled posts; only error post is the old Dec 16 sea-otter failure (pre-Dec 23, not rescheduled).",
+  "conclusions": [
+   "Nine days without a new public video: total channel views grew by 6 in a day. The bottleneck is publishing, not production.",
+   "3D documentaries still lead on like rate (HANS 2.6 %, blower 1.9 %) vs flat explainers (0.5-0.8 %); sample is still 2 vs 2, so no topic ranking is possible yet."
+  ],
+  "do_differently": [
+   "Today: manual video only (power-to-weight / NASCAR minimum weight / Bowman 2024 Roval DQ), a story from recent, verifiable news (NASCAR.com + AP) rather than history, to test whether a modern-NASCAR hook beats history hooks once it is posted.",
+   "New chase-cam overhead 3D shot shows the gap growing, which reads faster than side views; reuse the idea for acceleration topics.",
+   "Backlog is now 10 finished videos. Ask Ben to approve the seat belt draft and upload one backlog video a day; recommend pausing new renders if nothing has gone out by the next run."
   ]
  }
 }

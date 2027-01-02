@@ -1801,6 +1801,46 @@
    "buffer_post": null,
    "checks": "check.py PASS (WARN 46.5 s > 35 s); frames every 0.5 s reviewed (fixed a face at the quote end and at the last shot); final-mix transcript matches the script; quote re-transcribed from the mix word for word",
    "status": "sent to Ben for manual upload (upload at least 1 h after the day's Buffer post)"
+  },
+  {
+   "date": "2027-01-02",
+   "run": "scheduled daily job",
+   "lane": "manual",
+   "slug": "Knocked_Out_For_Being_Too_Light",
+   "title": "Knocked out for being too light 🏁 #shorts",
+   "format": "explainer",
+   "anim": true,
+   "topics": [
+    "racing",
+    "nascar",
+    "auto",
+    "weight",
+    "power-to-weight",
+    "inspection"
+   ],
+   "topic": "Power-to-weight + NASCAR minimum weight and post-race scales; Alex Bowman (No. 48, Hendrick) finished 18th at the Charlotte Roval Oct 13 2024, DQ'd for not meeting minimum weight (beyond the 0.5 %, ~17 lb allowance; exact amount not disclosed), Joey Logano took the last Round of 8 spot and won the 2024 title Nov 10 at Phoenix. Cup minimum ~3,400 lb without driver (2025 rule: 3,385-3,545 lb by driver-weight bracket, On3).",
+   "hook": "In 2024, a NASCAR driver was knocked out of the playoffs, because his car was too light.",
+   "hook_type": "real footage (Daytona start line) + surprise",
+   "duration": 46.69,
+   "voice": "everygen:liam {speed 1.02, stability 55, style 8, similarity 80, speaker boost} (1 credit, one take, whisper-verified; TTS 'Roh-val' for Roval)",
+   "interview": "Don Miller, President, Penske Racing South, NASA Connect 'TESS - NASCAR' (NASA LaRC 2005, PD), ia:NasaConnect-Tess-Nascar 191.28-197.60 s ('You want lots of power and minimal weight. So the first place to start, Ryan, is by cleaning out your trunk.'); 191.2-193.95 over NASA-shot garage b-roll, 193.95-197.5 on camera; demucs vocals (music only ~4.6 dB down)",
+   "clips": [
+    "dvids:874005 41.9-44.35 (x0.72)",
+    "dvids:885399 196.3-198.6, 199.0-204.0, 204.3-207.7 (Charlotte oval 2023)",
+    "ia:NasaConnect-Tess-Nascar 191.2-197.6"
+   ],
+   "music_seed": 71,
+   "anim_files": "pipeline/film/weight (weight3d.js: raceScene with overhead chase cam, scaleScene with see-through load-cell pad)",
+   "sources": [
+    "https://www.nascar.com/news-media/2024/10/13/no-48-car-disqualified-after-roval-race-alex-bowman-will-not-advance/",
+    "https://www.motorsport.com/nascar-cup/news/alex-bowman-disqualified-eliminated-from-playoffs-roval/10662631/",
+    "https://www.nascar.com/news-media/2024/11/10/joey-logano-holds-off-blaney-to-win-phoenix-third-cup-series-title/",
+    "https://abcnews.go.com/Sports/wireStory/joey-logano-wins-phoenix-finale-3rd-nascar-cup-115717897",
+    "https://www.on3.com/pro/news/nascar-to-require-more-frequent-weigh-ins-to-prevent-manipulation-of-minimum-weight-requirement",
+    "https://archive.org/details/NasaConnect-Tess-Nascar"
+   ],
+   "buffer_post": null,
+   "status": "sent to Ben for manual upload (no Buffer post today; seat belt draft still unapproved)"
   }
  ]
 }
